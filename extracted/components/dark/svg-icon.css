@@ -1,0 +1,103 @@
+.nav__top__userbar__profile__account-id-copy .svg-icon {
+  fill:#8591a5;
+}
+.operday__close-icon.svg-icon {
+  fill:#707070;
+}
+.aside__button:active .svg-icon {
+  fill:var(--base_active_color);
+}
+.aside__button:hover .svg-icon {
+  fill:var(--base_active_color);
+}
+.aside__button_action .svg-icon {
+  fill:var(--base_icon_active);
+}
+.card-tabs__dots .button-input_add .svg-icon,.list__top__actions:not(.list__top__actions_plain) .button-input_add .svg-icon {
+  color:#fff;
+}
+.notice__cancel .svg-icon {
+  color:#2798d5;
+}
+.tips-item[data-type=copy] .svg-icon {
+  fill:#000;
+}
+.list-top-nav__icon-button:active:not(.list-top-nav__button-more) .svg-icon:not(.svg-icon__context) {
+  fill:var(--leads_select_item_active);
+}
+.list-top-nav__icon-button:hover:not(.list-top-nav__button-more) .svg-icon:not(.svg-icon__context),.list-top-nav__icon-button_active .svg-icon:not(.svg-icon__context) {
+  fill:var(--leads_select_item_active);
+}
+[data-color-scheme=dark] .a318fcae0 .svg-icon {
+  color:var(--color-celtic-blue);
+}
+.message-constructor-buttons-list__add-another-button-new>.svg-icon {
+  fill:#8f9a9d;
+}
+.context-button-react-container .context-button .button-input-more-inner .svg-icon {
+  fill:inherit;
+}
+.catalog_invoice-in_card__name-copy .svg-icon {
+  fill:#8f9a9d;
+}
+.widget-settings__avito-profile-logout .svg-icon {
+  fill:#ff6f74;
+}
+.amoforms__fields__settings__btn[data-type=form-border-radius] .svg-icon {
+  stroke:#000;
+}
+.amoforms__setting-modal-field-form .amoforms__settings-modal .amoforms__setting-modal-field-form__btn .svg-icon {
+  fill:none;
+  stroke:#dedfe3;
+}
+.amoforms__setting-modal-field-form .amoforms__settings-modal .amoforms__setting-modal-field-form__btn.selected .field-form__btn-icon .svg-icon {
+  stroke:#2e9fe3;
+}
+.amoforms__setting-modal-form-paddings .amoforms__settings-modal .amoforms__setting-modal-form-paddings__btn .svg-icon {
+  fill:#fff;
+}
+.card-holder__feed .notes-wrapper__notes .feed-note-wrapper .card-task-wrapper.outside-top .card-task.card-task-expired .card-task__icon .svg-icon,.thread-holder__feed .notes-wrapper__notes .feed-note-wrapper .card-task-wrapper.outside-top .card-task.card-task-expired .card-task__icon .svg-icon {
+  fill:#e8397f;
+}
+.card-holder__column-collapser .svg-icon {
+  color:var(--color-white);
+}
+.list-multiple-actions__close-icon .svg-icon {
+  fill:#2798d5;
+}
+.list-multiple-actions__item__icon .svg-icon.svg-multiactions--activate_bot-dims {
+  color:var(--color-sea-green);
+}
+.list-multiple-actions__item__icon .svg-icon.svg-multiactions--deactivate_bot-dims {
+  color:var(--palette-table-icon-deactivate);
+}
+.top-chart__pipelines-item .svg-icon {
+  fill:#fff;
+}
+.digital-pipeline__edit-item-emotion .svg-icon {
+  color:var(--ai-brand-color);
+}
+.chat-copy_title--copy .svg-icon {
+  fill:#bdbdbd;
+}
+.mailbox-domain-modal .ddr .copy-dns-record .svg-icon,.mailbox-domain-modal .ddr .ddr__domain-copy .svg-icon {
+  fill:#8591a5;
+}
+.bcc-settings__mailbox_title--copy .svg-icon {
+  fill:#bdbdbd;
+}
+.role_toggler_wrapper svg.svg-icon.svg-controls--button-add-dims {
+  fill:#92989b;
+}
+.modal-cf-settings .cf-field-edit__copy-label .svg-icon {
+  fill:#8591a5;
+}
+.view-integration-modal__keys .uuid__copy .svg-icon {
+  fill:#8591a5;
+}
+.social-auth__avatar-wrapper .svg-icon {
+  border:1px solid #f8f8f8;
+}
+.social-auth__logout .svg-icon {
+  fill:#ff6f74;
+}

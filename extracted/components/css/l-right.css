@@ -1,0 +1,23 @@
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row .l-right {position:relative;z-index:70}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-right .plug-analysis {left:-6px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row:last-child .l-right {float:none;margin:0;overflow:hidden}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row .l-right>.l-content {right:0;top:0;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .pipeline__first .l-right {background:var(--palette-background-default);margin-left:0;right:38px;width:50%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .pipeline__first .l-right.on_top {z-index:95}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .analytics__pipeline__circle .l-right .l-inner .subcaption {color:var(--palette-text-primary);font-size:14px;font-weight:700;left:14px;margin-bottom:20px;position:absolute;text-transform:uppercase;top:10px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .analytics__pipeline__circle .l-right .l-inner {padding:24px}

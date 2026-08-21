@@ -1,0 +1,10 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.note-time-label {align-items:center;color:var(--palette-text-secondary-light);display:inline-flex;font-size:13px;justify-content:center;padding:1px 0;position:relative;z-index:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.note-time-label:before {background:var(--palette-background-primary);border:1px solid var(--palette-border-default);border-radius:10px;bottom:0;content:"";left:-12px;position:absolute;right:-12px;top:0;z-index:-1}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .note-time-label:before {border:1px solid var(--palette-border-default)}
+}

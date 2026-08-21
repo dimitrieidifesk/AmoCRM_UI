@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Массовые действия над списком — amoCRM</title>
+<link rel="stylesheet" href="list-mass-actions.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Массовые действия над списком</b>
+  <span>leads-list-selected · .list-multiple-actions · вариантов: 1</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol fill="none" viewBox="0 0 12 12" id="multiactions--field-change" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M0 9.467V12h2.533l7.334-7.4-2.534-2.533L0 9.467zm11.8-6.8a.644.644 0 000-.934L10.267.2a.644.644 0 00-.934 0l-1.2 1.2 2.534 2.533L11.8 2.667z" fill="#94999C"></path><path stroke="#94999C" d="M5 11.5h7"></path></symbol><symbol viewBox="0 -1 10 14" fill="none" id="common--trash" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M0 2.5a1 1 0 011-1h8a1 1 0 011 1H0zm3-2a.5.5 0 01.5-.5h3a.5.5 0 01.5.5V1H3V.5zm1 3l.5 6.5h-1L3 3.5h1zm2 0h1L6.5 10h-1L6 3.5zm-4.045 6.71l.105.79h5.915l.105-.79.665-6.71H9.88L9 11a1 1 0 01-1 1H2a1 1 0 01-1-1L.115 3.5h1.17l.67 6.71z" fill="#F26E6E"></path></symbol><symbol viewBox="0 0 25 22" id="multiactions--chats" xmlns="http://www.w3.org/2000/svg"><defs><style>.axtcls-1{fill-rule:evenodd;fill:#949a9d}</style></defs><path class="axtcls-1" d="M18.331 17.67L14 22v-3.025c-.167.008-.331.025-.5.025h-4a9.5 9.5 0 010-19h4a9.494 9.494 0 014.831 17.67zM6.5 8A1.5 1.5 0 108 9.5 1.5 1.5 0 006.5 8zm5 0A1.5 1.5 0 1013 9.5 1.5 1.5 0 0011.5 8zm5 0A1.5 1.5 0 1018 9.5 1.5 1.5 0 0016.5 8z"></path></symbol></svg>
+<!-- Массовые действия над списком — вариант 1 (leads-list-selected, .list-multiple-actions) -->
+<div class="list__body__holder list__body__holder-table js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="list__table__holder js-hs-scroller custom-scroll demo-wrap"><div class="js-scroll-container list__table demo-wrap"><div class="list-row js-list-row js-pager-list-item__1 js-page-delimiter js-item-id-26567647 demo-wrap"><div class="list-row__cell js-list-row__cell list-row__cell-template-id list-row__cell-id multiactions_inited demo-wrap"><div class="content-table__item__inner demo-wrap"><div id="list_multiple_actions" class="list-multiple-actions" style=""><div class="list-multiple-actions__item js-list-multiple-actions__item" data-type="change_responsible" data-params=""><span class="list-multiple-actions__item__icon icon icon-reassign"></span>см. отв.<span class="list-multiple-actions__item-more js-list-multiple-actions__item-more"><span class="list-multiple-actions__item__icon icon icon-v-dots-2"></span>еще</span></div><div class="list-multiple-actions__item js-list-multiple-actions__item" data-type="add_task" data-params="" style="margin-left: -51px;"><span class="list-multiple-actions__item__icon icon icon-clock-blue"></span>доб. задачу<span class="list-multiple-actions__item-more js-list-multiple-actions__item-more"><span class="list-multiple-actions__item__icon icon icon-v-dots-2"></span>еще</span></div><div class="list-multiple-actions__item js-list-multiple-actions__item" data-type="change_status" data-params="" style="margin-left: -51px;"><span class="list-multiple-actions__item__icon icon icon-status-change"></span>изм. этап<span class="list-multiple-actions__item-more js-list-multiple-actions__item-more"><span class="list-multiple-actions__item__icon icon icon-v-dots-2"></span>еще</span></div><div class="list-multiple-actions__item js-list-multiple-actions__item" data-type="custom_fields_values_edit" data-params="" style="margin-left: -51px;"><span class="list-multiple-actions__item__icon"><svg class="svg-icon svg-multiactions--field-change-dims"><use xlink:href="#multiactions--field-change"></use></svg></span>изм. поле<span class="list-multiple-actions__item-more js-list-multiple-actions__item-more"><span class="list-multiple-actions__item__icon icon icon-v-dots-2"></span>еще</span></div><div class="list-multiple-actions__item js-list-multiple-actions__item" data-type="delete" data-params="" style="margin-left: -51px;"><span class="list-multiple-actions__item__icon"><svg class="svg-icon svg-common--trash-dims"><use xlink:href="#common--trash"></use></svg></span>удалить<span class="list-multiple-actions__item-more js-list-multiple-actions__item-more"><span class="list-multiple-actions__item__icon icon icon-v-dots-2"></span>еще</span></div><div class="list-multiple-actions__item js-list-multiple-actions__item" data-type="edit_tags" data-params="" style="margin-left: -51px;"><span class="list-multiple-actions__item__icon icon icon-tags"></span>ред. теги<span class="list-multiple-actions__item-more js-list-multiple-actions__item-more"><span class="list-multiple-actions__item__icon icon icon-v-dots-2"></span>еще</span></div><div class="list-multiple-actions__item js-list-multiple-actions__item" data-type="add_mass_message" data-params="" style="margin-left: -51px;"><span class="list-multiple-actions__item__icon"><svg class="svg-icon svg-multiactions--chats-dims"><use xlink:href="#multiactions--chats"></use></svg></span>написать в мессенджеры<span class="list-multiple-actions__item-more js-list-multiple-actions__item-more"><span class="list-multiple-actions__item__icon icon icon-v-dots-2"></span>еще</span></div></div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

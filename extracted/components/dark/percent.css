@@ -1,0 +1,12 @@
+.analytics__pipeline .calculation__rows .list__row .item__row .item .percent {
+  color:var(--palette-text-primary);
+}
+.unsorted_analytics .percent {
+  color:var(--palette-text-primary);
+}
+.unsorted_analytics .unsorted_analytics_right .moved_to_lead .percent:after {
+  border-top:1px dotted #dadedf;
+}
+.lt-analytics__customers-pipeline-item .percent__graph .percent {
+  color:var(--palette-text-primary);
+}

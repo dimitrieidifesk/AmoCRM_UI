@@ -1,0 +1,17 @@
+/* css/chunks/47826.d110640f4b1599d6.css */
+.dd1520ae {align-items:center;color:var(--palette-text-primary);cursor:pointer;display:flex;flex:0 0 auto;height:100%;line-height:20px;padding:0 10px;-webkit-text-decoration:none;text-decoration:none;transition:color .3s}
+
+/* css/chunks/47826.d110640f4b1599d6.css */
+.dd1520ae:not(:last-child) {margin-right:10px}
+
+/* css/chunks/47826.d110640f4b1599d6.css */
+.dd1520ae:last-child {margin-right:20px}
+
+/* css/chunks/47826.d110640f4b1599d6.css */
+.dd1520ae:after {left:-5px;right:-5px}
+
+/* css/chunks/47826.d110640f4b1599d6.css */
+.a477199ff,.dd1520ae {position:relative}
+
+/* css/chunks/47826.d110640f4b1599d6.css */
+.a477199ff:after,.dd1520ae:after {bottom:-1px;content:"";height:3px;position:absolute;transition:background .3s}

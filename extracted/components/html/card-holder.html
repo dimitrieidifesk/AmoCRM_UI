@@ -1,0 +1,132 @@
+<!-- card-holder — пример 1, страница: amo-market -->
+<div id="card_holder" class="card-holder  js-widgets-hidden" style="display:none"></div>
+
+<!-- card-holder — пример 2, страница: contact-detail -->
+<div id="card_holder" class="card-holder" data-card-active="y">
+
+
+
+<div class="js-card-fields card-holder__fields " id="card_fields">
+  <div class="card-holder__container custom-scroll">
+    <div class="card-fields__fields-block">
+              <div class="js-back-button card-fields__top-back">
+          <svg class="svg-icon svg-common--arrow-left-dims">
+            <use xlink:href="#common--arrow-left"></use>
+          </svg>
+        </div>
+      
+        
+<form action="/ajax/contacts/detail/" autocomplete="off" enctype="multipart/form-data" id="edit_card" class="card-entity-form " method="post">
+  
+  
+  
+  
+    
+  <div class="card-entity-form__fields ">
+      
+  
+  
+<div class="card-entity-form__top">
+            <div class="card-entity-form__top-cover"></div>
+
+<div class="card-fields__top-name-block"></div>
+  
+  </div>
+
+<div class="card-tabs-wrapper">
+  <div class="card-tabs" id="card_tabs"></div>
+</div>
+
+  <div class="card-entity-form__main-fields js-card-main-fields"><div class="linked-form__field linked-form__field_reassign"></div></div>
+          
+  
+    
+          
+      <div class="linked-forms__group-wrapper linked-forms__group-wrapper_main js-cf-group-wrapper" data-id="default"><div class="linked-form__multiple-container" data-id="ID"></div><div class="linked-form__multiple-container" data-id="ID"></div><div class="linked-form__field linked-form__field-text   " data-id="ID"></div><div class="linked-form__field linked-form__field-text   " data-id="ID"></div><div class="linked-form__field linked-form__field-text   " data-id="ID"></div><div class="linked-form__field linked-form__field-text   " data-id="ID"></div><div class="linked-form__field linked-form__field-text   " data-id="ID"></div></div>    
+      </div>
+</form>
+    </div>
+
+    <div class="card-fields__linked-block js-linked_elements_wrapper">
+        
+<div class="card-fields__linked-block-item card-fields__linked-block-item_companies-contacts js-linked_contacts_and_companies js-card-fields__linked-block" data-type_id="1">
+  <div class="company_contacts linked-forms-holder  no-items">
+  <ul id="contacts_list" class="company_contacts__list linked-forms">
+      </ul>
+</div>
+
+  
+
+  <div class="company_contacts linked-forms-holder company_contacts__company no-items">
+  <ul id="companies_list" class="company_contacts__list linked-forms">
+      </ul>
+</div>
+
+      
+    <div class="linked-forms__item linked-forms__item_is-add" id="new_company_form">
+      
+<form action="/private/ajax/companies/add_person/?ACTION=ADD_PERSON&amp;template=twig" autocomplete="off" enctype="multipart/form-data" id="new_company" class="card-entity-form " data-entity="companies" method="post">
+  <div class="company_name_wrapper linked-entity__company-name"></div>
+
+  
+        
+  
+    
+  <div class="linked-form__fields "></div>
+</form>
+    </div>
+  </div>
+
+    <div class="linked-forms__group-wrapper js-cf-group-wrapper" data-id="linked_leads" style="display: none">
+    
+
+<div class="card-fields__linked-block-item card-fields__linked-block-item_leads">
+  <div class="card-leads js-card-leads">
+          <div class="card-leads__wrapper js-card-leads-wrapper"></div>
+
+      <div class="card-leads__won-lost"></div>
+    
+                <div class="card-leads__quick-add"></div>
+      </div>
+</div>
+  </div>
+  
+      </div>
+
+            <script></script>
+            
+        </div>
+
+      <div class="card-fields__button-block hidden">
+          <button type="button" class="button-input    button-input-disabled button-input_add js-button-with-loader card-top-save-button card-top-name__right__save" tabindex="" id="save_and_close_contacts_link">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Сохранить
+                                        </span>
+          
+                  </span>          </button>
+
+
+          <button type="button" class="button-input    button-cancel js-card-cancel card-top-name__right__cancel" tabindex="" id="#cancel_button">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Отмена
+                                        </span>
+          
+                  </span>          </button>
+
+    </div>
+  
+  </div>
+
+<div class="js-card-column-resizer card-holder__column-resizer"></div>
+
+<div class="js-card-feed card-holder__feed"><div class="notes-wrapper"><script></script><div class="notes-wrapper__scroller custom-scroll"><div class="notes-wrapper__scroller-inner"><div class="feed-search-wrapper js-feed-search-wrapper"><div class="feed-search js-feed-search"><div class="list-top-search  list-top-search-responsive " id="search_input_wrapper"></div><div class="list__top__actions js-feed-search-context-menu"></div></div></div><div class="notes-wrapper__load-more"><span class="suggest__load-more js-feed-load-more notes-wrapper__load-more-button hidden"><span class="js-suggest__load-more-link notes-wrapper__load-more-button-label"></span><span class="suggest__load-more-loader notes-wrapper__load-more-button-spinner"></span></span></div><div class="notes-wrapper__notes js-notes"><div class="note-time-label__wrapper js-notes-timeline-point" data-point="Сегодня"><div class="note-time-label"></div></div><div class="feed-note-wrapper feed-note-wrapper-contact_created feed-note-wrapper_system feed-note-wrapper_grouped" data-id="01m0fcvd95ar4v282c3ct587zb"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-field_changed feed-note-wrapper_system" data-id="01m0fcvdacg11hngtj1gpr38es"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-field_changed feed-note-wrapper_system" data-id="01m0fcvdvz7ebewzbahf7vw2g2"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-field_changed feed-note-wrapper_system" data-id="01m0fcvdwhrwcfj09vb0cmatk3"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-tag_event feed-note-wrapper_system" data-id="01m0fcvdxg84ghj86ybnyg211q"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-field_changed feed-note-wrapper_system" data-id="01m0fcvep7v40yre5re8yrgtc5"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-call_in_out " data-id="01m0fcvha8w588mpwa8r5zatx6"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-call_in_out feed-note-wrapper-grouped-complex" data-id="01m0fdzzarg4s7cyrrw57s1b5z"><div class="feed-note-grouped-complex__accordion"></div><div class="js-grouped-subviews feed-note__body-subviews "></div></div><div class="feed-note-wrapper feed-note-wrapper-field_changed feed-note-wrapper_system" data-id="01m0ffqexwaw1dz9wqgbhas22g"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-lead_status_changed feed-note-wrapper_system" data-id="01m0ffqey2xfwfe53qcdnzfbx5"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-note " data-id="01m0ffqgw6qxd54th4fex63dsp"><div class="js-note  feed-note-fixer"></div></div><div class="feed-note-wrapper feed-note-wrapper-task " data-id="ID"><div class="js-note  feed-note-fixer"></div></div></div><div class="notes-wrapper__online feed-note-wrapper feed-note-wrapper_grouped"></div><div class="notes-wrapper__filter-and-chat-users js-notes-filter-and-chat-users"><div class="notes-wrapper__filter-and-chat-users-inner"><div class="notes-wrapper__filter-and-chat-users-inner__buttons"></div></div></div><div class="notes-wrapper__tasks empty"><div class="js-future-tasks-fixable notes-wrapper__tasks-inner-wrapper notes-wrapper__tasks-inner custom-scroll js-tasks"></div></div><div class="notes-wrapper__reaction-notification"></div></div></div><div class="feed-compose minimized" data-scroll-calc="y" style="right: 21px;"><div class="js-tip-holder"><div class="tips js-tip feed-compose-switcher__tip tips_has-selected tips_selected-right" id=""><div class="tips__inner custom-scroll js-tip-items"><div class="tips-item js-tips-item js-switcher-chat hidden  " data-id="chat" data-forced="" data-value="" data-suggestion-type=""></div><div class="tips-item js-tips-item js-switcher-email hidden  " data-id="email" data-forced="" data-value="" data-suggestion-type=""></div><div class="tips-item js-tips-item js-switcher-note  tips-item_selected " data-id="note" data-forced="" data-value="" data-suggestion-type=""></div><div class="tips-item js-tips-item js-switcher-task   " data-id="task" data-forced="" data-value="" data-suggestion-type=""></div><div class="tips-item js-tips-item js-switcher-appointment hidden  " data-id="appointment" data-forced="" data-value="" data-suggestion-type=""></div></div></div></div><input type="hidden" class="js-changes-skip" name="feed-compose-switcher" value="note"><div class="feed-compose__inner"><div class="js-note feed-compose_note" data-dnd-before="Перенесите сюда файлы, чтобы прикрепить их" data-dnd-after="Отпустите клавишу мыши, чтобы прикрепить файлы"><div class="js-control-contenteditable control-contenteditable feed-compose__message-wrapper custom-scroll"><div class="js-control-contenteditable-clearer control-contenteditable__clearer"></div><div class="feed-control__voice-container"></div><input type="hidden" class="js-control-contenteditable-input " name="text" value=""><div class="control-contenteditable__area  feed-compose__message" contenteditable="true" data-hint="Введите текст"></div></div><div class="feed-compose__actions"><div class="feed-compose__attaches js-attachments"></div><div class="feed-note__actions"></div></div></div></div></div><div class="notes-wrapper__compose-bottom" data-scroll-calc="y" style="right: 21px;"></div><div class="notes-wrapper__unseen-count js-unseen-count" data-text="Новых сообщений"></div></div></div>
+<script></script></div>
+
+<!-- card-holder — пример 3, страница: contacts-list -->
+<div id="card_holder" class="card-holder " style="display:none"></div>

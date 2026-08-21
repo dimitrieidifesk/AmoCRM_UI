@@ -1,0 +1,49 @@
+.auth_form_wrapper {
+  color:var(--color-steel-mist);
+  background:#162b3a;
+}
+.auth_form:before {
+  background-image:url(/frontend/images/interface/i/amocrm.svg);
+}
+.auth_form.auth_kommo:before {
+  background-image:url(/frontend/images/interface/i/auth/logo-kommo_150x150.png);
+}
+.auth_form__sso_text_wrapper {
+  color:#ffffff;
+}
+.auth_mfa-resend,
+.auth_recovery-resend {
+  color:var(--color-dodger-blue);
+}
+.auth_mfa-error {
+  color:var(--color-begonia);
+}
+.auth_form__forgot_password {
+  color:#2e4567;
+}
+.auth_form__field_wrapper-sso {
+  background:#6ba572;
+}
+.auth_form__submit,
+.auth_form__lockout-enable,
+.auth__mfa-active-confirm {
+  border:none;
+  background:#1891d4;
+  color:#ffffff;
+}
+.auth_form__register,
+.auth_form__lockout-switch,
+.auth_form__lockout-back {
+  background:#162b3a;
+  border:1px solid #2b4a5d;
+  color:#ffffff;
+}
+.auth_form .icon-checkbox {
+  background:transparent;
+}
+.auth_form .icon-checkbox-label {
+  color:var(--color-steel-mist);
+}
+.auth_form__error {
+  color:#f37575;
+}

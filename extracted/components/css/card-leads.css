@@ -1,0 +1,41 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers,.card-leads {box-sizing:border-box;position:relative}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .pipeline_leads__item,.card-leads .pipeline_leads__item {border:0;border-bottom:1px solid var(--palette-border-primary);border-radius:0;cursor:pointer;margin-bottom:0;padding:20px var(--fields_side_padding)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .pipeline_leads__item:first-child,.card-leads .pipeline_leads__item:first-child {padding-top:6px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .pipeline_leads__middle-block,.card-leads .pipeline_leads__middle-block {height:auto;margin-top:8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .pipeline_leads__task-days,.card-leads .pipeline_leads__task-days {margin-right:5px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .leads__task-days-container,.card-leads .leads__task-days-container {align-items:center;display:flex}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .pipeline_leads__tags,.card-leads .pipeline_leads__tags {align-items:center;flex-wrap:nowrap;margin:0;padding:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .pipeline-select-wrapper,.card-leads .pipeline-select-wrapper {min-height:inherit}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .linked-form__field__label_quick-add-budget,.card-leads .linked-form__field__label_quick-add-budget {margin-right:20px;width:auto!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .pipeline_leads__price,.card-leads .pipeline_leads__price {display:inline-block;font-size:15px;margin-right:-1px;vertical-align:top;white-space:nowrap}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .pipeline_leads__lead-title-text,.card-leads .pipeline_leads__lead-title-text {color:var(--palette-text-primary);font-size:15px;font-weight:700;max-width:90%}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-customers .pipeline_leads__top-block,.card-leads .pipeline_leads__top-block {align-items:center}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.files-modal-linked-entities .card-leads .pipeline_leads__item:first-child {padding-top:4px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.files-modal-linked-entities .card-leads .pipeline_leads__item:last-child {border-bottom:none;padding-bottom:6px}

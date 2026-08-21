@@ -1,0 +1,12 @@
+.button-input__context-menu__item-checkable .svg-cards--talks-labels-dims {
+  stroke:#2e3640;
+}
+.button-input__context-menu__item-checkable[data-checkable-checked] .svg-cards--talks-labels-dims {
+  stroke:currentColor;
+}
+.inbox-messaging-card-header .svg-cards--close-dims,.inbox-messaging-card-header .svg-common--hamburger-dims {
+  color:#fff;
+}
+.profile_messengers-item .social-icon .svg-cards--social-icon--whatsapp-dims {
+  fill:#fff;
+}

@@ -1,0 +1,83 @@
+.control-wysiwyg__toolbar--item .tips-item {
+  color:var(--palette-text-primary);
+}
+.tips_keyboard .tips-item:hover:not(.tips-item_selected-keyboard) {
+  background-color:var(--palette-background-primary);
+}
+.tips_mouse .tips-item_selected-keyboard:not(:hover) {
+  background-color:var(--palette-background-primary);
+}
+.tips-item.js-tips-item:active {
+  background-color:var(--palette-background-default);
+}
+.tips-item.js-tips-item:hover {
+  background-color:var(--palette-background-default);
+}
+.tips-item_hovered {
+  background-color:var(--palette-background-default);
+}
+.tips-item_disabled.js-tips-item {
+  color:var(--palette-text-secondary-dark);
+}
+.tips-item_disabled.js-tips-item:hover {
+  background:var(--palette-background-primary);
+}
+.tips-item a,.tips-item a:active,.tips-item a:hover {
+  color:var(--palette-text-primary);
+}
+.tips-item[data-type=copy] .svg-icon {
+  fill:#000;
+}
+.tips-item_selected {
+  background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5IiBoZWlnaHQ9IjciIHZpZXdCb3g9IjAgMCA5IDciPjxwYXRoIGQ9Ik05LjAxLjczIDMuMTMyIDcuMDFsLS4xLS4xMS0uMS4xMS0yLjkzOS0zLjE0LjY5My0uNzQgMi4zNDggMi41MUw4LjMyLS4wMVoiLz48L3N2Zz4=);
+}
+.tips-item_selected-keyboard {
+  background-color:var(--palette-background-default);
+}
+.tips-item_title {
+  color:#9ca5a7;
+}
+html.touch .tips-item:active {
+  background-color:none;
+}
+.list-sort-dialog .tips-item_sort {
+  color:#a3acae;
+}
+.list-sort-dialog .tips-item_filter {
+  color:#a3acae;
+}
+.list-sort-dialog .tips-item_field-switcher {
+  color:#a3acae;
+}
+.list-sort-dialog .tips-item_list-divider {
+  background:#ebedee;
+}
+.list-sort-dialog .tips-item_selected {
+  background-image:none;
+  color:#1b94d7;
+}
+.widget-box__header .select-to-bottom .tips-item_selected {
+  background-image:unset;
+  color:#4c8bf7;
+}
+.feed-context-menu__wrapper-up .feed-context-menu__item.tips-item:last-child:after {
+  background-color:inherit;
+  border:1px solid var(--palette-border-primary);
+}
+.feed-context-menu__item.tips-item {
+  background-color:var(--palette-background-primary);
+  color:var(--palette-text-primary);
+}
+.feed-context-menu__item.tips-item:first-child:before {
+  background-color:inherit;
+  border:1px solid var(--palette-border-primary);
+}
+.feed-context-menu__item.tips-item:hover {
+  background-color:var(--palette-background-default);
+}
+.feed-compose_amojo .control-contenteditable__suggestions-voice.tips-item.js-tips-item {
+  background:#ebf2ff;
+}
+.feed-compose_amojo .control-contenteditable__suggestions-voice.tips-item.js-tips-item:hover {
+  background:#a2c9fa;
+}

@@ -1,0 +1,8 @@
+/* css/67501.css */
+.icon-widgets-toggle-state {display:inline-block;height:100%;position:relative;vertical-align:middle;width:100%}
+
+/* css/67501.css */
+.icon-widgets-toggle-state:after {content:"";height:100%;left:0;position:absolute;top:0;width:100%}
+
+/* css/67501.css */
+.icon-widgets-toggle-state .add-widget-icon {margin-top:22px;fill:var(--palette-text-primary)}

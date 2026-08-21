@@ -1,0 +1,6 @@
+.kalendae .k-days span.k-out-of-month {
+  color:var(--palette-text-secondary-light);
+}
+.k-in-month.k-active~.k-out-of-month {
+  color:var(--palette-text-secondary-light);
+}

@@ -1,0 +1,935 @@
+/* css/67501.css */
+.filter-toggle-icon.icon {transition:transform .3s}
+
+/* css/67501.css */
+.operday__search__row .icon-close.icon {display:none}
+
+/* css/67501.css */
+.icon {background-image:url(/frontend/images/interface/sprite.png?eb327ee51ba2ad40d42a8a8f5020d3818b2f2247200d2d95d051bfff990e51d1);background-repeat:no-repeat;display:block}
+
+/* css/67501.css */
+.icon.icon-inline {display:inline-block}
+
+/* css/67501.css */
+.icon.icon-clock-red {background-position:0 0}
+
+/* css/67501.css */
+.icon.icon-login-checkbox-checked {background-position:0 -14px;height:20px;width:20px}
+
+/* css/67501.css */
+.icon.icon-login-checkbox {background-position:0 -35px;height:20px;width:20px}
+
+/* css/67501.css */
+.icon.icon-checkmark-green {background-position:0 -56px;height:14px;width:18px}
+
+/* css/67501.css */
+.icon.icon-clock-yellow {background-position:0 -71px;height:13px;width:13px}
+
+/* css/67501.css */
+.icon.icon-attach {background-position:0 -85px;height:17px;width:15px}
+
+/* css/67501.css */
+.icon.icon-calendar-2 {background-position:0 -103px;height:18px;width:19px}
+
+/* css/67501.css */
+.icon.icon-dots {background-position:0 -122px;height:5px;width:17px}
+
+/* css/67501.css */
+.icon.icon-eye {background-position:0 -128px;height:14px;width:18px}
+
+/* css/67501.css */
+.icon.icon-follow-up {background-position:0 -143px;height:17px;width:17px}
+
+/* css/67501.css */
+.icon.icon-checkbox {background-position:0 -161px;height:21px;width:21px}
+
+/* css/67501.css */
+.icon.icon-checkbox-checked {background-position:0 -183px;height:21px;width:21px}
+
+/* css/67501.css */
+.icon.icon-list {background-position:0 -205px}
+
+/* css/67501.css */
+.icon.icon-check-minus {background-position:0 -224px;height:21px;width:21px}
+
+/* css/67501.css */
+.icon.icon-mail {background-position:0 -246px;height:13px;width:17px}
+
+/* css/67501.css */
+.icon.icon-pencil {background-position:0 -260px;height:14px;width:14px}
+
+/* css/67501.css */
+.icon.icon-phone {background-position:0 -275px;height:14px;width:14px}
+
+/* css/67501.css */
+.icon.icon-case-red {background-position:0 -290px;height:14px;width:16px}
+
+/* css/67501.css */
+.icon.icon-plus {background-position:0 -305px;height:13px;width:13px}
+
+/* css/67501.css */
+.icon.icon-reassign {background-position:0 -319px;height:15px;width:15px}
+
+/* css/67501.css */
+.icon.icon-arrow-down {background-position:0 -335px;height:8px;width:12px}
+
+/* css/67501.css */
+.icon.icon-arrow-top {background-position:0 -344px;height:8px;width:12px}
+
+/* css/67501.css */
+.icon.icon-text {background-position:0 -353px;height:11px;width:14px}
+
+/* css/67501.css */
+.icon.icon-trash {background-position:0 -365px;height:17px;width:16px}
+
+/* css/67501.css */
+.icon.icon-v-dots-2 {background-position:0 -383px;height:5px;width:17px}
+
+/* css/67501.css */
+.icon.icon-v-dots {background-position:0 -389px;height:17px;width:5px}
+
+/* css/67501.css */
+.icon.icon-clear {background-position:0 -407px;height:12px;width:12px}
+
+/* css/67501.css */
+.icon.icon-v-ico {background-position:0 -420px;height:9px;width:14px}
+
+/* css/67501.css */
+.icon.icon-v-ico-2 {background-position:0 -430px;height:7px;width:10px}
+
+/* css/67501.css */
+.icon.icon-tags {background-position:0 -438px;height:12px;width:12px}
+
+/* css/67501.css */
+.icon.icon-delete-trash {background-position:0 -451px;height:13px;width:12px}
+
+/* css/67501.css */
+.icon.icon-modal-close {background-position:0 -465px;height:14px;width:13px}
+
+/* css/67501.css */
+.icon.icon-gray-trash {background-position:0 -480px;height:13px;width:12px}
+
+/* css/67501.css */
+.icon.icon-list {background-position:0 -494px;height:18px;width:20px}
+
+/* css/67501.css */
+.icon.icon-checkmark {background-position:0 -513px;height:14px;width:18px}
+
+/* css/67501.css */
+.icon.icon-arrow-left-big {background-position:0 -528px;height:19px;width:12px}
+
+/* css/67501.css */
+.icon.icon-up-arrow {background-position:0 -548px;height:7px;width:10px}
+
+/* css/67501.css */
+.icon.icon-clear-input {background-position:0 -556px;height:10px;width:9px}
+
+/* css/67501.css */
+.icon.icon-clock-blue {background-position:0 -567px;height:15px;width:15px}
+
+/* css/67501.css */
+.icon.icon-clock-red {background-position:0 -583px;height:13px;width:13px}
+
+/* css/67501.css */
+.icon.icon-clock-2 {background-position:0 -597px;height:18px;width:18px}
+
+/* css/67501.css */
+.icon.icon-handset1 {background-position:0 -616px;height:25px;width:25px}
+
+/* css/67501.css */
+.icon.icon-handset2 {background-position:0 -642px;height:13px;width:33px}
+
+/* css/67501.css */
+.icon.icon-off {background-position:0 -656px;height:15px;width:14px}
+
+/* css/67501.css */
+.icon.icon-pencil2 {background-position:0 -672px;height:14px;width:14px}
+
+/* css/67501.css */
+.icon.icon-close {background-position:0 -687px;height:13px;width:13px}
+
+/* css/67501.css */
+.icon.icon-tag-plus {background-position:0 -701px;height:5px;width:5px}
+
+/* css/67501.css */
+.icon.icon-lock {background-position:0 -707px;height:22px;width:16px}
+
+/* css/67501.css */
+.icon.icon-user {background-position:0 -730px;height:22px;width:19px}
+
+/* css/67501.css */
+.icon.icon-accept-green {background-position:0 -753px;height:14px;width:18px}
+
+/* css/67501.css */
+.icon.icon-modal-success {background-position:0 -768px;height:44px;width:68px}
+
+/* css/67501.css */
+.icon.icon-arrow-right {background-position:0 -813px;height:14px;width:9px}
+
+/* css/67501.css */
+.icon.icon-open-tasks {background-position:0 -828px;height:15px;width:15px}
+
+/* css/67501.css */
+.icon.icon-close-tasks {background-position:0 -844px;height:15px;width:15px}
+
+/* css/67501.css */
+.icon.icon-print {background-position:0 -860px;height:13px;width:14px}
+
+/* css/67501.css */
+.icon.icon-refresh-small {background-position:0 -874px;height:13px;width:13px}
+
+/* css/67501.css */
+.icon.icon-unlink {background-position:0 -888px;height:15px;width:17px}
+
+/* css/67501.css */
+.icon.icon-to-card {background-position:0 -904px;height:13px;width:16px}
+
+/* css/67501.css */
+.icon.icon-xls-file {background-position:0 -918px;height:126px;width:101px}
+
+/* css/67501.css */
+.icon.icon-vcard-file {background-position:0 -1045px;height:126px;width:101px}
+
+/* css/67501.css */
+.icon.icon-csv-file {background-position:0 -1172px;height:126px;width:101px}
+
+/* css/67501.css */
+.icon.icon-map-pointer {background-position:0 -1299px;height:16px;width:13px}
+
+/* css/67501.css */
+.icon.icon-in-new-window {background-position:0 -1316px;height:15px;width:18px}
+
+/* css/67501.css */
+.icon.icon-tag-plus-dark {background-position:0 -1332px;height:11px;width:11px}
+
+/* css/67501.css */
+.icon.icon-tag-plus-white {background-position:0 -1344px;height:11px;width:11px}
+
+/* css/67501.css */
+.icon.icon-note-excl {background-position:0 -1356px;height:18px;width:18px}
+
+/* css/67501.css */
+.icon.icon-note-note {background-position:0 -1375px;height:11px;width:14px}
+
+/* css/67501.css */
+.icon.icon-clock-blue-big {background-position:0 -1387px;height:18px;width:18px}
+
+/* css/67501.css */
+.icon.icon-arrow-next {background-position:0 -1406px;height:27px;width:27px}
+
+/* css/67501.css */
+.icon.icon-note-attach {background-position:0 -1434px;height:15px;width:13px}
+
+/* css/67501.css */
+.icon.icon-note-dropbox {background-position:0 -1450px;height:14px;width:17px}
+
+/* css/67501.css */
+.icon.icon-note-email {background-position:0 -1465px;height:13px;width:17px}
+
+/* css/67501.css */
+.icon.icon-note-sms {background-position:0 -1479px;height:16px;width:14px}
+
+/* css/67501.css */
+.icon.icon-camera {background-position:0 -1496px;height:23px;width:29px}
+
+/* css/67501.css */
+.icon.icon-task-complete {background-position:0 -1520px;height:11px;width:15px}
+
+/* css/67501.css */
+.icon.icon-pencil-light-gray {background-position:0 -1532px;height:14px;width:14px}
+
+/* css/67501.css */
+.icon.icon-zen-green {background-position:0 -1547px;height:23px;width:23px}
+
+/* css/67501.css */
+.icon.icon-dropbox-logo {background-position:0 -1571px;height:22px;width:23px}
+
+/* css/67501.css */
+.icon.icon-fb-blue {background-position:0 -1594px;height:26px;width:26px}
+
+/* css/67501.css */
+.icon.icon-widgets-toggler-off {background-position:0 -1621px;height:21px;width:26px}
+
+/* css/67501.css */
+.icon.icon-widgets-toggler {background-position:0 -1643px;height:21px;width:26px}
+
+/* css/67501.css */
+.icon.icon-note-download {background-position:0 -1665px;height:17px;width:21px}
+
+/* css/67501.css */
+.icon.icon-play {background-position:0 -1683px;height:21px;width:21px}
+
+/* css/67501.css */
+.icon.icon-sort-desc {background-position:0 -1705px;height:6px;width:10px}
+
+/* css/67501.css */
+.icon.icon-sort-asc {background-position:0 -1712px;height:6px;width:10px}
+
+/* css/67501.css */
+.icon.icon-mail-dark {background-position:0 -1719px;height:13px;width:17px}
+
+/* css/67501.css */
+.icon.icon-phone-dark {background-position:0 -1733px;height:14px;width:14px}
+
+/* css/67501.css */
+.icon.icon-status-change {background-position:0 -1748px;height:15px;width:15px}
+
+/* css/67501.css */
+.icon.icon-restore {background-position:0 -1764px;height:18px;width:15px}
+
+/* css/67501.css */
+.icon.icon-page-next {background-position:0 -1783px;height:13px;width:8px}
+
+/* css/67501.css */
+.icon.icon-page-prev {background-position:0 -1797px;height:13px;width:8px}
+
+/* css/67501.css */
+.icon.icon-search-cancel {background-position:0 -1811px;height:13px;width:13px}
+
+/* css/67501.css */
+.icon.icon-company {background-position:0 -1825px;height:17px;width:14px}
+
+/* css/67501.css */
+.icon.icon-locked {background-position:0 -1843px;height:9px;width:7px}
+
+/* css/67501.css */
+.icon.icon-white-close {background-position:0 -1853px;height:14px;width:13px}
+
+/* css/67501.css */
+.icon.icon-mastercard {background-position:0 -1868px;height:23px;width:38px}
+
+/* css/67501.css */
+.icon.icon-visa {background-position:0 -1892px;height:12px;width:36px}
+
+/* css/67501.css */
+.icon.icon-yoomoney {background-position:0 -1905px;height:23px;width:50px}
+
+/* css/67501.css */
+.icon.icon-webmoney {background-position:0 -1929px;height:20px;width:74px}
+
+/* css/67501.css */
+.icon.icon-qiwiwallet {background-position:0 -1950px;height:21px;width:53px}
+
+/* css/67501.css */
+.icon.icon-buy-users-cart {background-position:0 -1972px;height:23px;width:26px}
+
+/* css/67501.css */
+.icon.icon-paypal-payment {background-position:0 -1996px;height:19px;width:26px}
+
+/* css/67501.css */
+.icon.icon-bank-card-payment {background-position:0 -2016px;height:29px;width:26px}
+
+/* css/67501.css */
+.icon.icon-user-cart-close {background-position:0 -2046px;height:18px;width:17px}
+
+/* css/67501.css */
+.icon.icon-amoform-checkbox-hide {background-position:0 -2065px;height:22px;width:22px}
+
+/* css/67501.css */
+.icon.icon-amoform-checkbox-inform {background-position:0 -2088px;height:22px;width:22px}
+
+/* css/67501.css */
+.icon.icon-amoforms-setting-active {background-position:0 -2111px;height:21px;width:21px}
+
+/* css/67501.css */
+.icon.icon-amoforms-setting {background-position:0 -2133px;height:21px;width:21px}
+
+/* css/67501.css */
+.icon.icon-icon-text {background-position:0 -2155px;height:14px;width:16px}
+
+/* css/67501.css */
+.icon.icon-amoforms {background-position:0 -2170px;height:16px;width:16px}
+
+/* css/67501.css */
+.icon.icon-icon-image {background-position:0 -2187px;height:19px;width:19px}
+
+/* css/67501.css */
+.icon.icon-icon-image-upload {background-position:0 -2207px;height:20px;width:19px}
+
+/* css/67501.css */
+.icon.icon-call-link-download {background-position:0 -2228px;height:17px;width:21px}
+
+/* css/67501.css */
+.icon.icon-call-link-listen {background-position:0 -2246px;height:21px;width:21px}
+
+/* css/67501.css */
+.icon.icon-call-result-failed {background-position:0 -2268px;height:12px;width:12px}
+
+/* css/67501.css */
+.icon.icon-call-result-success {background-position:0 -2281px;height:14px;width:15px}
+
+/* css/67501.css */
+.icon.icon-call-type-inbound {background-position:0 -2296px;height:19px;width:19px}
+
+/* css/67501.css */
+.icon.icon-call-type-outbound {background-position:0 -2316px;height:19px;width:19px}
+
+/* css/67501.css */
+.icon.icon-save-and-create {background-position:0 -2336px;height:14px;width:17px}
+
+/* css/67501.css */
+.icon.icon-call-link-stop {background-position:0 -2351px;height:21px;width:21px}
+
+/* css/67501.css */
+.icon.icon-tour-form-functionality {background-position:0 -2373px;height:23px;width:27px}
+
+/* css/67501.css */
+.icon.icon-arrow-left-2 {background-position:0 -2397px;height:10px;width:7px}
+
+/* css/67501.css */
+.icon.icon-merge-action {background-position:0 -2408px;height:14px;width:14px}
+
+/* css/67501.css */
+.icon.icon-arrow-right-2 {background-position:0 -2423px;height:10px;width:7px}
+
+/* css/67501.css */
+.icon.icon-dash-ssl {background-position:0 -2434px;height:21px;width:17px}
+
+/* css/67501.css */
+.icon.icon-note-gear {background-position:0 -2456px;height:18px;width:18px}
+
+/* css/67501.css */
+.icon.icon-right-arrow {background-position:0 -2475px;height:15px;width:16px}
+
+/* css/67501.css */
+.icon.icon-tour-form-security {background-position:0 -2491px;height:25px;width:19px}
+
+/* css/67501.css */
+.icon.icon-tour-form-calendar {background-position:0 -2517px;height:23px;width:22px}
+
+/* css/67501.css */
+.icon.icon-mail-box {background-position:0 -2541px;height:14px;width:16px}
+
+/* css/67501.css */
+.icon.icon-add-lead {background-position:0 -2556px;height:17px;width:17px}
+
+/* css/67501.css */
+.icon.icon-add-user {background-position:0 -2574px;height:17px;width:17px}
+
+/* css/67501.css */
+.icon.icon-arrow-down-expand {background-position:0 -2592px;height:7px;width:10px}
+
+/* css/67501.css */
+.icon.icon-chain {background-position:0 -2600px;height:10px;width:19px}
+
+/* css/67501.css */
+.icon.icon-star-dark-grey {background-position:0 -2611px;height:16px;width:17px}
+
+/* css/67501.css */
+.icon.icon-arrow-up-contract {background-position:0 -2628px;height:7px;width:10px}
+
+/* css/67501.css */
+.icon.icon-hand-cursor {background-position:0 -2636px;height:27px;width:31px}
+
+/* css/67501.css */
+.icon.icon-hint-arrow-angle {background-position:0 -2664px;height:83px;width:177px}
+
+/* css/67501.css */
+.icon.icon-attachment {background-position:0 -2748px;height:21px;width:19px}
+
+/* css/67501.css */
+.icon.icon-valid-field {background-position:0 -2770px;height:16px;width:16px}
+
+/* css/67501.css */
+.icon.icon-attachment-icon {background-position:0 -2787px;height:16px;width:14px}
+
+/* css/67501.css */
+.icon.icon-stop {background-position:0 -2804px;height:21px;width:21px}
+
+/* css/67501.css */
+.icon.icon-unsorted-decline {background-position:0 -2826px;height:13px;width:13px}
+
+/* css/67501.css */
+.icon.icon-note-email-sent {background-position:0 -2840px;height:12px;width:16px}
+
+/* css/67501.css */
+.icon.icon-multi-read {background-position:0 -2853px;height:15px;width:15px}
+
+/* css/67501.css */
+.icon.icon-dashboard-todo-tile-danger {background-position:0 -2869px;height:16px;width:16px}
+
+/* css/67501.css */
+.icon.icon-mail-reply {background-position:0 -2886px;height:12px;width:13px}
+
+/* css/67501.css */
+.icon.icon-note-chat {background-position:0 -2899px;height:15px;width:18px}
+
+/* css/67501.css */
+.icon.icon-unsorted-title-chats--grey {background-position:0 -2915px;height:15px;width:18px}
+
+/* css/67501.css */
+.icon.icon-dashboard-tile-settings {background-position:0 -2931px;height:16px;width:16px}
+
+/* css/67501.css */
+.icon.icon-logout {background-position:0 -2948px;height:15px;width:14px}
+
+/* css/67501.css */
+.icon.icon-mailing {background-position:0 -2964px;height:12px;width:16px}
+
+/* css/67501.css */
+.icon.icon-unsorted-title-chats--blue {background-position:0 -2977px;height:15px;width:18px}
+
+/* css/67501.css */
+.icon.icon-note-site-visit {background-position:0 -2993px;height:17px;width:17px}
+
+/* css/67501.css */
+.icon.icon-arrow-down-expand-white {background-position:0 -3011px;height:7px;width:10px}
+
+/* css/67501.css */
+.icon.icon-arrow-up-contract-white {background-position:0 -3019px;height:7px;width:10px}
+
+/* css/67501.css */
+.icon.icon-lock-grey {background-position:0 -3027px;height:16px;width:13px}
+
+/* css/67501.css */
+.icon.icon-settings-gear-small--white {background-position:0 -3044px;height:16px;width:16px}
+
+/* css/67501.css */
+.icon.icon-dots-white {background-position:0 -3061px;height:17px;width:5px}
+
+/* css/67501.css */
+.icon.icon-forward-lock {background-position:0 -3079px;height:15px;width:18px}
+
+/* css/67501.css */
+.icon.icon-open-lock {background-position:0 -3095px;height:16px;width:13px}
+
+/* css/67501.css */
+.icon.icon-mail-lock {background-position:0 -3112px;height:16px;width:19px}
+
+/* css/67501.css */
+.icon.icon-modal-chats-vk {background-position:0 -3129px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-modal-chats-jivosite {background-position:0 -3167px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-modal-chats-olark {background-position:0 -3205px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-chat-integrations-success {background-position:0 -3243px;height:25px;width:25px}
+
+/* css/67501.css */
+.icon.icon-modal-chats-jivosite-active {background-position:0 -3269px;height:35px;width:111px}
+
+/* css/67501.css */
+.icon.icon-modal-chats-olark-active {background-position:0 -3305px;height:51px;width:111px}
+
+/* css/67501.css */
+.icon.icon-dots-card {background-position:0 -3357px;height:4px;width:14px}
+
+/* css/67501.css */
+.icon.icon-unsorted-cbh-install {background-position:0 -3362px;height:53px;width:175px}
+
+/* css/67501.css */
+.icon.icon-add-contact-new {background-position:0 -3416px;height:12px;width:10px}
+
+/* css/67501.css */
+.icon.icon-dots-2 {background-position:0 -3429px;height:4px;width:14px}
+
+/* css/67501.css */
+.icon.icon-company-userpic {background-position:0 -3434px;height:11px;width:12px}
+
+/* css/67501.css */
+.icon.icon-white-pencil {background-position:0 -3446px;height:8px;width:8px}
+
+/* css/67501.css */
+.icon.icon-unsorted-button {background-position:0 -3455px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-unsorted-form {background-position:0 -3493px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-unsorted-mail {background-position:0 -3531px;height:28px;width:37px}
+
+/* css/67501.css */
+.icon.icon-unsorted-onlinePBX {background-position:0 -3560px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-unsorted-salesbot {background-position:0 -3598px;height:65px;width:115px}
+
+/* css/67501.css */
+.icon.icon-unsorted-mailchimp {background-position:0 -3664px;height:22px;width:22px}
+
+/* css/67501.css */
+.icon.icon-unsorted-callbackhunter {background-position:0 -3687px;height:79px;width:81px}
+
+/* css/67501.css */
+.icon.icon-unsorted-mailparsing {background-position:0 -3767px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-mail-mailru {background-position:0 -3805px;height:15px;width:18px}
+
+/* css/67501.css */
+.icon.icon-modal-chats-skype {background-position:0 -3821px;height:37px;width:38px}
+
+/* css/67501.css */
+.icon.icon-unsorted-gmail {background-position:0 -3859px;height:27px;width:37px}
+
+/* css/67501.css */
+.icon.icon-mail-outlook {background-position:0 -3887px;height:17px;width:17px}
+
+/* css/67501.css */
+.icon.icon-unsorted-mailru {background-position:0 -3905px;height:27px;width:37px}
+
+/* css/67501.css */
+.icon.icon-whatsapp {background-position:0 -3933px;height:34px;width:146px}
+
+/* css/67501.css */
+.icon.icon-mail-gmail {background-position:0 -3968px;height:13px;width:17px}
+
+/* css/67501.css */
+.icon.icon-unsorted-outlook {background-position:0 -3982px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-mail-yahoo {background-position:0 -4020px;height:15px;width:18px}
+
+/* css/67501.css */
+.icon.icon-unsorted-rambler {background-position:0 -4036px;height:25px;width:37px}
+
+/* css/67501.css */
+.icon.icon-mail-yandex {background-position:0 -4062px;height:13px;width:18px}
+
+/* css/67501.css */
+.icon.icon-unsorted-yahoo {background-position:0 -4076px;height:25px;width:37px}
+
+/* css/67501.css */
+.icon.icon-mail-attachment {background-position:0 -4102px;height:10px;width:9px}
+
+/* css/67501.css */
+.icon.icon-mail-mailru-large {background-position:0 -4113px;height:28px;width:37px}
+
+/* css/67501.css */
+.icon.icon-unsorted-yandex {background-position:0 -4142px;height:27px;width:37px}
+
+/* css/67501.css */
+.icon.icon-mail-outlook-large {background-position:0 -4170px;height:38px;width:37px}
+
+/* css/67501.css */
+.icon.icon-unsorted-maildefault {background-position:0 -4209px;height:27px;width:37px}
+
+/* css/67501.css */
+.icon.icon-mail-yahoo-large {background-position:0 -4237px;height:30px;width:37px}
+
+/* css/67501.css */
+.icon.icon-unsorted-icloud {background-position:0 -4268px;height:27px;width:37px}
+
+/* css/67501.css */
+.icon.icon-facebook-plus-messenger {background-position:0 -4296px;height:135px;width:199px}
+
+/* css/67501.css */
+.icon.icon-mail-gmail-large {background-position:0 -4432px;height:28px;width:37px}
+
+/* css/67501.css */
+.icon.icon-mail-yandex-large {background-position:0 -4461px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-google-small {background-position:0 -4499px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-facebook-small {background-position:0 -4537px;height:37px;width:38px}
+
+/* css/67501.css */
+.icon.icon-google-logo {background-position:0 -4575px;height:136px;width:200px}
+
+/* css/67501.css */
+.icon.icon-google-logo-medium {background-position:0 -4712px;height:41px;width:41px}
+
+/* css/67501.css */
+.icon.icon-mail-maildefault-large {background-position:0 -4754px;height:27px;width:37px}
+
+/* css/67501.css */
+.icon.icon-gradient-instagram {background-position:0 -4782px;height:138px;width:200px}
+
+/* css/67501.css */
+.icon.icon-modal-chats-instagram {background-position:0 -4921px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-unsorted-vk {background-position:0 -4959px;height:37px;width:37px}
+
+/* css/67501.css */
+.icon.icon-modal-dp-instagram {background-position:0 -4997px;height:148px;width:199px}
+
+/* css/67501.css */
+.icon.icon-site-button {background-position:0 -5146px;height:53px;width:53px}
+
+/* css/67501.css */
+.icon.icon-write-first {background-position:0 -5200px;height:19px;width:19px}
+
+/* css/67501.css */
+.icon.icon-instagram-business-comments-source {background-position:0 -5220px;height:37px;width:37px}
+
+/* css/67501.css */
+@media (-webkit-min-device-pixel-ratio:1.5),all and (-moz-min-device-pixel-ratio:1.5),all and (min-device-pixel-ratio:1.5),only screen and (-webkit-min-device-pixel-ratio:2),only screen and (min-resolution:192dpi),only screen and (min-resolution:2dppx) {
+  .icon {background-image:url(/frontend/images/interface/sprite2x.png?7052d95995ec352ed3282c8a4d233f090f244ac5d93abadd7125bf2cf145edc8);background-size:199px auto}
+}
+
+/* css/67501.css */
+.button-input-inner .icon,.button-input-inner .svg-icon {margin-right:7px}
+
+/* css/67501.css */
+.button-input.button-input-disabled .icon,.button-input.button-input-disabled:after {display:none}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-inner .icon:not(.icon-right) {margin-right:0}
+}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-inner.filter-sidebar .icon.filter-icon {left:-3px;top:-10px}
+}
+
+/* css/67501.css */
+.control-toggler__button .icon {display:inline-block;margin-left:5px;position:absolute;right:15px;vertical-align:top}
+
+/* css/67501.css */
+.control-toggler__item:not(.control-toggler__button) .icon {display:inline-block;margin-left:9px;vertical-align:top}
+
+/* css/67501.css */
+.responsive-toggler-container a.control-toggler__item span:not(.icon) {margin-left:-4px;overflow:hidden;text-overflow:ellipsis;width:calc(100% + 8px)}
+
+/* css/67501.css */
+.responsive-toggler-container label.control-toggler__item span:not(.icon) {display:block;overflow:hidden;text-overflow:ellipsis;width:100%}
+
+/* css/67501.css */
+.responsive-toggler-container .control-toggler:not(.need-expand-icon) a.control-toggler__item span:not(.icon) {display:block}
+
+/* css/67501.css */
+.responsive-toggler-container .control-toggler:not(.need-expand-icon) a.control-toggler__item.hidden-toggler-item span:not(.icon) {display:inline}
+
+/* css/67501.css */
+.responsive_toggler .control-toggler__item_icon-only .icon.icon-heading {display:none;margin-left:0;vertical-align:middle}
+
+/* css/67501.css */
+.task-type-name-with-icon__icon .icon,.task-type-name-with-icon__icon svg {transform:scale(.8)}
+
+/* css/67501.css */
+.task-type-name-with-icon__icon .icon.icon-follow-up {height:17px;width:16px}
+
+/* css/67501.css */
+.task-type-name-with-icon__icon .icon.icon-case-red {height:13px;width:15px}
+
+/* css/67501.css */
+.box-unsorted-off__line .icon {vertical-align:middle}
+
+/* css/67501.css */
+.pipeline_items__list .box-unsorted-off[data-class=mail] .box-unsorted-off__line .icon {margin:2px 0 0 -26px}
+
+/* css/67501.css */
+.pipeline_items__list .box-unsorted-off[data-class=telephony] .box-unsorted-off__line .icon {margin-left:-1px}
+
+/* css/67501.css */
+.pipeline_items__list .box-unsorted-off[data-class=form] .box-unsorted-off__line .icon {margin-top:2px}
+
+/* css/67501.css */
+.filter_items__handle .icon {left:16px;position:absolute;top:16px}
+
+/* css/67501.css */
+.list-body-is-trash .list-row__template-name__table-wrapper__name .icon,.list-body-is-trash .list-row__template-name__table-wrapper__name .spacer,.list-body-is-trash .list-row__template-name__table-wrapper__name .todo_marker-days {display:none}
+
+/* css/67501.css */
+.list-events .icon.note-icon.event-field-note-icon {top:13px}
+
+/* css/67501.css */
+.list-events .icon.note-icon.event-field-note-icon.icon-note-excl,.list-events .icon.note-icon.event-field-note-icon.icon-note-site-visit {top:10px}
+
+/* css/67501.css */
+.list-events .icon.note-icon.event-field-note-icon.icon-phone {top:18px}
+
+/* css/67501.css */
+.event-call span:not(.icon) {vertical-align:super}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.qualify-info__fast_about .icon {left:0;position:absolute;top:5px}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.qualify-info__fast_about .icon.icon-tour-form-security {left:2px;top:6px}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.qualify-info__fast_about .icon.icon-tour-form-functionality {left:1px;opacity:.4;top:3px}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note--mail-actions-button .icon {left:0;position:absolute;top:0}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.js-note-mail-reply .icon {top:2px}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-edit__actions__attach-btn .icon {margin:-4px 6px 0 0;vertical-align:middle}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-call_in_out .icon {vertical-align:middle}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-call_in_out-duration .icon {margin-top:-2px}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-call_in_out-download .icon {margin-top:-3px}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-chat_text .audio_wrapper .download_icon .icon {top:2px}
+
+/* css/chunks/67044.575f4b23bf43da81.css */
+.import_proc__process_wrapper__try_again .icon.icon-restore {position:relative;top:2px;transform:scaleX(-1)}
+
+/* css/chunks/67044.575f4b23bf43da81.css */
+.import_proc__show_prev .icon {background:url(/frontend/images/interface/i/import_beta/show_prev.png?e354912a7b19ed86ad4c00f1d9c58cc83954ed8c59c97779f6d9fd7affadd3e6);background-size:cover;height:24px;width:19px}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.modal-payment_method__container .modal-body__close,.modal_payment_choose .icon.icon-modal-close {padding:0;right:-10px;top:-10px;z-index:1}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.payment-method_icons .icon.icon-visa {margin-bottom:5px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.r-by-activities__todos-item-header .icon {flex-shrink:0;position:relative}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.r-by-activities__todos-item-header .icon.icon-case-red,.r-by-activities__todos-item-header .icon.icon-follow-up {top:-2px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.call_analytics_record>.call_analytics_text.icon--play {position:relative;top:-1px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.icon.icon-call-link-download {position:relative;top:-3px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.goals_report__settings_button .icon {padding-right:14px;vertical-align:top}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.payment .billing_form-packages-item--file_storage .icon_multiply {left:3px;margin-left:15px;margin-right:21px}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.calculator_description .icon_multiply {margin-left:21px;margin-right:15px}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.icon_multiply {background-image:url(/frontend/images/interface/billing/cross.svg?4548dcca98d77d3d0ad6d8ea7a1abff479dbbdebb6a4de1593f5c70aec2a2076);background-position:50%;background-repeat:no-repeat;display:inline-block;height:10px;left:-3px;position:relative;width:10px}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.icon_equals,.icon_multiply {margin:0 18px}
+
+/* css/chunks/billing_global.2439c79d765a6590.css */
+.icon_multiply {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHCAYAAADEUlfTAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA25pVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDpkNzQ0NDQyNS00MTk4LTQ5NTItYmY1Yy0yZmZkYTg0NDM4ODAiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6OTc3RTE2MkUxMERCMTFFNEFBRkJFRTBFMTVGOTcyRTEiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6OTc3RTE2MkQxMERCMTFFNEFBRkJFRTBFMTVGOTcyRTEiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpGMEU5QTg4RTVDMEVFNDExOTRDRTkwRTBEQ0IxQzAyQiIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDpkNzQ0NDQyNS00MTk4LTQ5NTItYmY1Yy0yZmZkYTg0NDM4ODAiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6/mNiRAAAAVUlEQVR42mxNyw6AMAjryH5Ib+44v3tXj/5SBQJuJpIU6CMptqNTAZIfmC4AioJ7O5GjP02vwTPgNzjkvgbWQBpu2ooAl4BrxcqzA3Ocy4/xVjwCDAC31yhgwiMBIgAAAABJRU5ErkJggg==);background-repeat:no-repeat;display:inline-block;height:7px;width:7px}
+
+/* css/chunks/billing_global.2439c79d765a6590.css */
+.icon_equals,.icon_multiply {margin:0 4px}
+
+/* css/chunks/billing_global.2439c79d765a6590.css */
+.bexs__checkout .icon {background-position:0 -1852px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder .card-top-name__right__more .icon.icon-save-and-create {left:-1px;margin-right:4px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-task__type-wrapper_with-border .task-type-name-with-icon .icon {transform:inherit}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.js-call-play.amo-player--loading-ajax .js-icon-play,.js-call-play.amo-player--loading-ajax .js-icon-stop,.js-call-play.icon--play .js-icon-stop,.js-call-play.icon--play .player-loading,.js-call-play.icon--stop .js-icon-play,.js-call-play.icon--stop .player-loading {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.modal-body__trash-holder .icon {margin-right:-36px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.merge-form__table-secret .icon {display:inline-block;vertical-align:middle}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-multiple-actions__item-more .icon {margin-top:6px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .icon.icon-calendar-2 {background:var(--palette-background-primary) url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNyIgYmFzZVByb2ZpbGU9ImZ1bGwiIHZpZXdCb3g9IjAgMCAxNiAxNyIvPg==) no-repeat 0 0;height:15px;width:16px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_widgets-input>.icon {left:10px;position:absolute;top:8px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .icon.icon-conversion-chart {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAMCAMAAAA9Ie/xAAAAz1BMVEUAAAAqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1pHtY6HAAAARXRSTlMAs6EQgg99pB2EAhyvgxqunxRbZmCasjILsTAKopETRhJDhwelhgF5UDxPOLA7bwiebQacOoUEX1mtNJiUF6otGYB7pydepZfJAAAAnklEQVR4AY3QxbLCQBCF4e57CQMhuDBAcHeX4ML7PxNFVffIjrP6ZupfNSDt7x9CTAfCRBGB75AXdWMeMe4mksRU2oowA1nNHDPvWFGhKAWxVK74/F2VZoSiVldsNJnYalNET7fD7PZ8JvataDBUHI0VJ1Mzms0XzOVqzfQ2YETb3V7zwAyOYEQnqY5zlpeAeL2BEYk7PDSfxNcbft0HxGwMJni+vXIAAAAASUVORK5CYII=);height:7px;width:21px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .icon.icon-conversion-chart--active {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAMCAMAAAA9Ie/xAAAA51BMVEUAAAAqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1rcPFbnAAAATHRSTlMA5he55Ray6im8Ayj6uiX44x2CkYGJ2xX9RxD8RQ7nzw8bZOkaX8EKwOu/AqxyVXFQ+1SeC+GbCN75Ur0Gh3/2StjTIffyQCS2r+44V5dg8gAAAKBJREFUeAGN0MUSwkAMxvEgsFDcvRR3d3fP+z8Pw0zS7t74Tr/J/E8BpNns4CA6XeAmCg/8hjyv5vMTA1owRAxHlAijEGPGIcFMppQonckKYi5f0PlcNOQIRanMrFRrTKw35AibWovZ7uhM7CpRr29yMDQ5GsvRZDpjzhdL5moNUrTZ7izumYcjSNHJMJ9zNi5X4u0OUiQe8LT4Ir4/8O++jCxf+A4CKsIAAAAASUVORK5CYII=);height:7px;width:21px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .icon.icon-pie-chart {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAMAAADW3miqAAAA6lBMVEUqQ1r///8qQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1obM9DOAAAATnRSTlMAAAECAwQHCAkNFBUXGx4gIiQlKzAzNTg8PT4/QUJERUlKTk9UWFpbXV9kZWZnaGlrbnBzdXx+g4WHiImKjJKVlpqbn6Clpqerra6vsrP/je7LAAABXklEQVR42pXUeTcCURiA8VcrCcUoSmiTbKVlKi2EpmV6vv/XwT2Mbs0Uz9+/c889713Erc5s2MxHRbX1mTsCoG38AYEZ+QPCMlaQL3ZWuNQQ9qmOjmpjYKAjbGMBHfYAF4QV+UGB8hxei/HrVYT5jcIteEv5RK5cEIZCoS7UwyIeqK1QA0oinoiv2V/AjaxDeZEdi65/LWqKlLD3ZC0aStCiKuvRTBKwv4weB3pyx7PoSE+dXZ/KZjQiuxlB8t9o0tE7V2hGehEtV1BoSPEXHd9qPcCZQk1M8SoOMYXyTEJeqMjYr1AUMh7G90pNFJI2LwF3lIKjb2RAztWE3+g5j9NkeuCG6swPHRSxeN9dNVdQFgeJYfO+vJb/BlqBBSQnNtOctvu9J+ht67+KYcFLxpnXftWGRkh0JBETmJjFdDKZrTwD1oW4fGJGm9+s0o5oyCmabw5nMOrfJ4L6ffoAexGAIvNuyR8AAAAASUVORK5CYII=);height:19px;width:19px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .icon.icon-pie-chart--active {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAMAAADW3miqAAABDlBMVEUqQ1r///8qQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1riGMDEAAAAWXRSTlMAAAIDBAUKDA0THB4hJysuMDEzNT1ERUhMUFVXWVpcXmFiaGpvcHF4fX6AgYKEiI+QkpOUlZmcoKSmp7Cxs7S6u73AwsPExcfI0NTW3N3i5Ovs7e709/j6/uELT2EAAAFlSURBVHjaldR5NwJRGIDxV6VIttKQLdkqsu9LKMnSUKPMeL7/F8E9TN2aCc/fv3PPPe9dxKuybV6ux0Q18Jk3AqBk/AFBMfoHhGX0oMDEYnZZQzhzOpo6aQKPOsIxOlCiCnggrOgPCm2/w3MuvtWLKH6jyDW8zAdENjwQhkLhCpxGRHxQSaEz2BTxRXzNPgM70g+tiwy/Ugn2RZciBZxR6YtMGbQ4kv7IlhkY60bHj3qyx5PoSE+d3T2Hv6MGK78jSP0btcp6SwrZLHSi7rIKmeTbaHpX6wAWFbrgSvyKw6RCa7TCfihHM6hQDNI+JvDMiSgkJWohbzQPU9/IgFVPE3mh6j7OIm/jXuiU94SLohb1kV6zAdviIkk61LvXCu7ATagDyazD26q2+9FbuBvSf5WkBbW0O6+xIwfOw6IjiRaB1lV+IZVaOXwCXjPi8YkZJdpZhWHRkFts7cK0ofGwPzOo36cPnAOTRShqCUEAAAAASUVORK5CYII=);height:19px;width:19px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .icon.icon-linear-chart {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAeCAMAAABg6AyVAAABLFBMVEUAAAAqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oBqH3gAAAAZHRSTlMAMIyxrHcWPLKzpBUFcyuWDiipNXEBpRmuVnKYCU0HhW8GXmlhLQR9SC5BJQJKKZ2JFHRTqI8QLFRio3ivN3CfiicIX12ag1tkD39Lk1ghjpQLRqBoGyqrQ42IoW4mMkCmNg0xTLKeAwAAAUlJREFUeNqt0ddOAlEQgOGR5vlp1qUpAooFC4qIWLB3xYK91/d/B1mWmCxswrnwv/6SycyIVl0ut8fr07PdCsAf0LFBP41COjgMPb19bvp18AAMihEBHRyFWDwBQzp4OEKjpIYdSVk2bXS2mbpVo2PZcencxCQw5XDP3PSMtDRr2rl2m58HFgp2uwgU221hCbPS3xrL5agRAlakvVVYW6/ARvMGmwq2gFFxaBt2pAiqJ5HM78okVnviVAq6ZB8rdQCUPHAojh2Bx2U6mh1LGVyO9uTAIqeZnbN01Q2cywVcOtorUKASNett11Dx3sCtg61VoZK7uz+RZoYLs4doCwxnbx+f6nbDPuoZeCnbqfHa3L9u7b09vmfEXhKrD9FoCELxGNzpYPg0JA1fOrgfd/77Cso6OAQoiAR1cMCPybtFK5/Xo55+5N/7BftHJDiA6un+AAAAAElFTkSuQmCC);height:16px;width:23px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .icon.icon-linear-chart--active {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAeCAMAAABg6AyVAAABaFBMVEUAAAAqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oPM7GQAAAAd3RSTlMARcj89aogVf3pHgekPdYUOfFLoQHrI/h7otkNbQq+ngiGlopABrJmQl01A2k74MMcpXYd8MwCFz54jOir+U6g/uPFN9VuC4hEhNu7go7HFdy1CThr0n4vytOjD2T65JTRJjwW9F/JwuU/nU82R1vY7E06E1YfRrCNtNwAAAFNSURBVHjardBFV0JhGEXhV0IvAiYhFmJ3g9jdjYmt2N377+vl6gC4a/kN3MOzntERpbIsVps9W83maACOXBXrdJDMpYLdkJdfYKVQBRdBsXi8oIJ94C8JQKkKLvOSrFzBVlQaNuj521Z9Wy1UXVMrf1dXDzSY/NnY1Jy+tei2NdO2tQMdnam2C+jOtD296IUjv0Nf1OdxAf2S2QAMDg3DyM8Ho2MwDoTEpAmYlG7QpgLTbTNSj9GsmFUJczKPkbYAhG2wKKYtgc2iO35aliismNrVNYOsxzY2g1tWYFt2YNfUxmEMtL190YsdwKH9CI5N7P4JDDeeniV+h4gFvXNfGnTXHF9cwuFIypq4Aq5vUqnnlmTanaR1f/FQlTaVY/QoCj2Bq8QPpyoYniMShBcVXIj19S0ONyrYBWjgdargXAc6fxelPuw27fJT/r0voQty8azCexYAAAAASUVORK5CYII=);height:16px;width:23px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .icon.icon-settings-gear {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAMAAAANmfvwAAAAolBMVEUqQ1r///8qQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1qVDNBkAAAANnRSTlMAAAEDBAYHCw4ZGxwnLC43QUNFT1BRUlRfYWJjaW1ucHFyc3R+f4OLjI6QkqChqKmrrK2vsrMu0ziYAAABJklEQVR42o2T61KDMBCF0yAiiigCVaISL1RBLdU0ef9Xk7CdZctA6PmVnPlgb1l2LF4oVXDqrFYjJDGdEidSWqR0ItIicgLhaV1FYyTa1ClHJO18FbMga7RFdJMFLFbdKUWkNpYRrUG1whKmRmRjZlQhEqlpQkWIQGCQ1gMR06IFmNs89Lww38JN0L4Eu9579eHqv0HOAUFyIBjqvTdygjTW+PEH5LyP1QDCk1JKDd+Ahv9qKcuEswILCClyhXbBFFbrUeRsKP0EZC7Q5RDIma55sek6i/4mfcnGrYP23tMBtFMD+L1YHOMTY0uPYX/DFp/U/hqRyszow/G8d48KRj1ekvSwJF/rw5Ksyap9TqxaVWf89IWlel5Gbi1y50T4w58S/Bj5B4CFZw9o29bhAAAAAElFTkSuQmCC);height:17px;width:17px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .icon.icon-settings-gear--white {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAMAAAANmfvwAAAAwFBMVEUqQ1r///8qQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1oqQ1pMWNkoAAAAP3RSTlMAAAEEBQkKEBQjJCYoNzg+Qk5cYGNxcnN0dXeIiouMjZabnZ+goaOkpbO0tbvGx8rLzdDk5ebw8fP19vf6/f58H7g9AAABOUlEQVR42o3T61aEIBAAYBYza0uzDHXLrIxubmmXzS3a5P3fKhEPzHKUs/NLx+8IwzBoO3DGWIZhZjYzSMS7iKykEKSwEioIHSGYVKVvkmBZEawI6fIsRF5ct4K0deyhkHVPRJGKC5M3XEWTC8ErRZZ8IkpFAjYumK8rCrVpWy1CWHQuk6tk7jjzZCXfcgSIt+5zD658dR/lnj1AUimQiqc+kQJSi8Snq8n+l8i8SYKjgtJ+i4kWw39bSosIo0wVcAjJsUpnSJX750Cyp0vfgUwtdKQXsm6X34vtWov+AOcSm0cnj/cCNqAZa8D3wWQb06GNN+KL/TJsTjXxJ67U5kSRkk/Ei3G9r8D1Xl8z2WpzSMgwJO+LYUgWYNRey8AcNf+5ivHuAwvjVpA7KzkT5NxK8OXPb463yT93/nmPoWzxQgAAAABJRU5ErkJggg==);height:17px;width:17px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .icon.icon-watches--white {background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAMAAADW3miqAAAArlBMVEU2RVr///82RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVo2RVrMEuVGAAAAOXRSTlMAAAEDBgwSExkcJCYoKywtLzEyNjc4PD9ATU9VWmNlaHN6go+Ulpekpq+wsszP0NLW197g4vDx9P1Ut47rAAABXElEQVR42o2U7VKCQBSGj7VUUFiAGhEkSSYUIggJ7/3fWLups8RC9Pxh2Hlm98z5ojZmmBQ1UBdJaJ7PJhxpsCBDi23AVMkr0aH0OpK2gSCPfMcwHD/KIdhobUnfAWhimziLBXHsuAGw06Wk7wGkFv0wnx+/Vgpgr58lTdyzZtSBrcVd2kkS8ayoh5WI6yh54h7VYC9XJO7yhMRKIGWq84lnYilQMi4FQGP1Oe8XPPoGCLiUAfGAw4mB7YRMAPagQzYAk0IgH3Q4ORBSAkR/OBQBCRWA35FeWw75QEE14LSNp6paLqVDDlATgDv3Xh5WhlHJP+vxFsCY5Aqp77m3B+o8pwZ++XWY0a/A+1IwO3CrnQKZTMWSyZRl6Vg3JMsyUODZxzXRqcCZbJU+ZKvIplOQTSfbV0G279gg/Hek1OGcTpXhVMfcdZUxVxeGaSoLY2T1jCyxTFliI+vwG+rFVdBZargMAAAAAElFTkSuQmCC);height:19px;width:19px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.icon.icon-modal-chats-olark-active {margin-right:15px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.mailbox_source__footer .button-input-inner .icon {margin-right:10px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.simple-tabs__title .icon_tab,.simple-tabs__title .svg-icon {height:30px;width:40px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.simple-tabs__title .icon_tab {align-items:center;display:flex;justify-content:center;margin-right:10px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.mailbox-header__owner-inner .icon {opacity:.8}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.mailbox-header__owner span:not(.icon) {bottom:1px;position:relative}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.thread_letter__attachment-container--loading .icon.icon-attachment {opacity:0}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mailbox__modal-form--button_wrapper__icon-new .icon {background-position:0 -4887px;background-size:228px;height:32px;margin-right:-1px;width:41px}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail-signatures__controls_delete .icon {margin-right:5px;margin-top:2px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline_manage__item_del .icon {top:50%;transform:translateY(-1px)}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-unsorted-sip__controls-play.icon--stop .pipeline-unsorted-sip__controls-icon_stop {display:block}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-unsorted-sip__controls-play.icon--stop .pipeline-unsorted-sip__controls-icon_play {display:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.goals_settings__group__user__clear.icon {cursor:pointer;display:none;position:absolute;right:11px;top:13px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.trigger_action_wrapper .note--body .icon.icon-clock-blue-big {display:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.modal-statuses-settings_edit #pipeline_settings .icon {margin-left:7px;margin-top:12px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.status_bgr.icon.icon-v-dots {display:inline-block;left:18px;position:absolute;top:10px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#statuses_default .status__handle,#statuses_default .status_bgr.icon.icon-v-dots {display:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#statuses_form_wrapper .button-thin .icon {margin-right:11px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#go-to-add-pipeline .icon {margin-right:7px;margin-top:-1px;vertical-align:middle}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.icon.icon-buy-users-cart {left:0;position:absolute;top:25px;z-index:20}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.expanded .icon.icon-buy-users-cart {left:-38px;position:absolute;top:25px;z-index:20}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.buy_users__content__payment_method__bank_card span.icon,.buy_users__content__payment_method__paypal span.icon {padding-right:10px;top:4px}

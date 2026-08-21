@@ -1,0 +1,422 @@
+/* css/67501.css */
+.nav__top__userbar__profile__account-id-copy .svg-icon {height:15px;width:12px;fill:#8591a5}
+
+/* css/67501.css */
+.operday__close-icon.svg-icon {height:13px;padding-top:1px;width:13px;fill:#707070;cursor:pointer}
+
+/* css/67501.css */
+.aside__button .svg-icon {left:50%;position:absolute;top:50%;transform:translate(-50%,-50%)}
+
+/* css/67501.css */
+.aside__button:active .svg-icon {fill:var(--base_active_color)}
+
+/* css/67501.css */
+.aside__button:hover .svg-icon {fill:var(--base_active_color)}
+
+/* css/67501.css */
+.aside__button_action .svg-icon {fill:var(--base_icon_active)}
+
+/* css/67501.css */
+.button-input-inner .icon,.button-input-inner .svg-icon {margin-right:7px}
+
+/* css/67501.css */
+.button-input__context-menu__item.js-modal-custom-types .svg-icon {height:14px;width:14px}
+
+/* css/67501.css */
+.card-tabs__dots .button-input:not(does-not-exist) .svg-icon,.card-tabs__dots button.button-input .svg-icon,.card-tabs__dots input.button-input .svg-icon,.list__top__actions:not(.list__top__actions_plain) .button-input:not(does-not-exist) .svg-icon,.list__top__actions:not(.list__top__actions_plain) button.button-input .svg-icon,.list__top__actions:not(.list__top__actions_plain) input.button-input .svg-icon {margin-right:4px}
+
+/* css/67501.css */
+.list__top__actions:not(.list__top__actions_plain) .button-input:not(does-not-exist) .svg-icon:only-child {margin:0}
+
+/* css/67501.css */
+.list__top__actions:not(.list__top__actions_plain) input.button-input .svg-icon:only-child {margin:0}
+
+/* css/67501.css */
+.list__top__actions:not(.list__top__actions_plain) button.button-input .svg-icon:only-child {margin:0}
+
+/* css/67501.css */
+.card-tabs__dots .button-input:not(does-not-exist) .svg-icon:only-child {margin:0}
+
+/* css/67501.css */
+.card-tabs__dots input.button-input .svg-icon:only-child {margin:0}
+
+/* css/67501.css */
+.card-tabs__dots button.button-input .svg-icon:only-child {margin:0}
+
+/* css/67501.css */
+.list__top__actions:not(.list__top__actions_plain) .button-input.button-input-disabled:not(does-not-exist):active .svg-icon {display:none}
+
+/* css/67501.css */
+.list__top__actions:not(.list__top__actions_plain) input.button-input.button-input-disabled:active .svg-icon {display:none}
+
+/* css/67501.css */
+.list__top__actions:not(.list__top__actions_plain) button.button-input.button-input-disabled:active .svg-icon {display:none}
+
+/* css/67501.css */
+.card-tabs__dots .button-input.button-input-disabled:not(does-not-exist):active .svg-icon {display:none}
+
+/* css/67501.css */
+.card-tabs__dots input.button-input.button-input-disabled:active .svg-icon {display:none}
+
+/* css/67501.css */
+.card-tabs__dots button.button-input.button-input-disabled:active .svg-icon {display:none}
+
+/* css/67501.css */
+.card-tabs__dots .button-input.button-input-disabled:not(does-not-exist) .svg-icon,.card-tabs__dots .button-input.button-input-disabled:not(does-not-exist):hover .svg-icon,.card-tabs__dots button.button-input.button-input-disabled .svg-icon,.card-tabs__dots button.button-input.button-input-disabled:hover .svg-icon,.card-tabs__dots input.button-input.button-input-disabled .svg-icon,.card-tabs__dots input.button-input.button-input-disabled:hover .svg-icon,.list__top__actions:not(.list__top__actions_plain) .button-input.button-input-disabled:not(does-not-exist) .svg-icon,.list__top__actions:not(.list__top__actions_plain) .button-input.button-input-disabled:not(does-not-exist):hover .svg-icon,.list__top__actions:not(.list__top__actions_plain) button.button-input.button-input-disabled .svg-icon,.list__top__actions:not(.list__top__actions_plain) button.button-input.button-input-disabled:hover .svg-icon,.list__top__actions:not(.list__top__actions_plain) input.button-input.button-input-disabled .svg-icon,.list__top__actions:not(.list__top__actions_plain) input.button-input.button-input-disabled:hover .svg-icon {display:none}
+
+/* css/67501.css */
+.card-tabs__dots .button-input_add .svg-icon,.list__top__actions:not(.list__top__actions_plain) .button-input_add .svg-icon {color:#fff}
+
+/* css/67501.css */
+.card-tabs__dots .button-input-more .svg-icon,.list__top__actions:not(.list__top__actions_plain) .button-input-more .svg-icon {position:relative}
+
+/* css/67501.css */
+.card-tabs__dots .button-input-more-newbie .button-input .svg-icon,.card-tabs__dots .button-input-more-newbie .button-input span,.list__top__actions:not(.list__top__actions_plain) .button-input-more-newbie .button-input .svg-icon,.list__top__actions:not(.list__top__actions_plain) .button-input-more-newbie .button-input span {vertical-align:middle}
+
+/* css/67501.css */
+.card-tabs__dots .button-input-more-newbie .button-input .svg-icon,.list__top__actions:not(.list__top__actions_plain) .button-input-more-newbie .button-input .svg-icon {height:36px;position:relative}
+
+/* css/67501.css */
+.drive-field__download-btn-inner.button-input-inner .svg-icon {margin-right:3px}
+
+/* css/67501.css */
+.notice__cancel .svg-icon {color:#2798d5;height:10px;width:10px}
+
+/* css/67501.css */
+.tips-item[data-type=copy] .svg-icon {height:16px;width:14px;fill:#000;position:relative;top:1px}
+
+/* css/67501.css */
+.filter-button__by-activities-plug .r-by-activities__header-item .svg-icon {margin-right:-4px}
+
+/* css/67501.css */
+.filter-button__by-activities-plug .r-by-activities__top-user-reset .svg-icon {height:10px;width:10px}
+
+/* css/67501.css */
+.list-top-search__actions-icon .svg-icon {height:13px;width:13px}
+
+/* css/67501.css */
+.content-table__unsorted-actions .content-table__unsorted-action .svg-icon {height:19px;width:19px}
+
+/* css/67501.css */
+.button-input.list-row__template-name__right-button .svg-icon {margin-right:3px}
+
+/* css/67501.css */
+.button-input.list-row__template-name__right-button_collapsible .svg-icon {margin-right:0}
+
+/* css/67501.css */
+.list-row-head+.list-row .button-input.list-row__template-name__right-button_collapsible .svg-icon {margin-right:3px}
+
+/* css/67501.css */
+.list-row:not(.list-row-head)+.list-row .list-row__cell-template-file .drive-field__download-btn .svg-icon {margin-right:0}
+
+/* css/67501.css */
+.list-top-nav__icon-button:active:not(.list-top-nav__button-more) .svg-icon:not(.svg-icon__context) {fill:var(--leads_select_item_active)}
+
+/* css/67501.css */
+.list-top-nav__icon-button:hover:not(.list-top-nav__button-more) .svg-icon:not(.svg-icon__context),.list-top-nav__icon-button_active .svg-icon:not(.svg-icon__context) {fill:var(--leads_select_item_active)}
+
+/* css/67501.css */
+.list-top-nav__icon-button.list-top-nav__icon-button_pipe .svg-icon {margin-top:2px}
+
+/* css/67501.css */
+.list-top-nav__icon-button_newbie.list-top-nav__icon-button_pipe .svg-icon {margin-top:0}
+
+/* css/67501.css */
+.list-top-nav__icon-button_newbie.list-top-nav__icon-button_list .svg-icon {margin-bottom:1px}
+
+/* css/chunks/11386.24aa2dcf55e18903.css */
+.c22b65ca>button svg.svg-icon {margin-right:0}
+
+/* css/chunks/11386.24aa2dcf55e18903.css */
+[data-color-scheme=dark] .a318fcae0 .svg-icon {color:var(--color-celtic-blue)}
+
+/* css/chunks/12941.f99a295824334993.css */
+.message-constructor-buttons-list__add-another-button-new>.svg-icon {height:12px;width:13px;fill:#8f9a9d}
+
+/* css/chunks/33311.beffd879f1ac28c3.css */
+.context-button-react-container .context-button .button-input-more-inner .svg-icon {margin-left:10px;margin-right:0;fill:inherit}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.catalog_invoice-in_card__name-copy .svg-icon {height:14px;position:relative;top:2px;width:12px;fill:#8f9a9d}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .card-holder_element__copy-after-save .svg-icon {height:12px;width:9px}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-onboarding__call-to-action-button .svg-icon {flex-shrink:0;height:20px;margin-right:4px;width:20px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__popular-chat-google_sheets .widget-settings__chat-and-handler-account-profile-login .svg-icon:first-child {margin-right:9px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__popular-chat-vk .widget-settings__chat-and-handler-account-profile-login .svg-icon:first-child {margin-right:9px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__popular-chat-facebook .widget-settings__chat-and-handler-account-profile-login .svg-icon:first-child,.widget-settings__popular-chat-instagram_business .widget-settings__chat-and-handler-account-profile-login .svg-icon:first-child {margin-right:9px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__avito-profile-logout .svg-icon {fill:#ff6f74;margin-right:5px}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__create-form__top__btn .svg-icon {height:23px;margin:-6px 9px -5px -4px;width:23px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.modal-wp-amoforms .amoforms__tab-editor .amoforms__sidebar__item .svg-icon {height:20px;margin-right:6px;width:20px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.modal-wp-amoforms .amoforms__tab-editor .amoforms__sidebar__item .svg-icon.svg-common--amoforms--field-file-dims {padding:3px 3px 2px 5px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__container:hover .amoforms__fields__container__handler .svg-icon {display:none}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=form-css] .svg-icon {height:14px;margin-right:6px;width:14px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=themes] .svg-icon {height:12px;margin-right:8px;margin-top:0;width:15px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=font] .svg-icon {height:22px;width:22px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=form-paddings] .svg-icon {height:12px;margin-right:6px;width:15px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=form-border-radius] .svg-icon {stroke:#000;margin-left:2px;margin-right:7px;margin-top:-1px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=background-image] .svg-icon,.amoforms__fields__settings__btn[data-type=sidebar-background-image] .svg-icon {height:27px;width:27px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=header-text] .svg-icon {height:27px;width:27px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=page-background-color] .svg-icon {height:27px;margin-right:8px;margin-top:0;width:27px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=page-background-image] .svg-icon {height:27px;margin-left:2px;margin-right:-2px;margin-top:-2px;width:27px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=header-text] .svg-icon {height:22px;margin-right:-1px;margin-top:-1px;width:22px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=header-image] .svg-icon {height:27px;margin-left:-2px;margin-right:-2px;margin-top:1px;width:27px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=header-padding] .svg-icon {height:12px;margin-right:8px;margin-top:0;width:15px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=gotowebsite] .svg-icon {height:12px;margin-right:8px;margin-top:0;width:15px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__settings__btn[data-type=delete] .svg-icon {margin-left:10px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__tab-preview .amoforms__title_settings__btn:last-child .svg-icon {height:22px;margin:0 2px 1px 8px;width:22px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__setting-modal-field-form .amoforms__settings-modal .amoforms__setting-modal-field-form__btn .svg-icon {fill:none;stroke:#dedfe3}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__setting-modal-field-form .amoforms__settings-modal .amoforms__setting-modal-field-form__btn.selected .field-form__btn-icon .svg-icon {stroke:#2e9fe3}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__setting-modal-form-paddings .amoforms__settings-modal .amoforms__setting-modal-form-paddings__btn .svg-icon {height:42px;width:47px;fill:#fff;position:relative}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.list-row__template-name__name-ad-request-button .svg-icon {height:12px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.r-by-activities__todos-item-header .svg-icon {margin-top:-4px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-geolocation .feed-note__geo .svg-icon {height:11px;margin:2px 5px 0;width:8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-compose .feed-note__button_voice-record .svg-icon {height:17px;margin:0;width:17px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-compose__quick-actions-wrapper .svg-icon {height:18px;width:18px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper__notes .feed-note-wrapper .card-task-wrapper.outside-top .card-task.card-task-expired .card-task__icon .svg-icon,.thread-holder__feed .notes-wrapper__notes .feed-note-wrapper .card-task-wrapper.outside-top .card-task.card-task-expired .card-task__icon .svg-icon {fill:#e8397f}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__column-collapser .svg-icon {color:var(--color-white);height:10px;width:6px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder.js-card-fields-collapsed .card-holder__column-collapser .svg-icon {transform:rotate(180deg)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.profile_messengers-item-avito .svg-icon {height:13px!important;margin-bottom:0!important;width:13px!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.profile_messengers-item .social-icon .svg-icon,.profile_messengers-item .social-icon img {height:9px;width:8px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.modal-body__inner__todo-types__item__icon-wrap .svg-icon {height:16px;width:16px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-multiple-actions__close-icon .svg-icon {height:13px;width:13px;fill:#2798d5}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-multiple-actions__item__icon .svg-icon.svg-multiactions--eye_activate-dims,.list-multiple-actions__item__icon .svg-icon.svg-multiactions--eye_deactivate-dims {height:19px;width:23px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-multiple-actions__item__icon .svg-icon.svg-multiactions--activate_bot-dims {color:var(--color-sea-green);height:16px;width:16px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-multiple-actions__item__icon .svg-icon.svg-multiactions--deactivate_bot-dims {color:var(--palette-table-icon-deactivate);height:16px;width:16px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-multiple-actions__item__icon .svg-icon.svg-salesbot--stop-icon-dims {height:12px;width:10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-multiple-actions__item__icon .svg-icon.svg-common--refresh-dims {height:12px;width:14px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-multiple-actions__item__icon .svg-icon.svg-common--copy-dims {height:14px;width:11px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-multiple-actions__item__icon .svg-icon.svg-common--export--export-dims {height:12px;width:13px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.tags-lib__item_suggest .tags-lib__item-delete .svg-icon {height:14px;width:12px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.button-input__context-menu__item__source-btn .svg-icon {margin:0 6px 0 4px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.error-notice .svg-icon {vertical-align:middle}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart__pipelines-item .svg-icon {display:none;flex-shrink:0;fill:#fff;height:11px;margin-top:-1px;width:11px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__head-dots .svg-icon {opacity:.15}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-bubble_create-and-send-from .digital-pipeline__trigger-profile-settings-container .digital-pipeline__trigger-button-form-init .button-input-inner .svg-icon {height:23px;margin:-6px 9px -5px -4px;width:23px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-item-emotion .svg-icon {color:var(--ai-brand-color);height:18px;width:18px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.chat-copy_title--copy .svg-icon {height:12px;width:12px;fill:#bdbdbd}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__item .digital-pipeline__item_win-customer .task-edit__match-selectors>div:last-child .svg-icon {display:none!important}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__item .digital-pipeline__item_win-customer .task-edit__form-group__row .svg-icon {bottom:2px;display:block!important;position:relative}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.simple-tabs__title .icon_tab,.simple-tabs__title .svg-icon {height:30px;width:40px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.nav_tabs .mailparser-info.mailparser-info_with-button .mailparser-info__button.mailparser-info__button_loading .svg-icon {animation:nprogress-spinner .9s linear infinite}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.modal-list-mailparser_source .mailparser-template .selected_range__field__remove .svg-icon {bottom:2px;position:relative;right:1px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton__settings-chat-setting-value-button-icon .svg-icon {height:27px;margin:-6px;width:27px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton__settings__page-tools-button-icon .svg-icon {height:27px;margin:-6px;width:27px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton__settings__page-tools-view-web .amobutton__settings__page-tools-button-icon .svg-icon {height:17px;margin:-1px 2px 0 -3px;width:17px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton__settings__page-tools-view-mobile .amobutton__settings__page-tools-button-icon .svg-icon {height:20px;margin:-3px -3px -3px -7px;width:20px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton__settings__page-tools-margin .amobutton__settings__page-tools-button-icon .svg-icon {height:18px;margin:-1px 0 0;width:18px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton__settings__page-tools-vertical-margin .amobutton__settings__page-tools-button-icon .svg-icon {height:13px;margin:-1px 0 0;width:16px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton__settings__page-sources-chat-title-edit .svg-icon {filter:invert(54%) sepia(7%) saturate(297%) hue-rotate(172deg) brightness(94%) contrast(91%);height:8px;margin-top:3px;width:8px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton-sidebar__item .svg-icon {height:20px;width:20px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton-sidebar__icon--chat .svg-icon {height:70%;width:70%}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton-sidebar__icon--chat .svg-icon.svg-digital_pipeline--amobutton--livechat-dims {height:50%;width:50%}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton-sidebar .svg-icon.svg-common--amoforms--field-file-dims {padding:3px 3px 2px 5px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.passbook__settings-tools-button-icon .svg-icon {height:27px;margin:-6px;width:27px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.passbook__settings-preview-button .svg-icon {height:12px;margin-right:8px;width:15px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.mailbox-header__icon .svg-icon {display:inline-block;left:0}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.mailbox__oauth .svg-icon {height:22px;left:0;position:absolute;top:6px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-holder .inbox-multiaction__button .svg-icon,.inbox-messaging__wrapper .inbox-multiaction__button .svg-icon {margin-right:4px;position:relative}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-wrapper .search-more .search-more__item-header~.button-input__context-menu__item .button-input__context-menu__item__inner .svg-icon {margin-left:10px;margin-right:0}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mailbox__modal-info .svg-icon {left:7px;position:absolute;top:5px}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mailbox-domain-modal .ddr .copy-dns-record .svg-icon,.mailbox-domain-modal .ddr .ddr__domain-copy .svg-icon {fill:#8591a5}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mailbox__modal-header .icon-and-title .mailbox__modal-form--button_wrapper__icon-new .svg-icon {width:40px}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.bcc-settings__mailbox_title--copy .svg-icon {height:12px;width:12px;fill:#bdbdbd}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.js-linked-form__unlink .svg-icon {height:15px;width:15px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add__unlink .svg-icon {height:15px;position:absolute;right:-4px;top:-2px;width:15px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-unsorted__item-action_decline .svg-icon {transform:translate(-50%,-52%)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.role_toggler_wrapper svg.svg-icon.svg-controls--button-add-dims {fill:#92989b;height:10px;width:10px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.modal-cf-settings .cf-field-edit__copy-label .svg-icon {height:15px;width:12px;fill:#8591a5}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integrations-plug .svg-icon,.user-integrations .svg-icon {margin-right:5px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.edit-integration-modal__button-upload-archive .svg-icon {margin-right:10px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.webhooks-edit-modal__hook-add .svg-icon {height:11px;margin-left:-1px;margin-right:6px;width:11px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.view-integration-modal .button-input .svg-icon {margin-right:5px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.view-integration-modal .button-cancel .svg-icon {margin-bottom:-1px;margin-right:10px;transform:scaleX(1.1) scaleY(1.15)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.view-integration-modal__keys .uuid__copy .svg-icon {fill:#8591a5}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.social-auth__avatar-wrapper .svg-icon {border:1px solid #f8f8f8;border-radius:50%;bottom:-3px;height:17px;position:absolute;right:-5px;width:17px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.social-auth__logout .svg-icon {fill:#ff6f74;height:16px;width:16px}

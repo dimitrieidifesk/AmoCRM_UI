@@ -1,0 +1,5 @@
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .counter-container {align-items:center;display:flex;flex-shrink:0}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper.inbox-filter_open .counter-container,.inbox-messaging__wrapper.inbox-filter_open .inbox-messaging__widget-creator {display:none}

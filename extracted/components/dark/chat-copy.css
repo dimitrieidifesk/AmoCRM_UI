@@ -1,0 +1,19 @@
+.chat-copy {
+  border:1px solid var(--palette-border-default);
+}
+.chat-copy_title--text {
+  color:var(--palette-text-primary);
+}
+.chat-copy_title--copy .svg-icon {
+  fill:#bdbdbd;
+}
+.chat-copy_title--copy.js-copied:before {
+  background:#8591a5;
+  color:#fff;
+}
+.chat-copy_title--copy.js-copied:after {
+  border-color:transparent transparent #8591a5;
+}
+.chat-copy_description {
+  color:var(--palette-text-secondary-light);
+}

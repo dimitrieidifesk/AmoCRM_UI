@@ -1,0 +1,17 @@
+.aside-inbox .search-container-wrapper {
+  border-bottom:1px solid var(--palette-border-primary);
+}
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  .aside-inbox .search-container-wrapper {
+  border-right:7px solid var(--palette-scrollbar-track-background);
+  }
+}
+.inbox-messaging__wrapper--global .search-container-wrapper:not(.search-container-wrapper--scrolled) {
+  border-bottom:unset;
+}
+.inbox-messaging__wrapper--global .search-container-wrapper .search-container__input::placeholder {
+  color:var(--palette-placeholder-primary);
+}
+.inbox-messaging__wrapper:not(.inbox-messaging__wrapper--global) .search-container-wrapper {
+  border-right:none;
+}

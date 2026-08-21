@@ -1,0 +1,6 @@
+.icon-widgets-toggle-state .add-widget-icon {
+  fill:var(--palette-text-primary);
+}
+.js-widgets-active .add-widget-icon {
+  fill:#158fd2;
+}

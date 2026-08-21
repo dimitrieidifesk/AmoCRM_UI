@@ -1,0 +1,124 @@
+/* css/67501.css */
+.aside-inbox .search-container {background:var(--palette-background-primary);display:flex;height:64px;padding-left:39px;padding-right:0;position:relative;width:100%}
+
+/* css/67501.css */
+.aside-inbox .search-container .aside-top-search__icon {left:17px}
+
+/* css/67501.css */
+.aside-inbox .search-container .aside-top-search__icon.svg-common--filter-inbox-dims {top:24px}
+
+/* css/67501.css */
+.aside-inbox .search-container--disabled {opacity:.5}
+
+/* css/67501.css */
+.aside-inbox .search-container--disabled:after {content:"";height:100%;left:0;position:absolute;top:0;width:100%;z-index:2}
+
+/* css/67501.css */
+.aside-inbox .search-container_filter-show .search-container {padding-left:13px}
+
+/* css/67501.css */
+.aside-inbox .search-container_filter-show .button__filter {display:none}
+
+/* css/67501.css */
+.aside-inbox .js-search-inbox-clear.aside__menu_container_open-filter {margin-right:10px}
+
+/* css/67501.css */
+.aside-inbox .search-container-wrapper {border-bottom:1px solid var(--palette-border-primary);box-sizing:border-box;display:flex;flex-direction:column}
+
+/* css/67501.css */
+.aside-inbox .search-container-wrapper .search-options {align-items:center;display:flex;flex:1 1 0;flex-direction:row;height:100%;max-width:calc(100% - 50px);overflow:hidden;white-space:nowrap}
+
+/* css/67501.css */
+.aside-inbox .search-container-wrapper .search-options-wrapper {flex:1 1 0;max-width:60%;overflow:hidden}
+
+/* css/67501.css */
+.aside-inbox .search-container-wrapper .search-options-wrapper__list {display:flex;width:min-content}
+
+/* css/67501.css */
+.inbox-filter_open .aside-inbox {width:450px}
+
+/* css/67501.css */
+.inbox-filter_open .aside-inbox .search-container {width:calc(100% + 7px)}
+
+/* css/67501.css */
+.inbox-filter_open .aside-inbox .search-options-wrapper {max-width:unset}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search:after,.aside-inbox .search-container .filter-search:before {content:none}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible {display:block!important;left:0;opacity:1;padding-bottom:0;top:65px;width:calc(100% + 2px);z-index:3}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left {border-right:none;width:100%}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left .filter-search__list {margin-bottom:0}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left .filter-search__list li.filter__list__item:last-child {border-bottom:none}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left .filter-search__list li.filter__list__item-selected {color:#1b94d7;font-weight:600}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left .filter-search__list .filter__list__item__inner {white-space:nowrap}
+
+/* css/67501.css */
+.desktop .inbox-filter .aside-inbox,.desktop .inbox-filter .inbox-list,.inbox-holder .inbox-filter .aside-inbox,.inbox-holder .inbox-filter .inbox-list {transition:width .1s}
+
+/* css/67501.css */
+.desktop.inbox-filter_open .aside-inbox,.desktop.inbox-filter_open .inbox-list,.inbox-holder.inbox-filter_open .aside-inbox,.inbox-holder.inbox-filter_open .inbox-list {width:450px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.aside-inbox {-webkit-backface-visibility:hidden;background:var(--palette-background-primary);bottom:0;left:auto;position:absolute;top:0;transform:translateX(-100%);width:364px;z-index:105}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.aside-inbox .aside__inner {-webkit-backface-visibility:hidden;bottom:0;display:flex;flex-direction:column;left:0;position:absolute;right:0;top:0;-webkit-transform-style:preserve-3d;z-index:20}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  .aside-inbox .search-container-wrapper {border-right:7px solid var(--palette-scrollbar-track-background)}
+}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .inbox-multiaction {padding-left:1px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .inbox-multiaction .inbox-multiaction__all-button {margin-right:13px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .search-container__input::placeholder {color:var(--palette-placeholder-primary)}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .svg-tasks--types-icons--63-dims {height:12px;top:2px;width:12px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .filter-search__wrapper {height:464px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .filter-search__wrapper--with-ribbon {height:330px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .filter-search__wrapper--with-ribbon~.filter__params_manage {bottom:65px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .filter-search__inner {height:auto}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .filter-search__left,.inbox-messaging__wrapper .aside-inbox .filter-search__right {overflow:hidden}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .search-container .aside-top-search__icon {left:18px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .search-container {padding-left:41px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .search-container_filter-show .search-container {padding-left:13px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .aside-inbox .filter-search__entity-wrapper:only-child {margin:0;padding:0}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__tab .aside-inbox {animation-duration:0s;border-right:0;width:100%}

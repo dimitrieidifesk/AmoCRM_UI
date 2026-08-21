@@ -1,0 +1,17 @@
+/* css/67501.css */
+.control-fullname {cursor:text;display:flex;flex-wrap:wrap;overflow:hidden;position:relative;resize:none;width:100%}
+
+/* css/67501.css */
+.control-fullname_placeholdered .control-fullname__single::placeholder {color:transparent!important}
+
+/* css/67501.css */
+.control-fullname_textarea .control-fullname__placeholder {white-space:pre-wrap}
+
+/* css/67501.css */
+.control-fullname:not(.control-fullname_textarea) .control-fullname__placeholder {align-items:center;display:flex}
+
+/* css/67501.css */
+.control-fullname:not(.control-fullname_focused) .control-fullname__placeholder,.control-fullname:not(.control-fullname_focused) .control-fullname__separated_empty {display:none}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-header .control-fullname {flex-wrap:nowrap}

@@ -1,0 +1,20 @@
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-chat_text .audio_wrapper {display:flex;flex-direction:row;position:relative}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-chat_text .audio_wrapper .action_icons {flex-basis:auto;flex-grow:0;flex-shrink:1}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-chat_text .audio_wrapper .download_icon {flex-basis:auto;flex-grow:0;flex-shrink:1;margin-left:10px}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-chat_text .audio_wrapper .download_icon .icon {top:2px}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-chat_text .audio_wrapper .amo-player-container {display:flex;flex-basis:auto;flex-direction:row;flex-grow:1;flex-shrink:0;height:21px;margin-left:10px;max-width:500px;position:static;width:auto}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-chat_text .audio_wrapper .amo-player-container .amo-player-container--scrubber {display:inline-block;flex-basis:auto;flex-grow:1;flex-shrink:0;margin:8px 15px 9px;position:relative;width:auto}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-chat_text .audio_wrapper .amo-player-container .amo-player-container--time {display:inline-block;flex-basis:auto;flex-grow:0;flex-shrink:1;height:21px;line-height:21px;padding:0;position:relative;width:100px}

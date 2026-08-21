@@ -1,0 +1,24 @@
+.copy-btn .svg-common--copy-dims {
+  fill:currentColor;
+}
+.tab-file__item-action-button-with-text svg.svg-common--refresh-dims {
+  fill:#508ef4;
+}
+.inbox-messaging-card-header .svg-cards--close-dims,.inbox-messaging-card-header .svg-common--hamburger-dims {
+  color:#fff;
+}
+.amoforms__tab-preview .position-visual__sect-icon .svg-common--amoforms--form-position-dims {
+  fill:#fafafa;
+}
+.feed-note__content.quotation__container .quotation__delete-button .svg-common--cross-close-dims,.js-note .feed-note .feed-note__content.quotation__container .quotation__delete-button .svg-common--cross-close-dims,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__delete-button .svg-common--cross-close-dims {
+  fill:#aaa;
+}
+.nav_tabs .mailparser-info .mailbox-parsing-address .copy-icon .svg-common--copy-dims {
+  fill:#4280f6;
+}
+.inbox-messaging__open-tools .svg-common--gear-dims {
+  fill:#ccc;
+}
+.widget-category-wrapper .svg-common--spinner-dims {
+  fill:#2e3640;
+}

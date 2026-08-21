@@ -1,0 +1,6 @@
+.inbox-list {
+  background:var(--palette-background-primary);
+}
+.inbox-messaging__wrapper--global .inbox-list--scrolled {
+  border-top:1px solid var(--palette-border-primary);
+}

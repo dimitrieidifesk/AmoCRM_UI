@@ -1,0 +1,43 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-ai_result .feed-note-fixer.outside,.feed-note-wrapper-bill_paid .feed-note-fixer.outside,.feed-note-wrapper-geolocation .feed-note-fixer.outside,.feed-note-wrapper-note .feed-note-fixer.outside,.feed-note-wrapper-payed_1c .feed-note-fixer.outside,.feed-note-wrapper-payed_quickbooks .feed-note-fixer.outside {position:fixed;z-index:4}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+html.no-touch .feed-note-wrapper-ai_result .feed-note-fixer.outside,html.no-touch .feed-note-wrapper-bill_paid .feed-note-fixer.outside,html.no-touch .feed-note-wrapper-geolocation .feed-note-fixer.outside,html.no-touch .feed-note-wrapper-note .feed-note-fixer.outside,html.no-touch .feed-note-wrapper-payed_1c .feed-note-fixer.outside,html.no-touch .feed-note-wrapper-payed_quickbooks .feed-note-fixer.outside {position:absolute}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-ai_result .feed-note-fixer.outside .feed-note,.feed-note-wrapper-bill_paid .feed-note-fixer.outside .feed-note,.feed-note-wrapper-geolocation .feed-note-fixer.outside .feed-note,.feed-note-wrapper-note .feed-note-fixer.outside .feed-note,.feed-note-wrapper-payed_1c .feed-note-fixer.outside .feed-note,.feed-note-wrapper-payed_quickbooks .feed-note-fixer.outside .feed-note {box-shadow:0 5px 10px 0 rgba(0,0,0,.1);margin-left:calc(var(--feed-fixed-enlarger)*-1);margin-right:calc(var(--feed-fixed-enlarger)*-1);padding-left:calc(var(--feed-padding) + var(--feed-fixed-enlarger));padding-right:calc(var(--feed-padding) + var(--feed-fixed-enlarger));transition:padding .15s,margin .15s,box-shadow .15s;width:auto}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-ai_result .feed-note-fixer.outside .note--body--content-not-sliced,.feed-note-wrapper-bill_paid .feed-note-fixer.outside .note--body--content-not-sliced,.feed-note-wrapper-geolocation .feed-note-fixer.outside .note--body--content-not-sliced,.feed-note-wrapper-note .feed-note-fixer.outside .note--body--content-not-sliced,.feed-note-wrapper-payed_1c .feed-note-fixer.outside .note--body--content-not-sliced,.feed-note-wrapper-payed_quickbooks .feed-note-fixer.outside .note--body--content-not-sliced {padding-right:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-opened_talks .feed-note-fixer:not(.outside-top) * {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-opened_talks .feed-note-fixer.outside-top {position:fixed;z-index:5}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-opened_talks .feed-note-fixer.outside-top:not(.outside-talk_first) .feed-opened-talks-accordion {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+html.no-touch .feed-note-wrapper.feed-note-wrapper-opened_talks .feed-note-fixer.outside-top {position:absolute}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-opened_talks .feed-note-fixer.outside-top .feed-note {box-shadow:0 9px 10px 0 rgba(0,0,0,.1);padding-left:calc(var(--feed-padding) + var(--feed-fixed-enlarger));padding-right:calc(var(--feed-padding) + var(--feed-fixed-enlarger));width:auto}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-opened_talks .feed-note-fixer.outside-top .feed-note,.feed-note-wrapper.feed-note-wrapper-opened_talks .feed-note-fixer.outside-top .feed-opened-talks-accordion {margin-left:calc(var(--feed-fixed-enlarger)*-1);margin-right:calc(var(--feed-fixed-enlarger)*-1)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-invoice .feed-note-fixer:first-child .feed-note,.feed-note-wrapper-transaction .feed-note-fixer:first-child .feed-note {margin-top:-4px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-invoice .feed-note-fixer:first-child .feed-note .feed-note__icon,.feed-note-wrapper-transaction .feed-note-fixer:first-child .feed-note .feed-note__icon {min-height:34px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-fixer {width:100%}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .feed-note-fixer.outside-top_last {display:none}
+}

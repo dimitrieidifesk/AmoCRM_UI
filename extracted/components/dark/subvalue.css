@@ -1,0 +1,9 @@
+.analytics__pipeline .calculation__rows .list__row .item__row .item .subvalue {
+  color:var(--palette-text-secondary-light);
+}
+.analytics__pipeline .calculation__rows .list__row .item__row .item .subvalue a {
+  color:inherit;
+}
+.lt-analytics__customers-pipeline-item-half_last .subvalue,.lt-analytics__customers-pipeline-item-half_last .subvalue a {
+  color:#b0b9bb;
+}

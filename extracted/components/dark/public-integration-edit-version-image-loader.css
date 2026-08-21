@@ -1,0 +1,12 @@
+.public-integration-edit-version-image-loader.js-dnd-before:after {
+  border:2px dashed #92989b;
+}
+.public-integration-edit-version-image-loader.js-dnd-after:after {
+  border:2px dashed #313942;
+}
+.public-integration-edit-version-image-loader .svg-salesbot--trash-dims {
+  fill:#fff;
+}
+.public-integration-edit-version-image-loader_low-opacity {
+  background:rgba(255,255,255,0.3);
+}

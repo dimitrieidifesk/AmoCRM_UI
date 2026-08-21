@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сделка #1042 — демо-CRM на дизайн-системе amoCRM</title>
+
+  <!-- Родные темы amoCRM: значения сняты с работающего интерфейса в обоих
+       режимах. Тёмная переопределяет только то, что отличается. -->
+  <!-- Поля карточки рисует родной UI-кит: правила из blocks/fields.css,
+       отфильтрованные tools/build-fields-kit.js. Подключается до тем, чтобы
+       значения токенов брались из theme-*.css. -->
+  <link rel="stylesheet" href="css/fields-kit.css">
+  <link rel="stylesheet" href="../extracted/design-system/theme-light.css">
+  <link rel="stylesheet" href="../extracted/design-system/theme-dark.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="app">
+    <nav class="rail" id="rail"></nav>
+
+    <div class="app__main">
+      <header class="topbar" id="topbar"></header>
+
+      <div class="lead" id="lead">
+        <aside class="card-panel" id="fields"></aside>
+        <div class="resizer" id="resizer" title="Потяните, чтобы изменить ширину. Двойной клик — сбросить"></div>
+
+        <main class="center">
+          <div class="stage-strip" id="stagebar"></div>
+          <div class="tasks-strip" id="tasks"></div>
+          <div class="feed" id="feed"></div>
+          <div class="compose" id="compose"></div>
+        </main>
+
+        <aside class="widgets" id="widgets"></aside>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Спрайт вставляется инлайном: так <use href="#i-…"> работает и с file://.
+    fetch('icons.svg')
+      .then((r) => r.text())
+      .then((svg) => document.body.insertAdjacentHTML('afterbegin', svg))
+      .catch(() => {});
+  </script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+/* css/67501.css */
+.control-price_cell-edit {width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.control-price {align-items:center;display:flex}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.control-price:not(.control-price_autosized) .currency-symbol {display:none}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.transaction .linked-form__field-numeric .control-price {max-width:134px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.transaction .linked-form__field-numeric .control-price .linked-form__cf:focus::placeholder {color:transparent}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__condition .control-price,.digital-pipeline__condition_error-container .control-price {display:inline-flex;margin-left:5px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__row_header .control-price+span,.digital-pipeline__row_header .digital-pipeline__condition_control-span_gray,.keyactions-item .control-price+span,.keyactions-item .digital-pipeline__condition_control-span_gray,.segments-page-item .control-price+span,.segments-page-item .digital-pipeline__condition_control-span_gray {color:var(--palette-text-secondary-light);font-size:15px;line-height:16px;margin-right:3px;vertical-align:text-top}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__row_header .control-price+span:last-child,.digital-pipeline__row_header .digital-pipeline__condition_control-span_gray:last-child,.keyactions-item .control-price+span:last-child,.keyactions-item .digital-pipeline__condition_control-span_gray:last-child,.segments-page-item .control-price+span:last-child,.segments-page-item .digital-pipeline__condition_control-span_gray:last-child {font-size:12px;margin:0 0 0 4px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__condition_title+.control-price>.digital_pipeline__condition_input,.digital-pipeline__condition_title+.digital_pipeline__condition_input,.digital-pipeline__condition_title+div .digital_pipeline__condition_input:not(.js-control-pretty-price),.digital-pipeline__condition_title-select+.digital_pipeline__condition_input {margin-left:0}

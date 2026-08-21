@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Событие в ленте — amoCRM</title>
+<link rel="stylesheet" href="feed-note.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Событие в ленте</b>
+  <span>lead-detail · .feed-note-wrapper · вариантов: 8</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<!-- Событие в ленте — вариант 1 (lead-detail, .feed-note-wrapper) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__notes js-notes demo-wrap"><div class="feed-note-wrapper feed-note-wrapper-lead_created feed-note-wrapper_system" data-id="01kjqfws9jr00477bkdn4ww08g"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-system-common"><div class="feed-note__icon"></div><div class="feed-note__content "><div class="feed-note__header"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">02.03.2026 17:40</div><div class="feed-note__responsible"><span class="feed-note__amojo-user" title="Denis">Denis&nbsp;</span></div><div class="feed-note__header-inner-wrap"><div style="white-space: nowrap">Сделка создана:&nbsp;</div><a class="js-navigate-link feed-note__gray-link" href="/leads/detail/23925527" title="Сделка #23925527">Сделка #23925527</a></div></div><div class="feed-note__expand-header"></div></div></div><div class="feed-note__body"></div></div></div></div></div></div></div></div></div></div></div>
+
+<!-- Событие в ленте — вариант 2 (lead-detail, .feed-note-wrapper) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__notes js-notes demo-wrap"><div class="feed-note-wrapper feed-note-wrapper-field_changed feed-note-wrapper_system" data-id="01kjqfx23dt56xdzw9hq6j3n35"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-system-common"><div class="feed-note__icon"></div><div class="feed-note__content "><div class="feed-note__header expandable"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">02.03.2026 17:40</div><div class="feed-note__responsible"><span class="feed-note__amojo-user" title="Denis">Denis&nbsp;</span></div><div class="feed-note__field-changed-wrapper"><span class="feed-note__field-changed-item">Для поля «Оператор»&nbsp;</span><span class="feed-note__field-changed-item">установлено значение «operator1»</span></div></div><div class="feed-note__expand-header"></div></div></div><div class="feed-note__body"></div></div></div></div></div></div></div></div></div></div></div>
+
+<!-- Событие в ленте — вариант 3 (lead-detail, .feed-note-wrapper) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__notes js-notes demo-wrap"><div class="feed-note-wrapper feed-note-wrapper-lead_status_changed feed-note-wrapper_system" data-id="01kjqfx5nvydfs113f6q0fgrn7"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-system-common"><div class="feed-note__icon"></div><div class="feed-note__content "><div class="feed-note__header"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">02.03.2026 17:40</div><div class="feed-note__responsible"><span class="feed-note__amojo-user" title="Denis">Denis&nbsp;</span></div><div class="feed-note__status-changed-wrapper"><span class="feed-note__status-before">Новый этап:</span><div class="feed-note__pipeline"><div class="feed-note__pipeline-name">Воронка</div><div class="feed-note__pipeline-status" style="background-color: #ffce5a" title="назначили время и мастера">назначили время и мастера</div></div>из Новая заявка</div></div><div class="feed-note__expand-header"></div></div></div><div class="feed-note__body"></div></div></div></div></div></div></div></div></div></div></div>
+
+<!-- Событие в ленте — вариант 4 (lead-detail, .feed-note-wrapper) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__notes js-notes demo-wrap"><div class="feed-note-wrapper feed-note-wrapper-tag_event feed-note-wrapper_system" data-id="01ktb1tjadqy2p5xzzqex2j5r3"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-system-common"><div class="feed-note__icon"></div><div class="feed-note__content "><div class="feed-note__header"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">05.06.2026 07:49</div><div class="feed-note__responsible"><span class="feed-note__amojo-user" title="Партнерка">Партнерка&nbsp;</span></div><div class="feed-note__header-inner-wrap feed-note__header-inner-wrap--tag"><span class="feed-note__header-inner-wrap-text">Теги добавлены: ЧМ</span></div></div><div class="feed-note__expand-header"></div></div></div><div class="feed-note__body"></div></div></div></div></div></div></div></div></div></div></div>
+
+<!-- Событие в ленте — вариант 5 (lead-detail, .feed-note-wrapper) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__online feed-note-wrapper feed-note-wrapper_grouped"></div></div></div></div></div></div>
+
+<!-- Событие в ленте — вариант 6 (lead-detail, .feed-note-wrapper) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__notes js-notes demo-wrap"><div class="feed-note-wrapper feed-note-wrapper-lead_status_changed feed-note-wrapper_system" data-id="01kjqgheg9ybed3zkc2t3ybe0c"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-system-common"><div class="feed-note__icon"></div><div class="feed-note__content "><div class="feed-note__header"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">02.03.2026 17:51</div><div class="feed-note__responsible"><span class="feed-note__amojo-user" title="Denis">Denis&nbsp;</span></div><div class="feed-note__status-changed-wrapper"><span class="feed-note__status-before">Новый этап:</span><div class="feed-note__pipeline"><div class="feed-note__pipeline-name">Воронка</div><div class="feed-note__pipeline-status" style="background-color: #87f2c0" title="заявка выполнена">заявка выполнена</div></div>из назначили время и мастера</div></div><div class="feed-note__expand-header"></div></div></div><div class="feed-note__body"></div></div></div></div></div></div></div></div></div></div></div>
+
+<!-- Событие в ленте — вариант 7 (lead-detail, .feed-note-wrapper) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__notes js-notes demo-wrap"><div class="feed-note-wrapper feed-note-wrapper-lead_status_changed feed-note-wrapper_system" data-id="01kjqgj3j7p8td4aab9bwpygs5"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-system-common"><div class="feed-note__icon"></div><div class="feed-note__content "><div class="feed-note__header"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">02.03.2026 17:52</div><div class="feed-note__responsible"><span class="feed-note__amojo-user" title="Denis">Denis&nbsp;</span></div><div class="feed-note__status-changed-wrapper"><span class="feed-note__status-before">Новый этап:</span><div class="feed-note__pipeline"><div class="feed-note__pipeline-name">Воронка</div><div class="feed-note__pipeline-status" style="background-color: #ccff66" title="Клиент оплатил">Клиент оплатил</div></div>из заявка выполнена</div></div><div class="feed-note__expand-header"></div></div></div><div class="feed-note__body"></div></div></div></div></div></div></div></div></div></div></div>
+
+<!-- Событие в ленте — вариант 8 (lead-detail, .feed-note-wrapper) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__notes js-notes demo-wrap"><div class="feed-note-wrapper feed-note-wrapper-lead_status_changed feed-note-wrapper_system" data-id="01kjqh7p1wxaddfj06cthm0psm"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-system-common"><div class="feed-note__icon"></div><div class="feed-note__content "><div class="feed-note__header"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">02.03.2026 18:03</div><div class="feed-note__responsible"><span class="feed-note__amojo-user" title="Denis">Denis&nbsp;</span></div><div class="feed-note__status-changed-wrapper"><span class="feed-note__status-before">Новый этап:</span><div class="feed-note__pipeline"><div class="feed-note__pipeline-name">Воронка</div><div class="feed-note__pipeline-status" style="background-color: #87f2c0" title="заявка выполнена">заявка выполнена</div></div>из Клиент оплатил</div></div><div class="feed-note__expand-header"></div></div></div><div class="feed-note__body"></div></div></div></div></div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

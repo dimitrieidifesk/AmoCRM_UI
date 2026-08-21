@@ -1,0 +1,50 @@
+/* css/67501.css */
+.pipeline-select-wrapper.folded.multiple .pipeline-select__caption {max-width:none!important}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption {background-color:transparent;padding-bottom:0;padding-top:0}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption__inner {align-items:center;display:inline-flex;font-size:0;height:100%}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption__inner:before {content:"";display:inline-block;height:100%;vertical-align:middle;width:0}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption-text {display:inline-block;font-size:13px;line-height:16px;overflow:hidden;text-overflow:ellipsis;vertical-align:middle;vertical-align:top;width:100%}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__dropdown__item__input:checked+.pipeline-select__dropdown__item__label {padding-bottom:0;padding-top:0}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__dropdown__item__input[checked]+.pipeline-select__dropdown__item__label {padding-bottom:0;padding-top:0}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__dropdown__item__input:checked+.pipeline-select__dropdown__item__label .pipeline-select__item-text-wrapper {align-items:center;display:inline-flex;font-size:0;height:100%;overflow:hidden;text-overflow:ellipsis;width:100%}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__dropdown__item__input[checked]+.pipeline-select__dropdown__item__label .pipeline-select__item-text-wrapper {align-items:center;display:inline-flex;font-size:0;height:100%;overflow:hidden;text-overflow:ellipsis;width:100%}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__dropdown__item__input[checked]+.pipeline-select__dropdown__item__label .pipeline-select__item-text-wrapper:before {content:"";display:inline-block;height:100%;vertical-align:middle;width:0}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__dropdown__item__input:checked+.pipeline-select__dropdown__item__label .pipeline-select__item-text-wrapper:before {content:"";display:inline-block;height:100%;vertical-align:middle;width:0}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__dropdown__item__input:checked+.pipeline-select__dropdown__item__label .pipeline-select__item-text {display:inline-block;font-size:13px;line-height:16px;overflow:hidden;text-overflow:ellipsis;vertical-align:middle;vertical-align:top;width:100%}
+
+/* css/67501.css */
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__dropdown__item__input[checked]+.pipeline-select__dropdown__item__label .pipeline-select__item-text {display:inline-block;font-size:13px;line-height:16px;overflow:hidden;text-overflow:ellipsis;vertical-align:middle;vertical-align:top;width:100%}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.pipeline-select-wrapper.filter-pipelines-individual_select.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption {background-color:transparent;margin-left:1px;padding-bottom:0;padding-top:0}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.pipeline-select-wrapper.filter-pipelines-individual_select.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption__inner {display:inline-block;font-size:0;height:100%}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.pipeline-select-wrapper.filter-pipelines-individual_select.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption__inner:before {content:"";display:inline-block;height:100%;vertical-align:middle;width:0}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.pipeline-select-wrapper.filter-pipelines-individual_select.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption-text {display:inline-block;font-size:13px;line-height:16px;margin-top:8px;overflow:hidden;text-overflow:ellipsis;vertical-align:middle;vertical-align:top;width:auto}

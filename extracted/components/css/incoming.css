@@ -1,0 +1,11 @@
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .incoming .progress {height:32px;position:relative}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .incoming .progress-bar {background:linear-gradient(90deg,#b8d0e5,#cadceb);margin-top:32px;width:0}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .incoming .progress-bar:before {border-top:32px solid #b8d0e5}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .incoming .percent {position:absolute;right:-100%;z-index:12}

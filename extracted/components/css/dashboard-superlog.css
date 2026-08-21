@@ -1,0 +1,12 @@
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-superlog {background:var(--palette-overlay-background-primary);bottom:0;display:none;left:var(--left-menu-width);position:fixed;right:var(--aside-width);top:0;transition:right var(--aside-transition);z-index:50}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+@media (max-width:1150px) {
+  .dashboard-superlog .filter__form {flex-wrap:wrap}
+}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+@media (max-width:1150px) {
+  .dashboard-superlog .filter-search__promotion {padding-left:0}
+}

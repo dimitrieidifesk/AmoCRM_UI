@@ -1,0 +1,20 @@
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-title {height:18px;position:relative;text-align:center;white-space:nowrap}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-first-month .k-title {padding:0 10px 0 0;text-align:right}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-last-month .k-title {padding:0 0 0 10px;text-align:left}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-first-month .k-btn-next-month,.kalendae .k-first-month .k-btn-next-year,.kalendae .k-last-month .k-btn-previous-month,.kalendae .k-last-month .k-btn-previous-year,.kalendae .k-middle-month .k-btn-next-month,.kalendae .k-middle-month .k-btn-next-year,.kalendae .k-middle-month .k-btn-previous-month,.kalendae .k-middle-month .k-btn-previous-year,.kalendae .k-title.k-disable-year-nav .k-btn-next-year,.kalendae .k-title.k-disable-year-nav .k-btn-previous-year {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-title.k-disable-year-nav .k-btn-next-month {right:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-title.k-disable-year-nav .k-btn-previous-month {left:0}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.customers-date__list .kalendae .k-title {display:none}

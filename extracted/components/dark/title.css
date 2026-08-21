@@ -1,0 +1,36 @@
+.b-table__1 .l-header .title {
+  color:var(--palette-text-secondary-light);
+}
+.b-table__1 .l-lift .l-items_counter .title {
+  color:var(--palette-text-primary);
+}
+.b-table__1 .l-items_price .title {
+  color:#676e79;
+}
+.b-table__4 .items .item .title {
+  color:var(--palette-text-secondary-light);
+}
+.analytics__pipeline .item__total .title {
+  color:var(--palette-text-primary);
+}
+.analytics__pipeline .b-table__4 .column .l-header .title {
+  color:var(--palette-text-secondary-light);
+}
+.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_counter .title,.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_price .title {
+  color:var(--palette-text-primary);
+}
+.analytics__pipeline .pipeline__rows .list__row .item__row .item .title {
+  color:#676e79;
+}
+.lt-analytics__purchases .l-lift .title {
+  color:#727984;
+}
+.lt-analytics__purchases .l-lift .title.big {
+  color:var(--palette-text-primary);
+}
+.simple-tabs__title .title {
+  color:var(--palette-text-primary);
+}
+.pipeline-item__quick-add-item-birthday .title,.pipeline-item__quick-add-item-date .title,.pipeline-item__quick-add-item-date_time .title {
+  color:rgba(162,167,176,0.502);
+}

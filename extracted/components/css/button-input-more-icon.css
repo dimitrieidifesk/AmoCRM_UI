@@ -1,0 +1,28 @@
+/* css/67501.css */
+.button-input-more-icon {left:0;pointer-events:none;position:absolute;top:5px}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-icon {display:inline-block;position:relative;vertical-align:super}
+}
+
+/* css/67501.css */
+.responsive_toggler .button-input-more-icon {left:-3px;position:absolute;top:-8px}
+
+/* css/67501.css */
+.sidebar-expanded .content__top__action__btn-more .button-input-more-icon {top:-6px}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .card-holder__fields .card-fields__top-name-more .button-input-more-icon {transform:scale(.82)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner .button-input-more-icon,.segments-page-item__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner .button-input-more-icon {position:relative;top:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__top-name-more .button-input-more-icon,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more-icon,.segments-page-item__fields .card-fields__top-name-more .button-input-more-icon {margin-right:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__top-name-more .button-input-more button .button-input-more-icon,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more button .button-input-more-icon,.segments-page-item__fields .card-fields__top-name-more .button-input-more button .button-input-more-icon {position:relative;top:-3px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.feed-note-file .button-input-more .button-input-more-icon {position:static;transform:scale(.82)}

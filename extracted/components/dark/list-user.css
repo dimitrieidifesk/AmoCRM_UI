@@ -1,0 +1,4 @@
+body:has(.left-menu--v2) .list-user_rights .list-top-search,body:has(.left-menu--v2) .list-widget .list-top-search {
+  border:none;
+  border-right:1px solid var(--palette-border-primary);
+}

@@ -1,0 +1,5 @@
+.hs-scroll-map {
+  background:var(--palette-background-primary);
+  border:1px solid var(--palette-border-default);
+  box-shadow:0 4px 8px rgba(255,255,255,0.2);
+}

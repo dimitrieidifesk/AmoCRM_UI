@@ -1,0 +1,14 @@
+/* css/67501.css */
+.tips-icon-container {align-items:center;display:inline-flex;justify-content:center;margin-right:7px;width:16px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__source-card-add-tip-item .tips-icon-container {margin-right:0;width:auto}
+
+/* css/chunks/9116.86976643e37920c8.css */
+body:not(.widget-settings-kommo) .widget-settings__source-card .tips-icon-container {margin-right:0;width:auto}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-compose_amojo .control-contenteditable__suggestions-voice.tips-item.js-tips-item .tips-icon-container {margin:0 2px 0 4px;order:2}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-compose_amojo .control-contenteditable__suggestions-voice.tips-item.js-tips-item .tips-icon-container svg {height:15px}

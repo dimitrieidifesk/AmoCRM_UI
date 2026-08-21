@@ -1,0 +1,17 @@
+<svg width="64" height="65" viewBox="0 0 64 65" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M32 63.75C49.535 63.75 63.75 49.535 63.75 32C63.75 14.465 49.535 0.25 32 0.25C14.465 0.25 0.25 14.465 0.25 32C0.25 49.535 14.465 63.75 32 63.75Z" fill="#D2D7DB"/>
+<g filter="url(#filter0_d)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M53.0998 55.7249C47.4907 60.7171 40.0994 63.75 31.9998 63.75C23.7985 63.75 16.3235 60.6405 10.6895 55.5361C11.2761 54.5161 13.2429 52.6969 17.9998 50.9981C23.5998 48.9982 25.3331 46.4981 25.4998 45.4981V39.9981C23.4998 38.4982 22.9998 36.498 22.4998 33.9981C20.4998 32.4982 19.4998 28.998 21.4998 27.498C20.4998 24.998 18.9998 18.598 20.9998 14.9981C25.9998 5.99815 36.4998 8.99815 37.9998 11.4981C46.4998 12.4981 43.4998 24.4981 42.4998 27.4981C44.9998 29.4981 42.4998 33.4981 40.9998 33.9981C40.9998 37.1981 39.3331 39.3314 38.4998 39.9981V45.4981C38.3331 46.3314 39.4998 48.5981 45.4998 50.9981C50.1386 52.8537 52.2869 54.6296 53.0998 55.7249Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d" x="6.68945" y="5.93359" width="50.4104" height="62.8164" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="2"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+</filter>
+</defs>
+</svg>

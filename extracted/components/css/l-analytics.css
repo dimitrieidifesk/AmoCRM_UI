@@ -1,0 +1,49 @@
+/* css/67501.css */
+.l-analytics.r-by-activities-row-plug {border:0;display:flex;justify-content:space-between;padding:0}
+
+/* css/67501.css */
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:portrait) {
+  .content__analytics .l-analytics.row {overflow-x:scroll}
+}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics {position:relative}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics .notes-tip__text {max-width:1400px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics .column__title {color:#676e79;display:inline-block;font-size:18px;height:24px;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics .l-analytics__left {width:64%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics .l-analytics__right {margin-left:2%;margin-right:2%;width:32%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics .l-analytics__right .column__title {padding-left:19px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .content__top__preset .control-toggler__item,.l-analytics .control-toggler__item {-webkit-backface-visibility:hidden;min-width:0;padding-left:20px;padding-right:20px;transform:translateZ(0);z-index:50}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics .content__top__preset__toggler {margin-left:0;margin-top:14px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics.row:last-child .l-analytics__left .column__title {padding:20px 0 0}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics.row:last-child .l-analytics__right .column__title {padding:20px 0 18px 13px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .l-analytics .b-table__4 .column .l-content {height:154px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .l-analytics .b-table__4 .column.active_now .l-content {height:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics:not(.analytics__pipeline__circle) {border:1px solid var(--palette-border-default);margin-top:10px;overflow:hidden;padding:0 12px 19px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .l-analytics.row:last-child {background:var(--palette-background-primary);margin-top:10px;width:100%}

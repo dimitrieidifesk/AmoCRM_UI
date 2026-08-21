@@ -1,0 +1,16 @@
+.integrations-slider .dg-container_com .dg-wrapper a:after {
+  background:transparent;
+}
+@media (min-width:100px) {
+  .integrations-slider .dg-container_com .dg-wrapper a.dg-left:after,.integrations-slider .dg-container_com .dg-wrapper a.dg-outleft:after {
+  background:var(--palette-overlay-background-primary-600);
+  }
+}
+@media (min-width:100px) {
+  .integrations-slider .dg-container_com .dg-wrapper a.dg-right:after {
+  background:var(--palette-overlay-background-primary-600);
+  }
+}
+.dg-container .banner_controls span {
+  background-color:transparent;
+}

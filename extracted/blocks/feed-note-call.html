@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Звонок в ленте — amoCRM</title>
+<link rel="stylesheet" href="feed-note-call.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Звонок в ленте</b>
+  <span>contact-detail · .feed-note-wrapper-call_in_out · вариантов: 2</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol viewBox="0 0 17 17" id="notes--feed-phone" xmlns="http://www.w3.org/2000/svg"><path d="M1.61 1.909a6.515 6.515 0 00-.69.762C.604 3.09.487 3.322.5 3.72c.01.31.033.549.105.9.104.51.287 1.064.57 1.667.732 1.558 2.06 3.356 4.12 5.416 2.058 2.06 3.856 3.386 5.415 4.119a7.444 7.444 0 001.662.57c.35.072.586.094.896.104.396.013.651-.113 1.057-.418.245-.185.503-.42.763-.69a12.49 12.49 0 001.08-1.288c.506-.723.433-1.655-.217-2.11-.328-.23-2.776-1.853-3.1-2.05-.493-.302-1.05-.235-1.626.067-.256.13-1.002.708-1.073.658-.42-.3-1.059-.85-2.015-1.805-1.11-1.111-1.834-1.843-1.776-1.947.214-.38.52-.934.629-1.14.306-.58.37-1.145.054-1.644a129.72 129.72 0 00-2.04-3.088 1.334 1.334 0 00-.982-.534 1.572 1.572 0 00-.289.001c-.29.03-.574.14-.836.322-.325.227-.855.665-1.287 1.08zm2.223-.407a.595.595 0 01.105 0c.118.01.208.058.255.123.1.139.521.767 1 1.492.376.569.843 1.289 1.007 1.547.086.135.062.345-.095.642a72.333 72.333 0 01-.76 1.372l-.15.26.161.255c.294.465.914 1.213 2.074 2.373 1.166 1.165 1.905 1.774 2.383 2.075l.254.16.26-.15a45.19 45.19 0 011.358-.757c.301-.158.513-.183.645-.103a197.88 197.88 0 013.047 2.017c.16.111.183.415-.029.718-.196.28-.602.772-.982 1.168a5.562 5.562 0 01-.643.584c-.234.177-.325.221-.424.218-.632-.02-1.235-.144-2.164-.58-1.446-.68-3.152-1.938-5.134-3.921C4.02 9.012 2.76 7.305 2.081 5.86c-.436-.929-.56-1.537-.58-2.174-.004-.095.035-.171.217-.414.15-.198.349-.417.584-.643.396-.38.886-.785 1.168-.982a.78.78 0 01.363-.146z" fill="#4C8BF7" fill-rule="evenodd"></path></symbol><symbol viewBox="0 0 11 11" id="notes--feed-arrow" xmlns="http://www.w3.org/2000/svg"><path d="M10 1.714l-8.893 8.893L.4 9.899 9.3 1H4V0h7v.7l.007.007L11 .714V1h-.143H11v6h-1V1.714zM10.714 1h.143z" fill="#4C8BF7" fill-rule="evenodd"></path></symbol><symbol preserveAspectRatio="xMidYMid" viewBox="0 0 28 28" id="notes--context-delete" xmlns="http://www.w3.org/2000/svg"><path d="M14 28C6.268 28 0 21.732 0 14S6.268 0 14 0s14 6.268 14 14-6.268 14-14 14zm7-16H7v4h14v-4z" class="ayhcls-1"></path></symbol></svg>
+<!-- Звонок в ленте — вариант 1 (contact-detail, .feed-note-wrapper-call_in_out) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__notes js-notes demo-wrap"><div class="feed-note-wrapper feed-note-wrapper-call_in_out " data-id="01m0fcvha8w588mpwa8r5zatx6"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-with-context feed-note-external feed-note-incoming"><div class="feed-note__icon"><div class="feed-note__icon-inner"><svg class="svg-icon svg-notes--feed-phone-dims"><use xlink:href="#notes--feed-phone"></use></svg><span class="feed-note__icon-direction feed-note__icon-direction_in"><svg class="svg-icon svg-notes--feed-arrow-dims"><use xlink:href="#notes--feed-arrow"></use></svg></span></div></div><div class="feed-note__content "><div class="feed-note__header"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">Сегодня 13:53</div>Входящий звонок&nbsp;<span class="feed-note__date-text">от:&nbsp;74996417202&nbsp;кому:</span>Линия продаж&nbsp;</div></div><div class="feed-note__linked"><a href="/leads/detail/26563087" class="js-navigate-link feed-note__linked-inner" title="74996417202">74996417202</a></div></div><div class="feed-note__body"><div class="feed-note__call-content">Входящий звонок&nbsp;<span class="feed-note__call-duration">00:10</span><a href="https://stagingdez.ru/api/record/50b9c56b-a32a-44a3-b89b-9ce186bef2ee" title="" class="feed-note__blue-link feed-note__call-player js-call-play icon--play" data-prepare="NCC"><span class="feed-note__call-play"><span class="feed-note__call-player-text">Прослушать</span></span></a><a href="https://stagingdez.ru/api/record/50b9c56b-a32a-44a3-b89b-9ce186bef2ee" class="feed-note__blue-link screen-processed" title="Скачать" download="">Скачать</a><a class="feed-note__blue-link f5_voiceai-transcribing-btn" data-entyty-id="26563087" data-entyty-type="lead" data-id="67351347">VoiceAI</a><a href="https://stagingdez.ru/api/record/screen/50b9c56b-a32a-44a3-b89b-9ce186bef2ee" style="margin-left: 10px" class="feed-note__blue-link" targete="_blank">Запись экрана</a></div><div class="feed-note__call-status"><b>Не дозвонился</b><b>: </b>Пропущенный вызов </div></div></div><div class="feed-note__context-container"><div class="feed-note__context js-note-context"><div class="feed-note__context__item delete js-note-delete-btn"><svg class="svg-icon svg-notes--context-delete-dims"><use xlink:href="#notes--context-delete"></use></svg><span>Удалить</span></div></div></div></div></div></div></div></div></div></div></div></div>
+
+<!-- Звонок в ленте — вариант 2 (contact-detail, .feed-note-wrapper-call_in_out) -->
+<div class="card-holder demo-wrap"><div class="js-card-feed card-holder__feed demo-wrap"><div class="notes-wrapper demo-wrap"><div class="notes-wrapper__scroller custom-scroll demo-wrap"><div class="notes-wrapper__scroller-inner demo-wrap"><div class="notes-wrapper__notes js-notes demo-wrap"><div class="feed-note-wrapper feed-note-wrapper-call_in_out feed-note-wrapper-grouped-complex" data-id="01m0fdzzarg4s7cyrrw57s1b5z"><div class="feed-note-grouped-complex__accordion"></div><div class="js-grouped-subviews feed-note__body-subviews "><div class="feed-note-wrapper feed-note-wrapper-call_in_out " data-id="01m0fdzzarg4s7cyrrw57s1b5z"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-with-context feed-note-external"><div class="feed-note__icon"><div class="feed-note__icon-inner"><svg class="svg-icon svg-notes--feed-phone-dims"><use xlink:href="#notes--feed-phone"></use></svg><span class="feed-note__icon-direction feed-note__icon-direction_out"><svg class="svg-icon svg-notes--feed-arrow-dims"><use xlink:href="#notes--feed-arrow"></use></svg></span></div></div><div class="feed-note__content "><div class="feed-note__header"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">Сегодня 14:13</div>Исходящий звонок&nbsp;<span class="feed-note__date-text">от:</span>Иванова Мария&nbsp;кому:&nbsp;74996417202</div></div><div class="feed-note__linked"><a href="/leads/detail/26563087" class="js-navigate-link feed-note__linked-inner" title="74996417202">74996417202</a></div></div><div class="feed-note__body"><div class="feed-note__call-content">Исходящий звонок&nbsp;<span class="feed-note__call-duration">00:08</span><a href="https://stagingdez.ru/api/record/6bb30ed2-a03f-47e2-b0f8-ebb427c3cdf4" title="" class="feed-note__blue-link feed-note__call-player js-call-play icon--play" data-prepare="NCC"><span class="feed-note__call-play"><span class="feed-note__call-player-text">Прослушать</span></span></a><a href="https://stagingdez.ru/api/record/6bb30ed2-a03f-47e2-b0f8-ebb427c3cdf4" class="feed-note__blue-link screen-processed" title="Скачать" download="">Скачать</a><a class="feed-note__blue-link f5_voiceai-transcribing-btn" data-entyty-id="26563087" data-entyty-type="lead" data-id="67353163">VoiceAI</a><a href="https://stagingdez.ru/api/record/screen/6bb30ed2-a03f-47e2-b0f8-ebb427c3cdf4" style="margin-left: 10px" class="feed-note__blue-link" targete="_blank">Запись экрана</a></div><div class="feed-note__call-status"><b>Разговор состоялся</b><b>: </b>Успешный разговор </div></div></div><div class="feed-note__context-container"><div class="feed-note__context js-note-context"><div class="feed-note__context__item delete js-note-delete-btn"><svg class="svg-icon svg-notes--context-delete-dims"><use xlink:href="#notes--context-delete"></use></svg><span>Удалить</span></div></div></div></div></div></div><div class="feed-note-wrapper feed-note-wrapper-call_in_out " data-id="01m0fe2y207b3q6jjnvyma7726"><div class="js-note  feed-note-fixer"><div class="feed-note  feed-note-with-context feed-note-external"><div class="feed-note__icon"><div class="feed-note__icon-inner"><svg class="svg-icon svg-notes--feed-phone-dims"><use xlink:href="#notes--feed-phone"></use></svg><span class="feed-note__icon-direction feed-note__icon-direction_out"><svg class="svg-icon svg-notes--feed-arrow-dims"><use xlink:href="#notes--feed-arrow"></use></svg></span></div></div><div class="feed-note__content "><div class="feed-note__header"><div class="feed-note__header-inner "><div class="feed-note__header-inner-nowrap"><div class="js-feed-note__date feed-note__date">Сегодня 14:14</div>Исходящий звонок&nbsp;<span class="feed-note__date-text">от:</span>Иванова Мария&nbsp;кому:&nbsp;74996417202</div></div><div class="feed-note__linked"><a href="/leads/detail/26563087" class="js-navigate-link feed-note__linked-inner" title="74996417202">74996417202</a></div></div><div class="feed-note__body"><div class="feed-note__call-content">Исходящий звонок&nbsp;<span class="feed-note__call-duration">00:10</span><a href="https://stagingdez.ru/api/record/6670bc3f-0af5-48f8-9dae-bf2b450e76f3" title="" class="feed-note__blue-link feed-note__call-player js-call-play icon--play" data-prepare="NCC"><span class="feed-note__call-play"><span class="feed-note__call-player-text">Прослушать</span></span></a><a href="https://stagingdez.ru/api/record/6670bc3f-0af5-48f8-9dae-bf2b450e76f3" class="feed-note__blue-link screen-processed" title="Скачать" download="">Скачать</a><a class="feed-note__blue-link f5_voiceai-transcribing-btn" data-entyty-id="26563087" data-entyty-type="lead" data-id="67353369">VoiceAI</a><a href="https://stagingdez.ru/api/record/screen/6670bc3f-0af5-48f8-9dae-bf2b450e76f3" style="margin-left: 10px" class="feed-note__blue-link" targete="_blank">Запись экрана</a></div><div class="feed-note__call-status"><b>Разговор состоялся</b><b>: </b>Успешный разговор </div></div></div><div class="feed-note__context-container"><div class="feed-note__context js-note-context"><div class="feed-note__context__item delete js-note-delete-btn"><svg class="svg-icon svg-notes--context-delete-dims"><use xlink:href="#notes--context-delete"></use></svg><span>Удалить</span></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

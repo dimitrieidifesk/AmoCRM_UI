@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Редактор этапа воронки — amoCRM</title>
+<link rel="stylesheet" href="pipeline-status-setup.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Редактор этапа воронки</b>
+  <span>settings-pipeline · .pipeline_cell-head · вариантов: 3</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol fill="none" viewBox="0 0 7 14" id="digital_pipeline--dots" xmlns="http://www.w3.org/2000/svg"><g opacity=".75"><mask id="apca" fill="#fff"><path fill-rule="evenodd" clip-rule="evenodd" d="M1.35 3.2a1.35 1.35 0 100-2.7 1.35 1.35 0 000 2.7zm4 0a1.35 1.35 0 100-2.7 1.35 1.35 0 000 2.7zM2.7 6.85a1.35 1.35 0 11-2.7 0 1.35 1.35 0 012.7 0zM5.35 8.2a1.35 1.35 0 100-2.7 1.35 1.35 0 000 2.7zM2.7 11.85a1.35 1.35 0 11-2.7 0 1.35 1.35 0 012.7 0zm2.65 1.35a1.35 1.35 0 100-2.7 1.35 1.35 0 000 2.7z"></path></mask><path fill-rule="evenodd" clip-rule="evenodd" d="M1.35 3.2a1.35 1.35 0 100-2.7 1.35 1.35 0 000 2.7zm4 0a1.35 1.35 0 100-2.7 1.35 1.35 0 000 2.7zM2.7 6.85a1.35 1.35 0 11-2.7 0 1.35 1.35 0 012.7 0zM5.35 8.2a1.35 1.35 0 100-2.7 1.35 1.35 0 000 2.7zM2.7 11.85a1.35 1.35 0 11-2.7 0 1.35 1.35 0 012.7 0zm2.65 1.35a1.35 1.35 0 100-2.7 1.35 1.35 0 000 2.7z" fill="#ADADAD"></path><path d="M2.6 1.85c0 .69-.56 1.25-1.25 1.25v.2c.8 0 1.45-.65 1.45-1.45h-.2zM1.35.6c.69 0 1.25.56 1.25 1.25h.2C2.8 1.05 2.15.4 1.35.4v.2zM.1 1.85C.1 1.16.66.6 1.35.6V.4C.55.4-.1 1.05-.1 1.85h.2zM1.35 3.1C.66 3.1.1 2.54.1 1.85h-.2c0 .8.65 1.45 1.45 1.45v-.2zM6.6 1.85c0 .69-.56 1.25-1.25 1.25v.2c.8 0 1.45-.65 1.45-1.45h-.2zM5.35.6c.69 0 1.25.56 1.25 1.25h.2C6.8 1.05 6.15.4 5.35.4v.2zM4.1 1.85C4.1 1.16 4.66.6 5.35.6V.4c-.8 0-1.45.65-1.45 1.45h.2zM5.35 3.1c-.69 0-1.25-.56-1.25-1.25h-.2c0 .8.65 1.45 1.45 1.45v-.2zm-4 5.2c.8 0 1.45-.65 1.45-1.45h-.2c0 .69-.56 1.25-1.25 1.25v.2zM-.1 6.85c0 .8.65 1.45 1.45 1.45v-.2C.66 8.1.1 7.54.1 6.85h-.2zM1.35 5.4c-.8 0-1.45.65-1.45 1.45h.2c0-.69.56-1.25 1.25-1.25v-.2zM2.8 6.85c0-.8-.65-1.45-1.45-1.45v.2c.69 0 1.25.56 1.25 1.25h.2zm3.8 0c0 .69-.56 1.25-1.25 1.25v.2c.8 0 1.45-.65 1.45-1.45h-.2zM5.35 5.6c.69 0 1.25.56 1.25 1.25h.2c0-.8-.65-1.45-1.45-1.45v.2zM4.1 6.85c0-.69.56-1.25 1.25-1.25v-.2c-.8 0-1.45.65-1.45 1.45h.2zM5.35 8.1c-.69 0-1.25-.56-1.25-1.25h-.2c0 .8.65 1.45 1.45 1.45v-.2zm-4 5.2c.8 0 1.45-.65 1.45-1.45h-.2c0 .69-.56 1.25-1.25 1.25v.2zM-.1 11.85c0 .8.65 1.45 1.45 1.45v-.2C.66 13.1.1 12.54.1 11.85h-.2zm1.45-1.45c-.8 0-1.45.65-1.45 1.45h.2c0-.69.56-1.25 1.25-1.25v-.2zm1.45 1.45c0-.8-.65-1.45-1.45-1.45v.2c.69 0 1.25.56 1.25 1.25h.2zm3.8 0c0 .69-.56 1.25-1.25 1.25v.2c.8 0 1.45-.65 1.45-1.45h-.2zM5.35 10.6c.69 0 1.25.56 1.25 1.25h.2c0-.8-.65-1.45-1.45-1.45v.2zM4.1 11.85c0-.69.56-1.25 1.25-1.25v-.2c-.8 0-1.45.65-1.45 1.45h.2zm1.25 1.25c-.69 0-1.25-.56-1.25-1.25h-.2c0 .8.65 1.45 1.45 1.45v-.2z" fill="#F3F3F3" mask="url(#apca)"></path></g></symbol></svg>
+<!-- Редактор этапа воронки — вариант 1 (settings-pipeline, .pipeline_cell-head) -->
+<div class="digital-pipeline__body pipeline__body demo-wrap"><div class="digital-pipeline__lead-sources-wrapper demo-wrap"><div class="digital-pipeline__table digital-pipeline__table_leads demo-wrap"><div class="digital-pipeline__row digital-pipeline__row_header ui-sortable demo-wrap"><div class="digital-pipeline__item digital-pipeline__item_head digital-pipeline__item_head-system demo-wrap"><div class="digital-pipeline__item-inner demo-wrap"><div class="pipeline_cell-head pipeline_cell-head-70493806">
+  <div id="status_id_Неразобранное" class="pipeline_status__head">
+    <div class="pipeline_status__head_inner digital-pipeline__header-inner">
+            <div class="pipeline_status__head_title" title="Неразобранное">
+        <span class="pipeline_status__head_title_inner js-dp-sortable-disable draggable_text pipeline_status__head_title_inner-noedit">Неразобранное</span>
+      </div>
+    </div>
+    <span class="digital-pipeline__head-line pipeline_status__head_line" style="background: #c1c1c1; color: #c1c1c1;"></span>
+  </div>
+</div></div></div></div></div></div></div>
+
+<!-- Редактор этапа воронки — вариант 2 (settings-pipeline, .pipeline_cell-head) -->
+<div class="digital-pipeline__body pipeline__body demo-wrap"><div class="digital-pipeline__lead-sources-wrapper demo-wrap"><div class="digital-pipeline__table digital-pipeline__table_leads demo-wrap"><div class="digital-pipeline__row digital-pipeline__row_header ui-sortable demo-wrap"><div class="digital-pipeline__item digital-pipeline__item_head digital-pipeline__row_header-sorting_item demo-wrap"><div class="digital-pipeline__item-inner demo-wrap"><div class="pipeline_cell-head pipeline_cell-head-70493810">
+  <div id="status_id_Новая заявка" class="pipeline_status__head">
+    <div class="pipeline_status__head_inner digital-pipeline__header-inner ui-sortable-handle">
+              <div class="pipeline_status__head_sortable_handle">
+          <svg class="svg-icon svg-digital_pipeline--dots-dims">
+            <use xlink:href="#digital_pipeline--dots"></use>
+          </svg>
+        </div>
+            <div class="pipeline_status__head_title" title="Новая заявка">
+        <span class="pipeline_status__head_title_inner js-dp-sortable-disable draggable_text ">Новая заявка</span>
+      </div>
+    </div>
+    <span class="digital-pipeline__head-line pipeline_status__head_line" style="background: #99ccff; color: #99ccff;"></span>
+  </div>
+</div></div></div></div></div></div></div>
+
+<!-- Редактор этапа воронки — вариант 3 (settings-pipeline, .pipeline_cell-head) -->
+<div class="digital-pipeline__body pipeline__body demo-wrap"><div class="digital-pipeline__lead-sources-wrapper demo-wrap"><div class="digital-pipeline__table digital-pipeline__table_leads demo-wrap"><div class="digital-pipeline__row digital-pipeline__row_header ui-sortable demo-wrap"><div class="digital-pipeline__item digital-pipeline__item_head digital-pipeline__row_header-sorting_item demo-wrap"><div class="digital-pipeline__item-inner demo-wrap"><div class="pipeline_cell-head pipeline_cell-head-70493814">
+  <div id="status_id_назначили время и мастера" class="pipeline_status__head">
+    <div class="pipeline_status__head_inner digital-pipeline__header-inner ui-sortable-handle">
+              <div class="pipeline_status__head_sortable_handle">
+          <svg class="svg-icon svg-digital_pipeline--dots-dims">
+            <use xlink:href="#digital_pipeline--dots"></use>
+          </svg>
+        </div>
+            <div class="pipeline_status__head_title" title="назначили время и мастера">
+        <span class="pipeline_status__head_title_inner js-dp-sortable-disable draggable_text ">назначили время и мастера</span>
+      </div>
+    </div>
+    <span class="digital-pipeline__head-line pipeline_status__head_line" style="background: #ffce5a; color: #ffce5a;"></span>
+  </div>
+</div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

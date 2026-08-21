@@ -1,0 +1,4 @@
+.inbox-counter {
+  background:var(--palette-counter-badge-background-color) none repeat scroll 0 0;
+  color:#fff;
+}

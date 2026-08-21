@@ -1,0 +1,52 @@
+/* css/67501.css */
+.row-bottom__plug .row {display:flex;flex-wrap:wrap}
+
+/* css/67501.css */
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:portrait) {
+  .content__analytics .l-analytics.row {overflow-x:scroll}
+}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.row:after {clear:both;content:" ";display:block;height:0;visibility:hidden}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.row .column {box-sizing:border-box;display:block;float:left}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__2 .row .column {padding:24px 0 0;width:25%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics.row:last-child .l-analytics__left .column__title {padding:20px 0 0}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-analytics.row:last-child .l-analytics__right .column__title {padding:20px 0 18px 13px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row .l-left {padding-right:70px;position:relative;width:50%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row .l-right {position:relative;z-index:70}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row:last-child .l-right {float:none;margin:0;overflow:hidden}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row>.l-content {height:350px;position:absolute;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row .l-left>.l-content {left:0;top:0}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row .l-right>.l-content {right:0;top:0;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics_right .item.row {height:32px;top:-25px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row .l-left.column {top:35px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .l-analytics.row:last-child {background:var(--palette-background-primary);margin-top:10px;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .row:last-child .l-left {float:right;margin-top:0;padding:0;position:relative;top:0;width:auto}

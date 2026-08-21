@@ -1,0 +1,10 @@
+.fields-mention-list.atwho-view .cur {
+  background:var(--palette-background-default);
+}
+.fields-mention-list.atwho-view strong {
+  background:var(--palette-highlight-mark-background);
+  color:var(--palette-highlight-mark-text-color);
+}
+.fields-mention-list.atwho-view small {
+  color:#777;
+}

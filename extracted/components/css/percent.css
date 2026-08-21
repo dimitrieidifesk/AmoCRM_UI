@@ -1,0 +1,20 @@
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .graph .percent {left:-109px;position:absolute;text-align:right;top:0}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row .item .percent {color:var(--palette-text-primary);direction:rtl;display:block;font-family:Open Sans,sans-serif;font-size:28px;font-weight:300;width:100px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row.item__row__last .item .percent {left:-114px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .percent {color:var(--palette-text-primary);direction:rtl;display:block;float:right;font-family:Open Sans,sans-serif;font-size:28px;font-weight:300;line-height:20px;opacity:0;padding-right:15px;position:relative;right:0;text-align:right;width:auto!important}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .incoming .percent {position:absolute;right:-100%;z-index:12}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .unsorted_analytics_right .moved_to_lead .percent:after {border-top:1px dotted #dadedf;content:"";position:absolute;right:-12px;top:32px;width:194%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.lt-analytics__customers-pipeline-item .percent__graph .percent {color:var(--palette-text-primary);direction:rtl;display:block;font-family:Open Sans,sans-serif;font-size:28px;font-weight:300;left:-109px;position:absolute;text-align:right;top:0;width:100px}

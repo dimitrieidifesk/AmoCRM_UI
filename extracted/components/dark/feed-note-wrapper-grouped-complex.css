@@ -1,0 +1,23 @@
+.feed-note-wrapper-grouped-complex>.feed-note__body-subviews {
+  background:var(--palette-background-primary);
+  border:1px solid var(--palette-border-default);
+}
+.feed-note-wrapper-grouped-complex>.feed-note__body-subviews .feed-note-wrapper .feed-note {
+  border:0;
+}
+.feed-note-wrapper-grouped-complex .feed-note-grouped-complex__accordion:after,.feed-note-wrapper-grouped-complex .feed-note-grouped-complex__accordion:before {
+  background:var(--palette-background-primary);
+  border-left:1px solid var(--palette-border-default);
+  border-right:1px solid var(--palette-border-default);
+  border-top:1px solid var(--palette-border-default);
+}
+.feed-note-wrapper-grouped-complex>.feed-note__body-subviews.feed-note__body-subviews_amojo-ex .feed-note__body-subviews-source-name {
+  color:var(--palette-text-secondary-light);
+}
+.feed-note-wrapper-grouped-complex .feed-note__show-more {
+  background:var(--palette-background-primary);
+  color:var(--palette-text-secondary-light);
+}
+.feed-note-wrapper-grouped-complex .feed-note__return-to-thread {
+  color:var(--palette-text-secondary-light);
+}

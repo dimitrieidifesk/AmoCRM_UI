@@ -1,0 +1,32 @@
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart {display:flex;height:100%;justify-content:flex-start;opacity:1;padding-top:1px;position:relative;transition:opacity .5s ease;z-index:1}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart_hidden {opacity:0!important}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart__wrapper_plugged>.top-chart:after,.top-chart__wrapper_plugged>.top-chart:before {background-color:#fff!important;box-shadow:1px 0 20px 1px #000;content:"";height:40%!important;left:-14px;opacity:.5;position:absolute;width:10px;z-index:1}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart__wrapper_plugged>.top-chart:before {top:10%;transform:rotate(-3deg)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart__wrapper_plugged>.top-chart:after {top:50%;transform:rotate(3deg)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart_loaded .dashboard__togglers-setup,.top-chart_loaded .top-chart__pipelines {display:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart .sausage-chart__item_last {padding-right:5px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .top-chart__wrapper_plugged>.top-chart {border-left-color:#36455a}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .top-chart {display:block;margin:0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__white .dashboard-settings__color-theme-switcher .switcher:before,.dashboard-color-scheme__white .dashboard-settings__themes-gallery-wrapper .hs__pane>.hs__bar,.dashboard-color-scheme__white .sausage-chart__item-body-count_minus:before,.dashboard-color-scheme__white .sausage-chart__item-body-count_plus:after,.dashboard-color-scheme__white .sausage-chart__item-body-count_plus:before,.dashboard-color-scheme__white .top-chart .custom-scroll::-webkit-scrollbar-thumb,.dashboard-color-scheme__white .top-chart__wrapper .hs__pane>.hs__bar {background:var(--first-clr)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__black .dashboard-settings__color-theme-switcher .switcher:before,.dashboard-color-scheme__black .dashboard-settings__themes-gallery-wrapper .hs__pane>.hs__bar,.dashboard-color-scheme__black .sausage-chart__item-body-count_minus:before,.dashboard-color-scheme__black .sausage-chart__item-body-count_plus:after,.dashboard-color-scheme__black .sausage-chart__item-body-count_plus:before,.dashboard-color-scheme__black .top-chart .custom-scroll::-webkit-scrollbar-thumb,.dashboard-color-scheme__black .top-chart__wrapper .hs__pane>.hs__bar {background:var(--first-clr)}

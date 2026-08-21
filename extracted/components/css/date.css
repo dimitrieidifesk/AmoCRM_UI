@@ -1,0 +1,594 @@
+/* css/67501.css */
+.operday__search__row .date_field--clear {display:block;height:14px;right:-6px;top:2px;z-index:2}
+
+/* css/67501.css */
+.operday__search-suggest.control--suggest-loading .date_field--clear {display:none}
+
+/* css/67501.css */
+.content__operday.work-area .operday-analytic__date-filter .date_filter__head {height:15px;padding-left:10px;width:250px}
+
+/* css/67501.css */
+.content__operday.work-area .operday-analytic__date-filter .date_filter__head__icon {display:none}
+
+/* css/67501.css */
+.content__operday.work-area .operday-analytic__date-filter .date_filter__period_range__options {padding-top:10px}
+
+/* css/67501.css */
+.content__operday.work-area .operday-analytic__date-filter .date_filter__head__dropdown_icon {display:block}
+
+/* css/67501.css */
+.date_field:disabled,.text-input:disabled {background:transparent;border-bottom-width:1px;border-color:#dfdfdf;color:var(--palette-text-primary)}
+
+/* css/67501.css */
+.date_field {background:none;background:var(--palette-background-primary);border:none;border:1px solid var(--palette-border-primary);border-radius:var(--border-radius-default);box-sizing:border-box;color:var(--palette-text-primary);cursor:text;font-size:15px;height:100%;padding:7px 9px 7px 28px;width:100%}
+
+/* css/67501.css */
+.date_field_with-time_range {display:flex;flex-direction:column;position:relative}
+
+/* css/67501.css */
+.date_field_with-time_range-hyphen {color:var(--palette-text-secondary-light);font-size:13px;height:1px;line-height:1px;padding:8.5px 2px 8px}
+
+/* css/67501.css */
+.date_field_with-time_range .date_field_wrapper:not(:first-child) .date_field.empty:not(:focus) {height:0}
+
+/* css/67501.css */
+.date_field_with-time_range .date_field_wrapper:not(:first-child) .date_field_wrapper--calendar {display:none}
+
+/* css/67501.css */
+.date_field--clear {background:var(--palette-background-primary);cursor:pointer;display:none;padding:3px 7px;position:absolute;right:5px;top:4px}
+
+/* css/67501.css */
+.date_field_wrapper {box-sizing:border-box;cursor:text;display:inline-flex;position:relative}
+
+/* css/67501.css */
+.date_field_wrapper_date_time {max-width:140px}
+
+/* css/67501.css */
+.date_field_wrapper--catalogs .date_field_wrapper--calendar {top:0}
+
+/* css/67501.css */
+.date_field_wrapper--calendar {align-items:center;bottom:1px;cursor:pointer;display:flex;left:10px;position:absolute;top:0;fill:#909090;margin:-5px;padding:5px}
+
+/* css/67501.css */
+html.touch .date_field:not(.empty):focus~.date_field_wrapper--calendar {display:flex;justify-content:center}
+
+/* css/67501.css */
+html.touch .date_field:not(.empty):focus~.date_field_wrapper--calendar svg {display:none}
+
+/* css/67501.css */
+html.touch .date_field:not(.empty):focus~.date_field_wrapper--calendar:after,html.touch .date_field:not(.empty):focus~.date_field_wrapper--calendar:before {background:#909090;content:"";display:block;height:11px;position:absolute;transform:rotate(45deg);width:1px}
+
+/* css/67501.css */
+html.touch .date_field:not(.empty):focus~.date_field_wrapper--calendar:after {transform:rotate(-45deg)}
+
+/* css/67501.css */
+.date_field__timeplanner {background:var(--palette-background-primary);border:1px solid #e9e9e9;border-bottom-right-radius:var(--border-radius-default);border-top-right-radius:var(--border-radius-default);bottom:-1px;display:flex;flex-direction:column;left:calc(100% - 1px);overflow-x:hidden;overflow-y:auto;position:absolute;top:-1px;width:100px}
+
+/* css/67501.css */
+.date_field__timeplanner-fifteen {align-items:center;border-top:1px solid #e9e9e9;box-sizing:border-box;cursor:pointer;display:flex;flex-shrink:0;height:30px;justify-content:center;position:relative}
+
+/* css/67501.css */
+.date_field__timeplanner-fifteen:first-child {border-top:0}
+
+/* css/67501.css */
+.date_field__timeplanner-fifteen:hover {background:#eeeded}
+
+/* css/67501.css */
+.date_field__timeplanner-fifteen-value {font-size:13px}
+
+/* css/67501.css */
+.list-sort-dialog_date_closed_at .date_filter__param,.list-sort-dialog_date_create .date_filter__param,.list-sort-dialog_date_modified .date_filter__param,.list-sort-dialog_date_modify .date_filter__param {display:none}
+
+/* css/67501.css */
+.list-sort-dialog_date_closed_at .date_filter__period_list,.list-sort-dialog_date_create .date_filter__period_list,.list-sort-dialog_date_modified .date_filter__period_list,.list-sort-dialog_date_modify .date_filter__period_list {margin-top:2px}
+
+/* css/67501.css */
+.cell-edit-date .date_field_wrapper .date_field,.cell-edit-date_time .date_field_wrapper .date_field {border-bottom-color:#4c8bf7!important;padding-bottom:6px;padding-top:5px}
+
+/* css/67501.css */
+.cell-edit-date .date_field_wrapper .date_field {width:75px!important}
+
+/* css/67501.css */
+.cell-edit-date .date_field_wrapper .date_field+.date_field_wrapper--calendar {left:80px!important}
+
+/* css/67501.css */
+.desktop .inbox-filter .date_filter__param,.inbox-holder .inbox-filter .date_filter__param {display:none}
+
+/* css/chunks/12941.f99a295824334993.css */
+.a48c3c76e .date_filter__head {border:unset;color:var(--palette-text-primary);font-size:15px}
+
+/* css/chunks/12941.f99a295824334993.css */
+.a48c3c76e .date_filter__head .date_filter__period {overflow:unset}
+
+/* css/chunks/34181.7b4f9f847bc75ca9.css */
+.a0ae7460d .date_field_wrapper {width:100%}
+
+/* css/chunks/34181.7b4f9f847bc75ca9.css */
+.a0ae7460d .date_field::placeholder {color:var(--color-philippine-silver)}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .card-holder__fields .card-fields__top-name-block_invoice .date_field_wrapper--calendar {display:none}
+
+/* css/chunks/67044.575f4b23bf43da81.css */
+.import_list__table_cell.date_cell {max-width:180px;min-width:180px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.r-by-activities__top-tips .date_field_wrapper .date_field {padding-right:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__fields-block .date_field.linked-form__cf::placeholder,.card-holder__fields .card-fields__fields-block .text-input.linked-form__cf::placeholder,.inbox-messaging-card-header .card-fields__fields-block .date_field.linked-form__cf::placeholder,.inbox-messaging-card-header .card-fields__fields-block .text-input.linked-form__cf::placeholder,.segments-page-item__fields .card-fields__fields-block .date_field.linked-form__cf::placeholder,.segments-page-item__fields .card-fields__fields-block .text-input.linked-form__cf::placeholder {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__fields-block .date_field.linked-form__cf:disabled,.inbox-messaging-card-header .card-fields__fields-block .date_field.linked-form__cf:disabled,.segments-page-item__fields .card-fields__fields-block .date_field.linked-form__cf:disabled {-webkit-text-fill-color:var(--palette-text-primary);opacity:.6}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__linked-block .date_field.linked-form__cf:disabled,.inbox-messaging-card-header .card-fields__linked-block .date_field.linked-form__cf:disabled,.segments-page-item__fields .card-fields__linked-block .date_field.linked-form__cf:disabled {color:var(--field_label_disabled_color)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field .date_field.linked-form__cf::placeholder,.card-holder__fields .linked-form__field .text-input.linked-form__cf::placeholder,.segments-page-item__fields .linked-form__field .date_field.linked-form__cf::placeholder,.segments-page-item__fields .linked-form__field .text-input.linked-form__cf::placeholder {color:var(--palette-placeholder-primary);-webkit-text-decoration:none;text-decoration:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date .date_field_wrapper,.segments-page-item__fields .linked-form__field-date .date_field_wrapper {font-size:0;height:32px;width:125px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date .date_field_wrapper .date_field_wrapper--calendar,.segments-page-item__fields .linked-form__field-date .date_field_wrapper .date_field_wrapper--calendar {height:11px;left:80px;top:10px;width:11px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date .date_field_wrapper .date_field_wrapper--calendar svg.svg-card-calendar,.card-holder__fields .linked-form__field-date .date_field_wrapper .date_field_wrapper--calendar svg.svg-card-calendar-dark,.segments-page-item__fields .linked-form__field-date .date_field_wrapper .date_field_wrapper--calendar svg.svg-card-calendar,.segments-page-item__fields .linked-form__field-date .date_field_wrapper .date_field_wrapper--calendar svg.svg-card-calendar-dark {height:100%;width:100%}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date .date_field_wrapper .date_field.linked-form__cf:not(.linked-form__cf_with-placeholder):not(.empty),.segments-page-item__fields .linked-form__field-date .date_field_wrapper .date_field.linked-form__cf:not(.linked-form__cf_with-placeholder):not(.empty) {width:77px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date .date_field_wrapper .date_field.linked-form__cf:not(.linked-form__cf_with-placeholder).empty,.segments-page-item__fields .linked-form__field-date .date_field_wrapper .date_field.linked-form__cf:not(.linked-form__cf_with-placeholder).empty {border-bottom-color:transparent;cursor:pointer;width:15px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date .date_field_wrapper .date_field.linked-form__cf:not(.linked-form__cf_with-placeholder).empty+.date_field_wrapper--calendar,.segments-page-item__fields .linked-form__field-date .date_field_wrapper .date_field.linked-form__cf:not(.linked-form__cf_with-placeholder).empty+.date_field_wrapper--calendar {left:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date_time .date_field_wrapper,.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper {display:flex;font-size:0;height:32px;padding-right:11px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date_time .date_field_wrapper .date_field_wrapper--calendar svg.svg-card-calendar,.card-holder__fields .linked-form__field-date_time .date_field_wrapper .date_field_wrapper--calendar svg.svg-card-calendar-dark,.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper .date_field_wrapper--calendar svg.svg-card-calendar,.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper .date_field_wrapper--calendar svg.svg-card-calendar-dark {height:100%;width:100%}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date_time .date_field_wrapper .date_field.linked-form__cf,.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper .date_field.linked-form__cf {width:140px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date_time .date_field_wrapper .date_field.linked-form__cf:not(.empty).military,.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper .date_field.linked-form__cf:not(.empty).military {width:120px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date_time .date_field_wrapper .date_field.linked-form__cf.empty:not(:focus):not(.linked-form__cf_empty-visible),.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper .date_field.linked-form__cf.empty:not(:focus):not(.linked-form__cf_empty-visible) {border-bottom-color:transparent;cursor:pointer;width:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-date_time .date_field_wrapper .date_field_wrapper--calendar,.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper .date_field_wrapper--calendar {bottom:auto;left:auto;margin-right:-16px;position:relative;top:-1px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-merge__pane .card-merge__pane-field.selected>* .date_field,.card-merge__pane .card-merge__pane-field.selected>* .text-input,.card-merge__pane .card-merge__pane-field.selected>* div,.card-merge__pane .card-merge__pane-field.selected>* span {color:var(--palette-text-primary)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_input,.filter__custom_settings__item .date_field_wrapper {width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .filter__custom_input_date-time-field__wrapper .date_field_wrapper .date_field {background:none;border:0;border-radius:0;padding:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_field_wrapper,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item input.text-input {box-sizing:border-box;display:inline-flex;flex-grow:1}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_field_wrapper_date_time {flex-grow:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_field_with-time_range-box_first,.filter__custom_settings__item .date_field_with-time_range-box_second {display:inline-flex;position:static;width:auto}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__label,.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .control--select--list--item,.filter__custom_settings__item .control--suggest--list--item,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head,.filter__custom_settings__item input.text-input {border-bottom-width:1px;color:var(--palette-text-secondary-dark);font-size:13px;height:auto;line-height:15px;padding-bottom:6px;padding-top:7px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__label,.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head,.filter__custom_settings__item input.text-input {background:var(--palette-background-primary)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item input.text-input {line-height:18px;padding-bottom:5px;padding-left:6px;padding-top:5px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_field_wrapper .date_field {padding-left:30px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_filter__period_item-past_x_days-wrapper {padding:0 2px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_filter__period_item-past_x_days-input {border:0;line-height:14px;text-decoration:underline;-webkit-text-decoration:underline dotted;text-decoration:underline dotted}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_filter__period__past_x_days-wrapper {display:flex;height:15px;white-space:nowrap}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head {padding-left:26px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_field--clear {right:1px;top:1px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_filter__period_range__head {font-size:13px;padding:4px 6px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_filter__period_item {font-size:13px;height:29px;line-height:28px;padding-left:6px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_filter__period_range__options {padding:6px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_field_wrapper--calendar {left:6px;top:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_field_with-time_range-box {box-sizing:border-box;display:flex;max-width:calc(100% - 26px);overflow:hidden;padding-bottom:2px;position:static;white-space:nowrap;width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_time_field_wrapper--calendar {background:var(--palette-background-primary);padding-right:9px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_time_field_wrapper--calendar-with-time {height:14px;margin:0;padding-bottom:4px;padding-right:10px;padding-top:.5px;position:static}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_filter__head__icon {left:7px;top:8px;fill:var(--palette-text-secondary-dark)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item.glow .filter__custom_settings__item__value-wrapper .date_filter+.js-filter-field-clear {z-index:19}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item.glow .checkboxes-search__title-wrapper,.filter__custom_settings__item.glow .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item.glow .control--select--button,.filter__custom_settings__item.glow .date_field_wrapper:not(.date_filter__period_range__controls_field) .date_field,.filter__custom_settings__item.glow .date_filter__head,.filter__custom_settings__item.glow .pipeline-select-wrapper.folded .pipeline-select,.filter__custom_settings__item.glow .suggest-manager-filter-users_select,.filter__custom_settings__item.glow input.text-input:not(.checkboxes_dropdown__search-input),.filter__custom_settings__item.glow.filter__custom_settings__item_suggest-manager {border:1px solid #2798d5}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item.glow .filter__custom_input_date-time-field__wrapper .date_field_wrapper .date_field {border:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter {position:relative}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__head {background:var(--palette-background-primary);border:solid var(--palette-border-default);border-radius:var(--border-radius-default);border-width:1px 1px 2px;color:var(--palette-text-primary);cursor:pointer;font-size:15px;line-height:1;padding:11px 10px 10px 37px;position:relative}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__head__icon {left:11px;position:absolute;top:9px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__head__dropdown_icon {border:1px solid var(--palette-text-primary);border-bottom:none;border-right:none;display:none;height:8px;position:absolute;right:12px;top:12px;transform:rotate(225deg);width:8px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__head__dropdown_icon--up {top:16px;transform:rotate(45deg)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__dropdown {background:var(--palette-background-primary);border:1px solid var(--palette-border-default);border-radius:var(--border-radius-default);color:var(--palette-text-primary);display:none;font-size:15px;left:0;margin:0;position:absolute;right:0;top:100%;z-index:20}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__dropdown_to-top {transform:translateY(-100%)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_field_with-time_range {display:-webkit-inline-box;overflow:hidden;position:static;width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__save-overflow {border-top:1px solid var(--palette-border-default);box-sizing:border-box;right:unset;z-index:1000}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__param {background:var(--palette-background-default);border-bottom:1px solid var(--palette-border-default);line-height:1;padding:12px 0;text-align:center}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__param__toggler .control-toggler__item {font-size:15px;padding-left:0;padding-right:0;width:84px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period {display:block;line-height:15px;overflow:hidden;white-space:nowrap;width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period[data-switcher-text]:before {content:attr(data-switcher-text)": "}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_list {list-style:none;margin:0;padding:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_item {align-items:center;border-bottom:1px solid var(--palette-border-default);cursor:pointer;display:flex;height:39px;line-height:39px;padding:0 0 0 10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_item_selected:after {background:var(--icon-select-check-mark);content:"";height:7px;margin-left:7px;width:9px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_item-input-days {background-color:transparent;border-bottom:1px dashed;line-height:1;max-width:26px;min-width:11px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_item-input-days::-webkit-inner-spin-button,.date_filter__period_item-input-days::-webkit-outer-spin-button {-webkit-appearance:none;margin:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_item-input-days[type=number] {-moz-appearance:textfield}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_item-input-days-wrapper {display:inline-block;position:relative;text-align:right}
+
+/* css/chunks/common.098ba4c762cde533.css */
+html.safari .date_filter__period_item-input-days-wrapper {top:-1px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+html.no-touch .date_filter__period_item:hover,html.touch .date_filter__period_item:active {background:var(--palette-background-default)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_range__head {cursor:pointer;padding:9px 9px 10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+html.no-touch .date_filter__period_range__head:hover,html.touch .date_filter__period_range__head:active {background:var(--palette-background-default)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_range__options {border-bottom:1px solid var(--palette-border-default);padding:0 9px 10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_range__controls {display:flex}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_time_filter__period_range {display:block}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_range__controls_field {width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period_range__controls__delimiter {margin:0 -3px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period__apply {margin-bottom:10px;width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__period__reset_wrapper {text-align:center}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task {position:relative;width:412px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__head {background:var(--palette-background-primary);background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiIHZpZXdCb3g9IjAgMCAxIDEiPjxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDE9IjAlIiB4Mj0iMCUiIHkxPSIwJSIgeTI9IjEwMCUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmNmY2ZjIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjZjhmOGY5Ii8+PC9saW5lYXJHcmFkaWVudD48cGF0aCBmaWxsPSJ1cmwoI2EpIiBkPSJNMCAwaDF2MUgweiIvPjwvc3ZnPg==);background:linear-gradient(180deg,#fcfcfc,#f8f8f9);border:solid var(--palette-border-default);border-radius:var(--border-radius-default);border-width:1px 1px 2px;color:var(--palette-text-primary);cursor:pointer;font-size:15px;font-weight:700;line-height:1;padding:10px 0 11px 37px;position:relative;z-index:20}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__head__icon {left:11px;position:absolute;top:9px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__head__dropdown_icon {position:absolute;right:12px;top:16px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__dropdown {background:var(--palette-background-primary);border:1px solid var(--palette-border-default);border-radius:0 0 var(--border-radius-default) var(--border-radius-default);border-top:none;color:var(--palette-text-primary);display:none;font-size:15px;font-weight:700;left:0;margin:-2px 0 0;position:absolute;right:0;top:100%;z-index:10}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__param {background:var(--palette-background-default);font-weight:700;line-height:1;padding:19px 0 18px;text-align:center}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__param_item {border-bottom:1px dotted;color:var(--palette-text-secondary-light);cursor:pointer;display:inline-block;margin:0 23px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__param_item_select,html.no-touch .date_select_task__param_item:hover,html.touch .date_select_task__param_item:active {border-color:var(--palette-border-default);color:var(--palette-text-primary)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__param__date_by {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__period_list {list-style:none;margin:0;padding:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__period_item {border-bottom:1px solid var(--palette-border-default);cursor:pointer;height:39px;line-height:39px;padding:0 0 0 10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+html.no-touch .date_select_task__period_item:hover,html.touch .date_select_task__period_item:active {background:var(--palette-background-default)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__params_wrapper {padding:9px 9px 10px;position:relative}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__date {display:inline-block;width:130px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__time {display:inline-block;margin-left:6px;width:104px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__time_end {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__add_time {color:#158fd2;cursor:pointer;margin-left:6px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__time .custom_select__selected_wrapper {background:var(--palette-background-default);border-bottom-width:1px;padding-bottom:10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__del_end_time {cursor:pointer;display:none;position:absolute;right:17px;top:23px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__repeat_wrapper {padding:9px 9px 10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__repeat {width:149px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__apply_wrapper {padding:9px 9px 10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_select_task__apply {margin-bottom:10px;width:149px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.date_filter__done-btn__wrapper {padding:10px 0 0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+button.date_filter__done-btn {float:left;padding:6px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter_next_date .date_filter {z-index:18}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter_next_date .date_filter .custom_select__item-today {margin-top:2px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.customers-date__list .date_field {border:0;border-bottom:1px solid #4d8bf7;border-radius:0;padding:10px 0 4px;width:calc(100% - 30px)}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.customers-date__list .date_field_not-valid {border-color:#ff7779;color:#ff7779}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.customers-date__list .date_field_wrapper {align-items:center;display:flex;flex-direction:column}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.customers-date__list .date_field_wrapper--calendar,.customers-date__list .tasks-date__caption__icon {display:none}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.make-purchase .date_field_wrapper--calendar {bottom:0;left:0;position:relative;top:-1px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.transaction .date .transaction_date_from {margin-right:5px;text-transform:lowercase}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__fields .control-checkbox:not(.checkboxes_dropdown__label) .control-checkbox__helper,.segments-page-item__fields .js-linked-has-actions .linked-form__cf,.segments-page-item__fields .linked-form__cf.text-input,.segments-page-item__fields .linked-form__field-date .date_field_wrapper,.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper {height:25px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__fields .linked-form__field-date .date_field_wrapper .date_field_wrapper--calendar {top:6px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item .dp-period-settings__overlay .date_field_with-time_range-box,.segments-page-item_opened .date_field_with-time_range-box {width:210px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae .date_filter__done-btn {border:1px solid}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-toggler-item_date:not(.active) .date_field {display:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-toggler-item_date:not(.active) .date_field_wrapper--calendar {left:0;pointer-events:none;top:-1px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-toggler-item_date.active .date_field_wrapper--calendar {display:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-toggler-item_date.active .date_field {background:transparent;border:0;line-height:22px;padding:7px 18px;text-shadow:0 2px 3px rgba(0,0,0,.25);width:164px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__white .dashboard__togglers-toggler-item-user-select svg,.dashboard-color-scheme__white .dashboard__togglers-toggler-item_date:not(.active) .date_field_wrapper--calendar svg {fill:var(--first-clr)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__white .dashboard__togglers-setup,.dashboard-color-scheme__white .dashboard__togglers-toggler-item,.dashboard-color-scheme__white .dashboard__togglers-toggler-item_date.active .date_field {color:var(--first-clr)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__black .dashboard__togglers-toggler-item-user-select svg,.dashboard-color-scheme__black .dashboard__togglers-toggler-item_date:not(.active) .date_field_wrapper--calendar svg {fill:var(--first-clr)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__black .dashboard__togglers-setup,.dashboard-color-scheme__black .dashboard__togglers-toggler-item,.dashboard-color-scheme__black .dashboard__togglers-toggler-item_date.active .date_field {color:var(--first-clr)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__amo .dashboard__togglers-kalendae .date_filter__done-btn {background:hsla(0,0%,100%,.15);border-color:hsla(0,0%,100%,.8);color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+html.no-touch .dashboard-skin__amo .dashboard__togglers-kalendae .date_filter__done-btn:focus,html.no-touch .dashboard-skin__amo .dashboard__togglers-kalendae .date_filter__done-btn:hover {background:hsla(0,0%,100%,.2)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__black .dashboard__togglers-kalendae .date_filter__done-btn {background:hsla(0,0%,100%,.15);border-color:hsla(0,0%,100%,.8);color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+html.no-touch .dashboard-skin__black .dashboard__togglers-kalendae .date_filter__done-btn:focus,html.no-touch .dashboard-skin__black .dashboard__togglers-kalendae .date_filter__done-btn:hover {background:hsla(0,0%,100%,.2)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .dashboard__togglers-kalendae .date_filter__done-btn {background:#4c8bf7;border-color:rgba(0,84,224,.8);color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+html.no-touch .dashboard-skin__white .dashboard__togglers-kalendae .date_filter__done-btn:focus,html.no-touch .dashboard-skin__white .dashboard__togglers-kalendae .date_filter__done-btn:hover {background:rgba(142,156,180,.2)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .dashboard__togglers-toggler-item-user-select svg,.dashboard-skin__white .dashboard__togglers-toggler-item_date:not(.active) .date_field_wrapper--calendar svg {fill:#36455a}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .dashboard__togglers-setup,.dashboard-skin__white .dashboard__togglers-toggler-item,.dashboard-skin__white .dashboard__togglers-toggler-item_date.active .date_field {color:#36455a}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__violet .dashboard__togglers-kalendae .date_filter__done-btn {background:hsla(0,0%,100%,.15);border-color:hsla(0,0%,100%,.8);color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+html.no-touch .dashboard-skin__violet .dashboard__togglers-kalendae .date_filter__done-btn:focus,html.no-touch .dashboard-skin__violet .dashboard__togglers-kalendae .date_filter__done-btn:hover {background:hsla(0,0%,100%,.2)}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipelines__edit-item-exec-days .date_field_wrapper--calendar {bottom:0}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.date_field_with-time_range-box {box-sizing:border-box;display:flex;overflow:hidden;padding-bottom:2px;position:static;white-space:nowrap}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.date_field_with-time_range-box__segment {width:210px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__row_header .digital_pipeline__condition_control_date .date_field,.digital-pipeline__row_header .digital_pipeline__condition_control_date-time .date_field,.keyactions-item .digital_pipeline__condition_control_date .date_field,.keyactions-item .digital_pipeline__condition_control_date-time .date_field,.segments-page-item .digital_pipeline__condition_control_date .date_field,.segments-page-item .digital_pipeline__condition_control_date-time .date_field {font-size:13px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital_pipeline__condition_control_date .date_field,.digital_pipeline__condition_control_date-time .date_field {border:none;border-bottom:1px solid var(--palette-border-primary);border-radius:0;font-size:15px;padding:0 0 0 18px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital_pipeline__condition_control_date .date_field:focus,.digital_pipeline__condition_control_date-time .date_field:focus {border-color:var(--dp_glow_color)}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital_pipeline__condition_control_date .date_field_wrapper--calendar,.digital_pipeline__condition_control_date-time .date_field_wrapper--calendar {left:7px;padding:0;top:0}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital_pipeline__condition_control_date .date_time_field_wrapper--calendar-with-time,.digital_pipeline__condition_control_date-time .date_time_field_wrapper--calendar-with-time {height:11px;margin:0;padding-right:12px;padding-top:2px;position:relative}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital_pipeline__condition_control_date-time .date_field {border:none}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital_pipeline__condition_control_date-time .date_field_with-time {background:none;padding:0}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.safari .digital-pipeline__row_header .digital_pipeline__condition_control_date .date_field,.safari .keyactions-item .digital_pipeline__condition_control_date .date_field,.safari .segments-page-item .digital_pipeline__condition_control_date .date_field {line-height:18px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.modal_catalogs .modal-body__file .date_field_wrapper .date_field.linked-form__cf:disabled {color:var(--palette-text-primary)}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.content__card-holder-mail_thread .date_field--clear {padding:5px 7px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.date_field_with-time_range-box {display:inline-flex;height:20px;white-space:nowrap;width:299.69px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-item .date_field_wrapper--calendar {left:0;top:4px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-item-birthday .date_field_wrapper,.pipeline-item__quick-add-item-date .date_field_wrapper,.pipeline-item__quick-add-item-date_time .date_field_wrapper {margin:0}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-item-birthday .date_field_wrapper input.date_field,.pipeline-item__quick-add-item-date .date_field_wrapper input.date_field,.pipeline-item__quick-add-item-date_time .date_field_wrapper input.date_field {background-color:transparent;border:none;height:28px;line-height:2;padding:0 0 0 22px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-item-birthday .date_field_wrapper--calendar,.pipeline-item__quick-add-item-date .date_field_wrapper--calendar,.pipeline-item__quick-add-item-date_time .date_field_wrapper--calendar {height:11px;top:8px;width:11px}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .date_field_wrapper--calendar {top:4px!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .card-fields__fields-block__users-select .multisuggest__list-item,.card-holder__feed,.card-holder__fields .linked-form__field .text-input:not(.text-input-textarea),.date_field_wrapper,.linked-form__select,.notes-wrapper__scroller,html {height:auto!important;max-height:none!important;min-height:auto!important}
+}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.private-integration-form__inputs-table__column .date_field_wrapper--calendar {left:auto;right:10px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.long-lived-token-modal .date_field {width:250px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .date_field:disabled,.content__support_card .text-input:disabled {background:transparent!important}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.system-support-sales .date_deal {color:var(--palette-text-secondary-light);font-size:12px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.chat-channels__container .date_field:disabled,.chat-channels__container .text-input:disabled {background:transparent!important}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.chat-channels__container .date_field,.chat-channels__container .file_input,.chat-channels__container .text-input {margin-right:5px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.chat-channels__container .chat-channels__info .date_field,.chat-channels__container .chat-channels__info .file_input,.chat-channels__container .chat-channels__info .text-input {margin-right:5px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.integration-banners__container .date_field:disabled,.integration-banners__container .text-input:disabled {background:transparent!important}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.integration-banners__container .date_field,.integration-banners__container .file_input,.integration-banners__container .text-input {margin-right:5px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.integration-banners__container .integration-banners__info .date_field,.integration-banners__container .integration-banners__info .file_input,.integration-banners__container .integration-banners__info .text-input {margin-right:5px}

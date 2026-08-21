@@ -1,0 +1,77 @@
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.goals_report__statistics_item.user_goals {margin-bottom:30px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.user_goals .goals_report__statistics__right_goals .goals_report__statistics__goal_sum {padding:3px 6px;top:0}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.user_goals .goals_report__statistics__sum {font-size:18px;margin-top:-13px;z-index:4}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.user_goals .goals_report__statistics__goal_sum,.user_goals .goals_report__statistics__goal_text {color:var(--palette-text-secondary-light);font-size:13px;left:100%;padding-left:7px;position:absolute;top:-18px;white-space:nowrap}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.goals_report_plug .user_goals .goals_report__statistics__goal_sum,.goals_report_plug .user_goals .goals_report__statistics__goal_text {padding-left:8px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.goals_report_plug .user_goals .goals_report__statistics__right_goals .goals_report__statistics__goal_sum {padding:0 0 0 8px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_item_manage {background:var(--palette-background-default);bottom:0;box-shadow:-4px 0 0 rgba(0,0,0,.05);box-sizing:border-box;overflow:auto;padding:23px 30px 50px 34px;position:fixed;right:-790px;top:0;width:785px;z-index:102}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_item_manage .user__item_mail-mfa {position:relative}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_item_manage.scrolled .user__form_buttons {background:var(--palette-overlay-background-default-600);border-bottom:1px solid var(--palette-border-primary)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+html.no-touch .user__form_buttons,html.no-touch .user_item_manage {transition:right .2s ease}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+html.no-touch .user__form_buttons.expanded,html.no-touch .user__form_buttons.expanded .user__form_buttons,html.no-touch .user_item_manage.expanded,html.no-touch .user_item_manage.expanded .user__form_buttons {right:var(--aside-width)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+html.touch .user__form_buttons,html.touch .user_item_manage {max-width:700px;transition:transform .2s ease}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+html.touch .user__form_buttons.expanded,html.touch .user_item_manage.expanded {transform:translateX(calc(-785px - var(--aside-width)))}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+html.touch .user__form_buttons.expanded .user__form_buttons,html.touch .user_item_manage.expanded .user__form_buttons {right:var(--aside-width)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+html.touch .user__form_buttons.expanded .b-rights__table_col-action,html.touch .user_item_manage.expanded .b-rights__table_col-action {letter-spacing:inherit}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+html.asideToggling .user__form_buttons,html.asideToggling .user_item_manage {transition:right var(--aside-transition)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+html.asideToggling.touch .user__form_buttons,html.asideToggling.touch .user_item_manage {transition:transform var(--aside-transition)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.b-user .error_message .user_in_another_account {color:var(--palette-text-primary);cursor:pointer;-webkit-text-decoration:underline;text-decoration:underline}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_profile__photo_loader {background:hsla(0,0%,100%,.6);border-radius:100%;bottom:0;display:none;left:0;position:absolute;right:0;top:0}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_profile__photo_loader .spinner-icon {display:block;left:4px;position:absolute;top:4px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_profile__photo {border-radius:300px;z-index:10}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_profile__photo_file__input {bottom:0;cursor:pointer;left:0;opacity:0;position:absolute;right:0;top:0}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_profile__photo_file .custom_input_file__button {font-size:1999%}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_profile__photo_file .custom_input_file__fake {bottom:16px;padding:0;position:absolute;text-align:center;width:100%}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_profile__photo_file .custom_input_file__fake__icon {bottom:100%;left:50%;margin-bottom:2px;margin-left:-15px;top:auto}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user_profile__photo_file .custom_input_file__fake__label {color:var(--palette-text-primary);font-size:13px;text-transform:uppercase}

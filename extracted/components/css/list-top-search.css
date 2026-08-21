@@ -1,0 +1,108 @@
+/* css/67501.css */
+.list-top-search[data-disable-filter_date_switch=in_work] .list-top-search__options .option-delete[data-input-name="filter[status][]"],.list-top-search[data-disable-filter_date_switch=in_work] .list-top-search__preset .option-delete[data-input-name="filter[status][]"] {display:none}
+
+/* css/67501.css */
+.list-top-search[data-disable-filter_date_switch=in_work] .filter-search .filter__custom_settings__list .filter__custom_settings__item.filter__custom_settings__item_statuses_tasks {opacity:.6;pointer-events:none}
+
+/* css/67501.css */
+.list-top-search {align-items:center;background:var(--palette-background-primary);border:1px solid var(--palette-border-primary);border-bottom:none;border-radius:0;border-top:none;box-sizing:border-box;color:var(--palette-text-primary);display:flex;flex:1;font-size:15px;height:calc(var(--top_menu_avatar_height) - 1px);margin:0;min-width:500px;order:2;padding:0 20px 0 42px;position:relative;z-index:10}
+
+/* css/67501.css */
+.list-todo .list-top-search,.list-todo-calendar .list-top-search,.list-todo-line .list-top-search {min-width:140px}
+
+/* css/67501.css */
+.list-top-search .search-options {align-items:center;display:flex;flex:0 0 auto;flex-direction:row;height:100%;white-space:nowrap}
+
+/* css/67501.css */
+.list-top-search .search-options .list-top-search__options {color:var(--palette-text-secondary-dark);height:19px}
+
+/* css/67501.css */
+.list-top-search .search-options .list-top-search__options:before {height:25px}
+
+/* css/67501.css */
+.list-top-search_com {padding-right:28px}
+
+/* css/67501.css */
+.list-top-search .search-responsive .list-top-search-options-showed .list-top-search__input-wrapper .list-top-search__summary {display:none}
+
+/* css/67501.css */
+#page.minimized .list-top-search {min-width:250px}
+
+/* css/67501.css */
+.list-top-search .list-top-search__actions-icon_hide,.list-top-search-options-showed .list-top-search__actions-icon_hide {display:none!important}
+
+/* css/67501.css */
+body:has(.left-menu--v2) .list-user_rights .list-top-search,body:has(.left-menu--v2) .list-widget .list-top-search {border:none;border-right:1px solid var(--palette-border-primary)}
+
+/* css/67501.css */
+@media (max-width:1279px) {
+  .aside-toggleable .list-widget .list-top-search,.aside-toggleable.list-user_rights .list-top-search {margin-left:24px}
+}
+
+/* css/67501.css */
+@media (max-width:calc(1279px + 320px)) {
+  :global(#page.minimized) .aside-toggleable .list-widget .list-top-search {margin-left:24px}
+}
+
+/* css/67501.css */
+@media (max-width:calc(1279px + 320px)) {
+  :global(#page.minimized) .aside-toggleable.list-user_rights .list-top-search {margin-left:24px}
+}
+
+/* css/67501.css */
+@media (max-width:calc(1279px + 320px)) {
+  #page.minimized .aside-toggleable .list-widget .list-top-search,#page.minimized .aside-toggleable.list-user_rights .list-top-search {margin-left:24px}
+}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list-top-search,.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list__top__actions {height:40px}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list-top-search .filter-search {top:49px}
+
+/* css/chunks/9419.d05ad4825f5f9037.css */
+.a3110062f .list-top-search>label,.a3110062f .list-top-search__input-wrapper,.a3110062f .search-options {display:none}
+
+/* css/chunks/9419.d05ad4825f5f9037.css */
+.a3110062f .list-top-search {background-color:var(--amma-background-rich-black-60);border-radius:16px;height:auto;margin:0 auto;padding:0;width:calc(100% - 4px)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search:not(.focused) .list-top-search {background:var(--palette-background-default)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search {border-left:0;border-right:0;min-width:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search .filter-search {border-left:0;border-right:0;border-top:1px solid var(--palette-border-primary);left:0;opacity:1;right:0;top:73px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search .filter-search .filter-search__wrapper {min-height:210px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search .list-top-search__icon {transition:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-search .list__body-right__top .list-top-search {background:transparent;border:0;height:100%;padding-left:37px;padding-right:12px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-search .list__body-right__top .list-top-search .list-top-search__actions-icon {fill:hsla(0,0%,100%,.7)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-search .list__body-right__top .list-top-search .filter-search {border-bottom:0;border-top:0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-search .list__body-right__top .list-top-search .filter-search:after,.dashboard-search .list__body-right__top .list-top-search .filter-search:before {display:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:portrait) {
+  .dashboard_wrapper__intro .list-top-search {width:249px}
+}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__white .dashboard-search .list__body-right__top .list-top-search .list-top-search__actions-icon,.dashboard-color-scheme__white .dashboard-search .list__body-right__top .list-top-search__icon {color:var(--first-clr)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__black .dashboard-search .list__body-right__top .list-top-search .list-top-search__actions-icon,.dashboard-color-scheme__black .dashboard-search .list__body-right__top .list-top-search__icon {color:var(--first-clr)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .dashboard-search .list__body-right__top .list-top-search .list-top-search__actions-icon,.dashboard-skin__white .dashboard-search .list__body-right__top .list-top-search__icon {color:#213543}

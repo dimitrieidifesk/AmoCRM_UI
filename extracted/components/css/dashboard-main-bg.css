@@ -1,0 +1,20 @@
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-main-bg {background-position:top;background-repeat:no-repeat;background-size:cover;height:100%;left:0;position:fixed;right:0;top:0;transform:translateZ(0);width:100%;z-index:0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-main-bg_image-filter:before {background:rgba(0,0,0,.1);bottom:0;content:"";left:0;position:absolute;right:0;top:0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-main-bg.dashboard-main-bg_animated {transition:opacity 5s ease-in-out}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-main-bg.dashboard-main-bg_fast-animated {transition:opacity 2s ease-in-out .5s!important}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-main-bg.dashboard-main-bg__preload {filter:blur(10px)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-main-bg__video:not(.dashboard-main-bg_animated) {transition:opacity 1s ease-in-out .5s}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-main-bg_hidden {opacity:0}

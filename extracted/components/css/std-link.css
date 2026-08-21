@@ -1,0 +1,14 @@
+/* css/67501.css */
+.blue-link,.std-link {-webkit-text-decoration:underline;text-decoration:underline}
+
+/* css/67501.css */
+.std-link {color:var(--palette-text-primary);cursor:pointer}
+
+/* css/67501.css */
+.widget-box__header .widget-notice .std-link {color:#4c8bf7}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search__ribbon-text .std-link {color:inherit}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__search-ribbon-text .std-link {color:inherit}

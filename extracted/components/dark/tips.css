@@ -1,0 +1,21 @@
+.tips_keyboard .tips-item:hover:not(.tips-item_selected-keyboard) {
+  background-color:var(--palette-background-primary);
+}
+.tips_mouse .tips-item_selected-keyboard:not(:hover) {
+  background-color:var(--palette-background-primary);
+}
+.tips .salesbot-designer__tip-item_download svg {
+  color:var(--color-blueberry);
+}
+.digital-pipeline__item_head-edit .tips.js-tip.color-palette .tips__inner {
+  background:#f9f9fa;
+  border:1px solid var(--palette-border-primary);
+  box-shadow:none;
+}
+.tips.js-tip.color-palette .tips__inner {
+  background:#f9f9fa;
+  border-bottom:2px solid var(--palette-border-primary);
+  border-left:1px solid var(--palette-border-primary);
+  border-right:2px solid var(--palette-border-primary);
+  border-top:1px solid var(--palette-border-primary);
+}

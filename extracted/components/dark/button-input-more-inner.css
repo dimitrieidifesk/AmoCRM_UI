@@ -1,0 +1,8 @@
+@media (max-width:835px) {
+  .button-input-more-inner.filter-sidebar {
+  border:0;
+  }
+}
+.context-button-react-container .context-button .button-input-more-inner .svg-icon {
+  fill:inherit;
+}

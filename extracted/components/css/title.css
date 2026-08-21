@@ -1,0 +1,66 @@
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__1 .title {display:inline-block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__1 .l-header .title {color:var(--palette-text-secondary-light);font-size:15px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__1 .l-lift .l-items_counter .title {color:var(--palette-text-primary);font-size:42px;font-weight:300;height:48px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__1 .l-items_price .title {color:#676e79;font-size:15px;height:25px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__2 .l-header .title {margin-left:8px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__2 .l-content .items .title {left:0;position:absolute}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__4 .items .item .title {color:var(--palette-text-secondary-light);display:inline-block;font-size:15px;left:0;overflow:hidden;position:absolute;text-overflow:ellipsis;top:12px;white-space:nowrap;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .item__total .title {color:var(--palette-text-primary);font-family:Open Sans,sans-serif;font-size:75px;font-weight:300;line-height:100px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .pipeline__rows .list__row .item__row .item .title {top:-30px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .b-table__4 .column .l-header .title {color:var(--palette-text-secondary-light);font-size:15px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .b-table__4 .column .title .title_part {display:inline-block}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .b-table__4 .column .l-content .l-lift .title {display:inline-block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .b-table__4 .column .l-content .l-lift.static-lift .l-items_counter .title {white-space:normal}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_counter .title,.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_price .title {color:var(--palette-text-primary);font-family:Open Sans,sans-serif;font-size:16px;font-weight:300}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .pipeline__rows .list__row .item__row .item .title {color:#676e79;opacity:0;position:absolute;right:0;top:-26px;transition:opacity 1s ease-out .5s;z-index:1}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.lt-analytics__purchases .l-lift .title {color:#727984;display:inline-block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.lt-analytics__purchases .l-lift .title.big {color:var(--palette-text-primary);font-family:Open Sans;font-size:42px;font-weight:300;height:50px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+/*!
+ * <%= meta.title %> v<%= meta.version %> Stylesheet
+ * Docs & License: <%= meta.homepage %>
+ * (c) <%= meta.copyright %>
+ */.fc {direction:ltr;text-align:left}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.simple-tabs__title .title {align-items:center;color:var(--palette-text-primary);display:flex;font-size:15px;justify-content:center}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-item-birthday .title,.pipeline-item__quick-add-item-date .title,.pipeline-item__quick-add-item-date_time .title {align-self:center;color:hsla(217,8%,44%,.502);margin-left:9px;margin-right:8px;white-space:nowrap}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.account_refund_info_modal .orders .order .items .item header .title {font-size:1.2em;font-weight:700}

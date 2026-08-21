@@ -1,0 +1,10 @@
+.card-customers .pipeline_leads__item,.card-leads .pipeline_leads__item {
+  border:0;
+  border-bottom:1px solid var(--palette-border-primary);
+}
+.card-customers .pipeline_leads__lead-title-text,.card-leads .pipeline_leads__lead-title-text {
+  color:var(--palette-text-primary);
+}
+.files-modal-linked-entities .card-leads .pipeline_leads__item:last-child {
+  border-bottom:none;
+}

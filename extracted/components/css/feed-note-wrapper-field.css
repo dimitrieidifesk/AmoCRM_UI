@@ -1,0 +1,26 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-customer_status_changed .feed-note__status-changed-wrapper,.feed-note-wrapper-field_changed .feed-note__status-changed-wrapper,.feed-note-wrapper-lead_status_changed .feed-note__status-changed-wrapper {display:flex;flex-shrink:1;flex-wrap:wrap}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-customer_status_changed .feed-note__status-before,.feed-note-wrapper-field_changed .feed-note__status-before,.feed-note-wrapper-lead_status_changed .feed-note__status-before {margin-right:5px;white-space:nowrap}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-customer_status_changed .feed-note__pipeline,.feed-note-wrapper-field_changed .feed-note__pipeline,.feed-note-wrapper-lead_status_changed .feed-note__pipeline {display:flex;margin:0 5px;position:relative}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-customer_status_changed .feed-note__pipeline:before,.feed-note-wrapper-field_changed .feed-note__pipeline:before,.feed-note-wrapper-lead_status_changed .feed-note__pipeline:before {border:1px solid var(--palette-border-default);border-radius:2px;bottom:0;content:"";left:-5px;position:absolute;right:0;top:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-customer_status_changed .feed-note__pipeline-name,.feed-note-wrapper-field_changed .feed-note__pipeline-name,.feed-note-wrapper-lead_status_changed .feed-note__pipeline-name {margin-right:6px;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-customer_status_changed .feed-note__pipeline-status,.feed-note-wrapper-field_changed .feed-note__pipeline-status,.feed-note-wrapper-lead_status_changed .feed-note__pipeline-status {border-radius:2px;color:rgba(0,0,0,.5);margin-right:5px;max-width:100px;overflow:hidden;padding:0 7px;position:relative;text-overflow:ellipsis;white-space:nowrap}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-customer_status_changed .feed-note__pipeline .feed-note__pipeline-status,.feed-note-wrapper-field_changed .feed-note__pipeline .feed-note__pipeline-status,.feed-note-wrapper-lead_status_changed .feed-note__pipeline .feed-note__pipeline-status {margin-right:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-field_changed .feed-note__field-changed-item {display:inline-block}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-field_changed .feed-note__masked-value {display:inline-block;-webkit-user-select:none;user-select:none}

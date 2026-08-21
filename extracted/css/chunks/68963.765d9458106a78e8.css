@@ -1,0 +1,6 @@
+:root{--palette-empty-state-modal-icon-background-color:var(
+    --color-brilliant-white
+  );--palette-empty-state-modal-icon-color:var(--color-blueberry)}:root[data-color-scheme=dark]{--palette-empty-state-modal-icon-background-color:var(
+    --color-baby-blue-eyes
+  );--palette-empty-state-modal-icon-color:var(--color-astronaut)}.a05510da0{align-items:flex-start;display:flex;flex-direction:column;position:relative}.a39a16988{position:absolute;right:-18px;top:-18px}.a05599672{align-items:center;background:var(--palette-empty-state-modal-icon-background-color);border-radius:8px;color:var(--palette-empty-state-modal-icon-color);display:flex;height:48px;justify-content:center;margin-bottom:16px;width:48px}.a49d986c{margin-bottom:8px}.e1ef9024{margin-bottom:24px}
+/*# sourceMappingURL=68963.765d9458106a78e8.css.map*/

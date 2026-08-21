@@ -1,0 +1,14 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper.scrolled .businessbots,.thread-holder__feed .notes-wrapper.scrolled .businessbots {display:none!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots,.thread-holder__feed .notes-wrapper .bots .businessbots {bottom:26px;color:var(--palette-text-secondary-dark);font-size:13px;position:absolute;right:0;width:350px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-bot--cat,.thread-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-bot--cat {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__button-closed,.card-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__text,.thread-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__button-closed,.thread-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__text {display:inline-block}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__button-opened,.thread-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__button-opened {display:none}

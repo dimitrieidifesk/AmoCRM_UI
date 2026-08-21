@@ -1,0 +1,5 @@
+/* css/67501.css */
+.nav__notifications-call-list:not(.calls-list-active) .nav__notifications__icon.icon-notifications-bell .inbox-counter {left:-17px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-counter {background:var(--palette-counter-badge-background-color) none repeat scroll 0 0;border-radius:20px;box-sizing:border-box;color:#fff;font-size:10px;font-weight:700;left:20px;line-height:1;min-width:16px;padding:3px;position:absolute;text-align:center;top:-6px}

@@ -1,0 +1,77 @@
+/* css/67501.css */
+.svg-cards--cf-plus-dims {height:25px;width:25px}
+
+/* css/67501.css */
+.svg-cards--close-dims {height:20px;width:20px}
+
+/* css/67501.css */
+.svg-cards--millisecond-dims {height:15px;width:15px}
+
+/* css/67501.css */
+.svg-cards--pin-dims {height:14px;width:14px}
+
+/* css/67501.css */
+.svg-cards--plus-dims {height:36px;width:36px}
+
+/* css/67501.css */
+.svg-cards--send-message-dims {height:15px;width:16px}
+
+/* css/67501.css */
+.svg-cards--social-icon--amocrm-dims {height:100px;width:100px}
+
+/* css/67501.css */
+.svg-cards--social-icon--instagram-dims {height:512px;width:512px}
+
+/* css/67501.css */
+.svg-cards--social-icon--livechat-dims {height:6px;width:8px}
+
+/* css/67501.css */
+.svg-cards--social-icon--messenger-dims,.svg-cards--social-icon--skype-dims {height:9px;width:8px}
+
+/* css/67501.css */
+.svg-cards--social-icon--telegram-dims {height:7px;width:8px}
+
+/* css/67501.css */
+.svg-cards--social-icon--viber-dims {height:9px;width:8px}
+
+/* css/67501.css */
+.svg-cards--social-icon--wechat-dims {height:9px;width:9px}
+
+/* css/67501.css */
+.svg-cards--social-icon--whatsapp-dims {height:497px;width:496px}
+
+/* css/67501.css */
+.svg-cards--talks-labels-dims {height:12px;width:15px}
+
+/* css/67501.css */
+.button-input__context-menu__item-checkable .svg-cards--talks-labels-dims {stroke:#2e3640}
+
+/* css/67501.css */
+.button-input__context-menu__item-checkable[data-checkable-checked] .svg-cards--talks-labels-dims {stroke:currentColor}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-header .svg-cards--close-dims,.inbox-messaging-card-header .svg-common--hamburger-dims {color:#fff;left:50%;position:absolute;top:50%;transform:translate(-50%,-50%);transition:opacity .2s}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-header .svg-cards--close-dims {height:19px;opacity:0;width:19px}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header--active .inbox-messaging-card-header__toggle .svg-cards--close-dims {opacity:1}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__submit .amoforms__submit-button__wrap_focused .amoforms__submit-button__wrapper.amoforms__submit-button__wrapper_active .svg-cards--social-icon--viber-dims,.amoforms__fields__submit .amoforms__submit-button__wrap_focused .amoforms__submit-button__wrapper.amoforms__submit-button__wrapper_active .svg-cards--social-icon--whatsapp-dims {display:none}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__submit .amoforms__submit-button__wrapper .svg-cards--social-icon--viber-dims,.amoforms__fields__submit .amoforms__submit-button__wrapper .svg-cards--social-icon--whatsapp-dims {display:none}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__submit .amoforms__submit-button__wrapper[data-origin=viber] .svg-cards--social-icon--viber-dims {display:inline-flex;height:30px;margin-right:10px;width:30px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__submit .amoforms__submit-button__wrapper[data-origin=whatsapp] .svg-cards--social-icon--whatsapp-dims {display:inline-flex;height:30px;margin-right:10px;margin-top:-2px;width:30px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.profile_messengers-item .social-icon .svg-cards--social-icon--whatsapp-dims {fill:#fff}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.profile_messengers-item .svg-cards--send-message-dims {margin-top:5px}

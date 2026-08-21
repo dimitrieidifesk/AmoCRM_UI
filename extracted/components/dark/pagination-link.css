@@ -1,0 +1,15 @@
+.pagination-link {
+  color:var(--palette-text-primary);
+}
+#list_pagination .pagination-link__wrapper-active .pagination-link {
+  color:var(--palette-text-primary);
+}
+#list_pagination .pagination-link {
+  color:#c6cace;
+}
+#list_pagination .pagination-link:active {
+  color:var(--palette-text-primary);
+}
+#list_pagination .pagination-link:hover {
+  color:var(--palette-text-primary);
+}

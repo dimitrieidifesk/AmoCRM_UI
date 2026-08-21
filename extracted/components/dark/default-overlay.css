@@ -1,0 +1,25 @@
+.default-overlay {
+  background:var(--palette-overlay-background-primary);
+}
+.default-overlay.default-overlay-light {
+  background:var(--palette-overlay-background-primary-600);
+}
+.session_end_modal .default-overlay.default-overlay-visible {
+  background:rgba(15,15,15,0.4);
+}
+.demo-form-modal.modal .default-overlay {
+  background:var(--palette-overlay-background-primary);
+}
+.salesbot-designer__modal .salesbot-designer__list-overlay.default-overlay {
+  background:none;
+}
+.analytics__pipeline .analytics-conversion .default-overlay .spinner-icon {
+  border-left-color:#158fd2!important;
+  border-top-color:#158fd2!important;
+}
+.r-by-activities__cell .default-overlay {
+  background:transparent;
+}
+.feed-compose__loader .default-overlay {
+  background:var(--palette-background-primary);
+}

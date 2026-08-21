@@ -1,0 +1,14 @@
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.billing_form__tariff_block__purchase.currency_ru .billing_form__tariff_block__users {display:inline}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.billing_form__tariff_block__purchase.currency_ru .billing_form__tariff_block__users:after {content:". "}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.billing_form__tariff_block__purchase.currency_ru .vat-exempt {color:var(--palette-text-secondary-dark);display:inline;font-size:14px}
+
+/* css/chunks/billing_global.2439c79d765a6590.css */
+.billing__form__top__row .currency_switch {margin-left:0}
+
+/* css/chunks/billing_global.2439c79d765a6590.css */
+.billing__form__top__row .currency_switch .control-toggler__item {font-size:16px;line-height:24px;min-width:45px}

@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Карточка сделки на канбане — amoCRM</title>
+<link rel="stylesheet" href="kanban-lead-card.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Карточка сделки на канбане</b>
+  <span>leads-pipeline · .pipeline_leads__item · вариантов: 5</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol viewBox="0 0 16 16" id="digital_pipeline--chat_tail" xmlns="http://www.w3.org/2000/svg"><use xlink:href="#apapath0_fill" transform="matrix(-.29237 -.9563 .95534 -.2955 1.46 17.49)" fill="currentColor"></use><defs><path id="apapath0_fill" d="M1.572 0c.414 3.62 2.86 6.539 5.333 7.287 9.903 3.693 4.765 9.13 4.765 9.13s-3.456 2.063-7.575-1.57C-1.625 9.8-.221 5.62 1.572 0z"></path></defs></symbol><symbol viewBox="0 -1 10 14" fill="none" id="common--trash" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M0 2.5a1 1 0 011-1h8a1 1 0 011 1H0zm3-2a.5.5 0 01.5-.5h3a.5.5 0 01.5.5V1H3V.5zm1 3l.5 6.5h-1L3 3.5h1zm2 0h1L6.5 10h-1L6 3.5zm-4.045 6.71l.105.79h5.915l.105-.79.665-6.71H9.88L9 11a1 1 0 01-1 1H2a1 1 0 01-1-1L.115 3.5h1.17l.67 6.71z" fill="#F26E6E"></path></symbol><symbol preserveAspectRatio="xMidYMid" viewBox="0 0 33 18" id="common--linking-chain" xmlns="http://www.w3.org/2000/svg"><defs><style>.ahjcls-1{fill:#508ef4;fill-rule:evenodd}</style></defs><path d="M22.5 18C16.701 18 12 13.971 12 9c0-.33-.001-.659.061-.976C12.06 7.987 14.864 8.058 15 8c0 4.39 3.358 7 7.5 7 4.142 0 7.5-2.686 7.5-6s-3.358-6-7.5-6c-.466 0-1.057-.065-1.5 0 .094.006.063-2.937.042-2.914C21.519.029 22.005 0 22.5 0 28.299 0 33 4.029 33 9s-4.701 9-10.5 9zm-1.561-8.024C20.94 10.013 18 9.984 18 10c0-4.39-3.358-7-7.5-7C6.358 3 3 5.686 3 9s3.358 6 7.5 6c.466 0 1.057.065 1.5 0-.094-.006-.063 2.937-.042 2.914-.477.057-.963.086-1.458.086C4.701 18 0 13.971 0 9s4.701-9 10.5-9S21 4.029 21 9c0 .33.001.659-.061.976z" class="ahjcls-1"></path></symbol><symbol viewBox="0 0 14 14" id="leads--unsorted-accept" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 14A7 7 0 117 0a7 7 0 010 14zM7 1a6 6 0 100 12A6 6 0 007 1zm-.75 8.75l-.105.104-2.5-2.5.71-.707L6.25 8.543l3.895-3.896.71.707-4.5 4.5-.105-.104z"></path></symbol></svg>
+<!-- Карточка сделки на канбане — вариант 1 (leads-pipeline, .pipeline_leads__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-70493806 pipeline_cell-unsorted demo-wrap"><div class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable demo-wrap"><div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20888763" data-id="20888763">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">14.09.2025 22:43</div>
+    </div>
+
+    
+                <a href="/leads/detail/20888763" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">asdas</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div></div></div></div></div></div></div>
+
+<!-- Карточка сделки на канбане — вариант 2 (leads-pipeline, .pipeline_leads__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-quick_add pipeline_cell-70493810 demo-wrap"><div class="pipeline_items__list js-pipeline-row ui-sortable demo-wrap"><div id="pipeline_item_26567647" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="26567647">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_26567647">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Новый контакт
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        Сегодня 20:45
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79310339024" href="/leads/detail/26567647">
+        														
+          
+
+
+        79310339024
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block ">
+    
+        <div class="pipeline_leads__tags ">
+      
+
+<div class="pipeline_leads__tags-inner" data-rest="">
+      <span class="pipeline_leads__tag pipeline_leads__tag-add">
+      
+    </span>
+  </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_26567647" value="26567647" data-value="26567647">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div></div></div></div></div></div></div>
+
+<!-- Карточка сделки на канбане — вариант 3 (leads-pipeline, .pipeline_leads__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-70493806 pipeline_cell-unsorted demo-wrap"><div class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable demo-wrap"><div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20830777" data-id="20830777">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">11.09.2025 13:06</div>
+    </div>
+
+    
+                <a href="/leads/detail/20830777" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Да, удобно</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div></div></div></div></div></div></div>
+
+<!-- Карточка сделки на канбане — вариант 4 (leads-pipeline, .pipeline_leads__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-70493806 pipeline_cell-unsorted demo-wrap"><div class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable demo-wrap"><div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20506341" data-id="20506341">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">26.08.2025 13:52</div>
+    </div>
+
+    
+                <a href="/leads/detail/20506341" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Четверг, после 15:00</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div></div></div></div></div></div></div>
+
+<!-- Карточка сделки на канбане — вариант 5 (leads-pipeline, .pipeline_leads__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-70493806 pipeline_cell-unsorted demo-wrap"><div class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable demo-wrap"><div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20487529" data-id="20487529">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 17:05</div>
+    </div>
+
+    
+                <a href="/leads/detail/20487529" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Здравствуйте! Нужны пару уточнений по заявке.
+
+В каком вы городе?</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

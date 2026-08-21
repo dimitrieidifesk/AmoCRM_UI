@@ -1,0 +1,81 @@
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search {height:40px}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list-top-search,.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list__top__actions {height:40px}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list-top-search .filter-search {top:49px}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list__top__actions .button-input {padding-left:11px!important;padding-right:11px!important}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list-top-search__apply-button {height:25px}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list-top-search__icon {top:12px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search {display:flex;position:relative;z-index:16}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search:before {bottom:0;box-shadow:0 5px 10px 0 rgba(0,0,0,.1);content:"";left:0;position:absolute;right:0;top:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search:after {background:var(--palette-border-default);bottom:-1px;content:"";height:1px;left:0;position:absolute;right:0;z-index:11}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search:not(.focused) .list-top-search {background:var(--palette-background-default)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search:not(.focused) .list-top-search__input::placeholder {color:var(--palette-placeholder-default)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search:not(.focused) .list__top__actions {border-left:1px solid var(--palette-border-default)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search.focused:after {z-index:9}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search.focused .list__top__actions {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search {border-left:0;border-right:0;min-width:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search .filter-search {border-left:0;border-right:0;border-top:1px solid var(--palette-border-primary);left:0;opacity:1;right:0;top:73px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search .filter-search .filter-search__wrapper {min-height:210px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search__input::placeholder {color:var(--palette-placeholder-primary)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search .list-top-search__icon {transition:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list__top__actions {background:var(--palette-background-default);border-left:1px solid var(--palette-border-primary);order:3;padding-left:0;padding-right:0;z-index:11}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list__top__actions .button-input {padding-left:25px!important;padding-right:25px!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .filter-search_has-changes .filter-search__right {padding-bottom:85px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+@media (max-width:1280px) {
+  .feed-search .filter__form {flex-wrap:wrap}
+}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+@media (max-width:1280px) {
+  .feed-search .filter-search__promotion {margin-bottom:5px;padding-left:0}
+}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search.outside {position:absolute}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.scrolled-search .feed-search {animation:feed-search-slide .3s forwards}

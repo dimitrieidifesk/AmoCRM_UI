@@ -1,0 +1,14 @@
+.widget-box__header .widget-default-collection:not(.list) {
+  border-bottom:1px solid #4c8bf7;
+  border-left:1px solid #4c8bf7;
+  border-top:1px solid #4c8bf7;
+}
+.list_holder-pipeline__overlay {
+  background:rgba(15,15,15,0.5);
+}
+@media print {
+  .list .list-row__cell:first-child {
+  border-bottom:none!important;
+  border-top:none!important;
+  }
+}

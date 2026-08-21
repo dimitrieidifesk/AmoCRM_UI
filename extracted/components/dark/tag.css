@@ -1,0 +1,29 @@
+.multisuggest__list-item .tag {
+  background-color:unset!important;
+}
+.fast-tags-suggest .multisuggest__suggest-item:not([data-id=new]) .tag {
+  background:var(--palette-background-primary);
+  border:1px solid var(--palette-border-primary);
+}
+.card-holder__fields .card-fields__tags-scoring-container .card-fields__top-name-add-tags-label .multisuggest__list-item .tag,.inbox-messaging-card-header .card-fields__tags-scoring-container .card-fields__top-name-add-tags-label .multisuggest__list-item .tag,.segments-page-item__fields .card-fields__tags-scoring-container .card-fields__top-name-add-tags-label .multisuggest__list-item .tag {
+  background:unset!important;
+}
+.card-merge__pane .card-merge__pane-field_tag:not(.card-merge__pane .card-merge__pane-field_tag.selected) .tag {
+  color:var(--palette-placeholder-default)!important;
+}
+.modal-tags__tags-wrapper .multisuggest__suggest-item:not([data-id=new]) .tag {
+  background:none!important;
+  border:none!important;
+}
+.mail-action__settings-input .mail-suggest .multiple-suggest__list-item .tag_close {
+  fill:#f37575;
+  stroke:#f37575;
+}
+.safety_settings__section_new .tag_close {
+  fill:#f37575;
+  stroke:#f37575;
+}
+.user-profile__table-input-wrapper .tag_close {
+  fill:var(--color-begonia);
+  stroke:var(--color-begonia);
+}

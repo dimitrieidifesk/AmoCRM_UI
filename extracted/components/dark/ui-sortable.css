@@ -1,0 +1,3 @@
+#statuses_form_wrapper .content__account__note.bottom .ui-sortable .status input::-webkit-input-placeholder {
+  color:var(--palette-text-secondary-light);
+}

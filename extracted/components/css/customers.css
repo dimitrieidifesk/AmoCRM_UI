@@ -1,0 +1,56 @@
+/* css/67501.css */
+.content__account__note__wrapper.customers_note,.content__account__settings .customers-tooltip {left:19px;max-width:calc(100% - 23px);position:absolute}
+
+/* css/67501.css */
+.content__account__note.customers_note {padding-right:35px}
+
+/* css/67501.css */
+.content__account__note.customers_note:before,.content__account__note__wrapper.customers_note:before {margin-top:0;top:23px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.make-purchase__field-value .customers_date-caption_date_title,.make-purchase__field-value .customers_date-caption_date_value,.make-purchase__field-value .periodicity-select-wrapper__selected-periodicity {font-size:15px!important;font-weight:400!important}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .list__table__holder,.segments-page .list__table__holder {display:flex;flex:1 0 auto}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .list__table__holder .pipeline__body,.segments-page .list__table__holder .pipeline__body {display:flex;flex:1 0 auto;height:auto!important}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .list__table__holder .digital-pipeline__table_customers,.segments-page .list__table__holder .digital-pipeline__table_customers {display:flex;flex-direction:column}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .list__table__holder .digital-pipeline__table_customers .digital-pipeline__row_header,.segments-page .list__table__holder .digital-pipeline__table_customers .digital-pipeline__row_header {flex:0 0 auto}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .list__table__holder .digital-pipeline__table_customers .digital-pipeline__row_header .digital-pipeline__item-inner,.segments-page .list__table__holder .digital-pipeline__table_customers .digital-pipeline__row_header .digital-pipeline__item-inner {height:35px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .list__table__holder .digital-pipeline__table_customers .digital-pipeline__tag-group,.segments-page .list__table__holder .digital-pipeline__table_customers .digital-pipeline__tag-group {display:flex;flex:1 0 auto;flex-direction:column}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .list__body__holder .digital-pipeline__body.pipeline__body,.segments-page .list__body__holder .digital-pipeline__body.pipeline__body {margin-left:30px;padding-right:30px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .digital-pipeline__add-stage-inner,.segments-page .digital-pipeline__add-stage-inner {bottom:-12px;top:auto}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .digital-pipeline__item_sortable_helper,.segments-page .digital-pipeline__item_sortable_helper {margin-bottom:-65px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .digital-pipeline__row_handler-row__single .digital-pipeline__item_recently,.segments-page .digital-pipeline__row_handler-row__single .digital-pipeline__item_recently {border-left:1px solid var(--palette-border-primary)}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .digital-pipeline__item .pipeline_cell-head,.segments-page .digital-pipeline__item .pipeline_cell-head {height:100%}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .digital-pipeline__top-actions,.segments-page .digital-pipeline__top-actions {display:flex;justify-content:space-between;margin-left:0;padding-left:0;width:100%}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .button-settings_dm,.segments-page .button-settings_dm {background:var(--palette-customers-switch-button-background);border:1px solid var(--palette-customers-switch-button-background);border-radius:var(--border-radius-default);box-sizing:border-box;padding-left:8px;padding-right:11px;padding-top:8px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .button-settings_dm .button-input-inner__text,.segments-page .button-settings_dm .button-input-inner__text {color:var(--palette-text-secondary-dark);display:inline-block;font-size:15px;font-weight:400;margin-top:2px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.customers .button-settings_dm .button-input-inner__text b,.segments-page .button-settings_dm .button-input-inner__text b {color:var(--palette-text-secondary-dark);font-weight:500}

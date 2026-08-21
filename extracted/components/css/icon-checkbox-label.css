@@ -1,0 +1,12 @@
+/* css/auth.css */
+.auth_form .icon-checkbox-label {display: inline-block;
+  vertical-align: middle;
+
+  font-size: 15px;
+  line-height: normal;
+  font-weight: normal;
+  font-style: normal;
+  letter-spacing: 0.3px;
+  color: var(--color-steel-mist);
+
+  cursor: pointer;}

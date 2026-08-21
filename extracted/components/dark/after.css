@@ -1,0 +1,3 @@
+.list-todo-line .footer__todo-line .pipeline_manage__item.after_tomorrow {
+  color:var(--palette-text-secondary-light);
+}

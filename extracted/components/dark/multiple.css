@@ -1,0 +1,6 @@
+.pipeline-select-wrapper.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption {
+  background-color:transparent;
+}
+.pipeline-select-wrapper.filter-pipelines-individual_select.folded:not(.multiple) .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__caption {
+  background-color:transparent;
+}

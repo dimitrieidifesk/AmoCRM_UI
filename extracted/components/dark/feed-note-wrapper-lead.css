@@ -1,0 +1,6 @@
+.feed-note-wrapper-customer_status_changed .feed-note__pipeline:before,.feed-note-wrapper-field_changed .feed-note__pipeline:before,.feed-note-wrapper-lead_status_changed .feed-note__pipeline:before {
+  border:1px solid var(--palette-border-default);
+}
+.feed-note-wrapper-customer_status_changed .feed-note__pipeline-status,.feed-note-wrapper-field_changed .feed-note__pipeline-status,.feed-note-wrapper-lead_status_changed .feed-note__pipeline-status {
+  color:rgba(255,255,255,0.5);
+}

@@ -1,0 +1,12 @@
+.l-analytics.r-by-activities-row-plug {
+  border:0;
+}
+.l-analytics .column__title {
+  color:#676e79;
+}
+.l-analytics:not(.analytics__pipeline__circle) {
+  border:1px solid var(--palette-border-default);
+}
+.analytics__pipeline .l-analytics.row:last-child {
+  background:var(--palette-background-primary);
+}

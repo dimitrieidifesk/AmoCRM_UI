@@ -1,0 +1,17 @@
+/* css/67501.css */
+.desktop .inbox-filter .inbox-wrapper,.inbox-holder .inbox-filter .inbox-wrapper {transition:min-width .1s}
+
+/* css/67501.css */
+.desktop.inbox-filter_open .inbox-wrapper,.inbox-holder.inbox-filter_open .inbox-wrapper {min-width:450px;width:450px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-wrapper {height:100%;min-width:364px;position:relative}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-wrapper .search-more .search-more__item-header~.button-input__context-menu__item .button-input__context-menu__item__inner {padding:0 19px 0 36px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-wrapper .search-more .search-more__item-header~.button-input__context-menu__item .button-input__context-menu__item__inner .svg-icon {margin-left:10px;margin-right:0}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__tab .inbox-wrapper {min-width:0;position:absolute;width:100%}

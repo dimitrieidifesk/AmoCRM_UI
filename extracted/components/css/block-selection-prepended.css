@@ -1,0 +1,14 @@
+/* css/67501.css */
+.block-selection-prepended {-webkit-user-select:none!important;user-select:none!important}
+
+/* css/67501.css */
+.content-table__item__inner_failed .block-selectable,.content-table__item__inner_failed .block-selection-prepended {display:flex}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.hs-fixed-header .pipeline_status__head_title .block-selectable,.hs-fixed-header .pipeline_status__head_title .block-selection-prepended,.hs-fixed-header .pipeline_status__head_title span,.list-customers .pipeline_status__head_title .block-selectable,.list-customers .pipeline_status__head_title .block-selection-prepended,.list-customers .pipeline_status__head_title span,.list-pipeline .pipeline_status__head_title .block-selectable,.list-pipeline .pipeline_status__head_title .block-selection-prepended,.list-pipeline .pipeline_status__head_title span,.list-todo-line .pipeline_status__head_title .block-selectable,.list-todo-line .pipeline_status__head_title .block-selection-prepended,.list-todo-line .pipeline_status__head_title span {box-sizing:border-box;display:inline-block;line-height:14px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline_status__head_info .block-selectable,.pipeline_status__head_info .block-selection-prepended,.pipeline_status__head_info span {display:inline-block;line-height:12px;white-space:nowrap}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.safety_settings__section-bots_stats-disabled .communications__bots .list-row:not(.list-row_adding) .list-row__cell-bots_conversion .content-table__item__inner .block-selectable,.safety_settings__section-bots_stats-disabled .communications__bots .list-row:not(.list-row_adding) .list-row__cell-bots_conversion .content-table__item__inner .block-selection-prepended,.safety_settings__section-bots_stats-disabled .communications__bots .list-row:not(.list-row_adding) .list-row__cell-bots_current_launched .content-table__item__inner .block-selectable,.safety_settings__section-bots_stats-disabled .communications__bots .list-row:not(.list-row_adding) .list-row__cell-bots_current_launched .content-table__item__inner .block-selection-prepended,.safety_settings__section-bots_stats-disabled .communications__bots .list-row:not(.list-row_adding) .list-row__cell-bots_total_launches .content-table__item__inner .block-selectable,.safety_settings__section-bots_stats-disabled .communications__bots .list-row:not(.list-row_adding) .list-row__cell-bots_total_launches .content-table__item__inner .block-selection-prepended {display:none}

@@ -1,0 +1,44 @@
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-inner__title_message a:active,.popup-inbox .notification-inner__title_message a:link,.popup-inbox .notification-inner__title_message a:visited {-webkit-text-decoration:none;text-decoration:none}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox {box-shadow:0 -3px 25px 0 var(--palette-box-shadow-primary);left:var(--left-menu-width);opacity:1;position:relative;width:363px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-inner__from__message_height-h3:not(:first-child) {display:none}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-inner__from__message_height-h3 {max-width:265px;overflow:hidden;text-overflow:ellipsis}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification__item {background:var(--palette-background-primary)!important;border-bottom:none}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification__item .notification-inner__from__message_height-h3 {color:var(--palette-text-secondary-dark)!important}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-chat__container-icon {background:var(--palette-background-primary)!important}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-inner__title_message,.popup-inbox .notification-mail__title_message {padding-right:25px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-inner__from__message {max-height:40px;word-wrap:break-word;overflow:hidden;text-overflow:ellipsis;white-space:nowrap!important;width:100%}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-inner__from__message.notification-inner__from__message-fully-visible {max-height:unset;white-space:normal!important}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-inner__from__message.notification-inner__from__message-fully-visible .notification-inner__from__message_height-h3 {max-height:unset}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-inner__data_message,.popup-inbox .notification-mail__data_message {display:none}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-bot__container_text p:nth-of-type(2) {max-height:40px;overflow:hidden}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification-bot__avatar {height:62px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.popup-inbox .notification__item {opacity:1!important}

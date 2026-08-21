@@ -1,0 +1,14 @@
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row.item__row__last .item .subvalue {position:absolute}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row .item .subvalue {color:var(--palette-text-secondary-light);display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row .item .subvalue a {color:inherit;margin-right:3px;-webkit-text-decoration:underline;text-decoration:underline}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.lt-analytics__customers-pipeline-item-half_last .subvalue,.lt-analytics__customers-pipeline-item-half_last .subvalue a {color:#b0b9bb}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.lt-analytics__customers-pipeline-item-half_last .subvalue .js-show-all-purchases,.lt-analytics__customers-pipeline-item-half_last .subvalue a .js-show-all-purchases {cursor:pointer;-webkit-text-decoration:underline;text-decoration:underline}

@@ -1,0 +1,35 @@
+.notes-last-action:after,.notes-wrapper.notes-wrapper-timeline:after {
+  background:#dee0e2;
+}
+.card-holder__feed .notes-wrapper .tasks-date__caption-date,.card-holder__feed .notes-wrapper .tasks-date__caption-time,.thread-holder__feed .notes-wrapper .tasks-date__caption-date,.thread-holder__feed .notes-wrapper .tasks-date__caption-time {
+  background:var(--palette-background-default);
+}
+.card-holder__feed .notes-wrapper .bots__toggle,.thread-holder__feed .notes-wrapper .bots__toggle {
+  color:var(--palette-text-secondary-dark);
+}
+.card-holder__feed .notes-wrapper .bots__container,.thread-holder__feed .notes-wrapper .bots__container {
+  background:var(--palette-background-primary);
+  border:1px solid var(--palette-border-default);
+  box-shadow:1.042px 2.909px 8px 0 rgba(255,255,255,0.1);
+  color:var(--palette-text-primary);
+}
+.card-holder__feed .notes-wrapper .bots-bot__name,.thread-holder__feed .notes-wrapper .bots-bot__name {
+  color:inherit;
+}
+.card-holder__feed .notes-wrapper .bots__overlay,.thread-holder__feed .notes-wrapper .bots__overlay {
+  background:rgba(15,15,15,0.5);
+}
+.card-holder__feed .notes-wrapper .bots .businessbots,.thread-holder__feed .notes-wrapper .bots .businessbots {
+  color:var(--palette-text-secondary-dark);
+}
+.card-holder__feed .notes-wrapper .bots .businessbots-bot a,.thread-holder__feed .notes-wrapper .bots .businessbots-bot a {
+  color:var(--palette-text-secondary-dark);
+}
+.card-holder__feed .notes-wrapper .feed-compose:not(.minimized)+.notes-wrapper__compose-bottom:before,.thread-holder__feed .notes-wrapper .feed-compose:not(.minimized)+.notes-wrapper__compose-bottom:before {
+  border-color:transparent;
+}
+@media print {
+  .notes-wrapper {
+  border-left:1px solid var(--print-border-color);
+  }
+}

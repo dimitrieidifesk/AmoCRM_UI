@@ -1,0 +1,53 @@
+/* css/67501.css */
+.drive-field.progress .drive-field__name {animation:opacity-pulse 1.5s ease-in-out .5s infinite;pointer-events:none}
+
+/* css/67501.css */
+.drive-field.progress .drive-field__download-btn {display:none}
+
+/* css/67501.css */
+.drive-field.progress .drive-field__progress {align-items:center;display:flex}
+
+/* css/67501.css */
+.drive-field.progress .drive-field__progress-bar {color:var(--palette-text-secondary-light);flex-shrink:0;font-size:13px;margin-left:8px}
+
+/* css/67501.css */
+.drive-field.progress .drive-field__progress-bar:before {content:"(" attr(data-percent) "%)"}
+
+/* css/67501.css */
+.drive-field.progress .drive-field__progress-abort {align-items:center;cursor:pointer;display:flex;padding:8px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__2 .l-header .progress {background:#158fd2;display:block;height:2px;margin:4px 0 0;transition:width 1s ease-out .5s;width:85%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__2 .column__1 .l-header .progress {background:#749e42}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__2 .column__2 .l-header .progress {background:#7a5f29}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .incoming .progress {height:32px;position:relative}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .unsorted_analytics_right .progress {float:left;height:32px;position:relative;width:61%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .unsorted_analytics_right .progress_info {float:right;line-height:14px;width:39%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.progress_error .progress__inner {margin-top:3px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.progress_error .progress__bar {background:#e66969;width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.progress_error .progress__messages {color:#e66969;display:block}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.progress_error .progress__title-error {color:#e66969;font-size:25px;line-height:32px;margin-top:11px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.progress_error .modal-body__actions {margin-top:17px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.progress_error .modal-body__actions__save {padding:11px 10px 9px 11px}

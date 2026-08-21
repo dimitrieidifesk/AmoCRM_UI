@@ -1,0 +1,36 @@
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked),.inbox-messaging-search .notification-inner_selected {
+  background:var(--palette-active-element-900);
+}
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__button_show-more,.inbox-messaging-search .notification-inner_selected .notification-inner__button_show-more {
+  border-color:#fff;
+}
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__button_show-more,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__data_message,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__from__message,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__from__message__name,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__title_message,.inbox-messaging-search .notification-inner_selected .notification-inner__button_show-more,.inbox-messaging-search .notification-inner_selected .notification-inner__data_message,.inbox-messaging-search .notification-inner_selected .notification-inner__from__message,.inbox-messaging-search .notification-inner_selected .notification-inner__from__message__name,.inbox-messaging-search .notification-inner_selected .notification-inner__title_message {
+  color:#fff;
+}
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-chat__container-icon,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__button_show-more,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__button_show-more-container,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-message__icon,.inbox-messaging-search .notification-inner_selected .notification-chat__container-icon,.inbox-messaging-search .notification-inner_selected .notification-inner__button_show-more,.inbox-messaging-search .notification-inner_selected .notification-inner__button_show-more-container,.inbox-messaging-search .notification-inner_selected .notification-message__icon {
+  background:var(--palette-active-element-900);
+  fill:#fff;
+}
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__quick-action,.inbox-messaging-search .notification-inner_selected .notification-inner__quick-action {
+  fill:#fff;
+}
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-message__icon,.inbox-messaging-search .notification-inner_selected .notification-message__icon {
+  box-shadow:0 0 0 1.3px #437edd;
+}
+.inbox-holder .inbox-multiaction,.inbox-messaging__wrapper .inbox-multiaction {
+  background:var(--palette-background-primary);
+  box-shadow:0 6px 10px rgba(255,255,255,0.12);
+}
+.inbox-holder .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)),.inbox-messaging__wrapper .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) {
+  background:var(--palette-notification-banner-info)!important;
+}
+.inbox-holder .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .notification-chat__container-icon,.inbox-holder .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .notification-inner__button_show-more-container,.inbox-messaging__wrapper .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .notification-chat__container-icon,.inbox-messaging__wrapper .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .notification-inner__button_show-more-container {
+  background:var(--palette-notification-banner-info)!important;
+}
+.inbox-holder .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .control-checkbox__helper,.inbox-messaging__wrapper .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .control-checkbox__helper {
+  background:#f1f1f1 url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbDpzcGFjZT0icHJlc2VydmUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMSIgdmlld0JveD0iMCAwIDEyIDExIj48cGF0aCBmaWxsPSIjMmUzNjQwIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMS40NzYuMTUxYy0uMzc3LS4yOTYtLjk5Ny0uMTM5LTEuMzU5LjMyNEw1LjE1MyA2LjUzYy0uMDc2LjA5NC0uMjY5LjEyNy0uMzY4LjA2NUwxLjcyMyA0LjY4OEMxLjI0IDQuMzQyLjYyNCA0LjM2Ni4zNDkgNC43NTNjLS4yNjguMzc4LS4xOC45OTQuMjA5IDEuNDY0bDMuNTA5IDQuMjM0Yy4yOTQuMzU0LjY3NS41NDkgMS4wNzMuNTQ5LjQ2NSAwIC44OTUtLjI2NiAxLjE3Ny0uNzI4bDUuMjY0LTguNjE1Yy4zMzUtLjU0OC4yOS0xLjE5NS0uMTA1LTEuNTA2IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4=) no-repeat 4px 3px;
+}
+.inbox-messaging__wrapper--global .inbox-multiaction {
+  border-right:7px solid var(--palette-scrollbar-track-background);
+  box-shadow:unset;
+}

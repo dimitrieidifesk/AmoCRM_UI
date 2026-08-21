@@ -1,0 +1,26 @@
+/* css/67501.css */
+.desktop .inbox-filter .aside-inbox,.desktop .inbox-filter .inbox-list,.inbox-holder .inbox-filter .aside-inbox,.inbox-holder .inbox-filter .inbox-list {transition:width .1s}
+
+/* css/67501.css */
+.desktop.inbox-filter_open .aside-inbox,.desktop.inbox-filter_open .inbox-list,.inbox-holder.inbox-filter_open .aside-inbox,.inbox-holder.inbox-filter_open .inbox-list {width:450px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-list {height:100%;left:0;overflow-x:hidden;overflow-y:scroll;position:relative;right:0;-webkit-overflow-scrolling:touch;background:var(--palette-background-primary);width:364px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .inbox-list--scrolled {border-top:1px solid var(--palette-border-primary)}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper:not(.inbox-messaging__wrapper--global) .inbox-list {margin-top:-65px;padding-top:65px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper:not(.inbox-messaging__wrapper--global) .inbox-list.inbox-container_open-multiaction {margin-top:-100px;padding-top:100px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper .inbox-list.inbox-container_open-multiaction .notification-inner__title_message_title {padding-right:26px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper.inbox-filter_open .inbox-list {pointer-events:none}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__tab .inbox-list {flex-grow:1;width:100%}

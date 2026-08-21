@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Строка таблицы сделок — amoCRM</title>
+<link rel="stylesheet" href="list-row.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Строка таблицы сделок</b>
+  <span>leads-list · .list-row · вариантов: 5</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="common--cross-close" viewBox="0 0 6.21 6.21" preserveAspectRatio="xMidYMin slice" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><defs><style>.aflcls-1{fill-rule:evenodd;fill:currentColor}</style></defs><path d="M5.5 6.21l-2.4-2.4-2.39 2.4L0 5.5l2.4-2.4L0 .71.71 0 3.1 2.4 5.5 0l.71.71-2.4 2.39 2.4 2.4-.71.71z" class="aflcls-1"></path></symbol></svg>
+<!-- Строка таблицы сделок — вариант 1 (leads-list, .list-row) -->
+<div class="list list-leads demo-wrap"><div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body__holder list__body__holder-table js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="list__table__holder js-hs-scroller custom-scroll demo-wrap"><div class="js-scroll-container list__table demo-wrap"><div class="list-row list-row-head js-list-row js-list-row-head " id="list_head">
+                
+    
+    <div class="list-row__cell js-hs-prevent list-row__cell-head cell-head list-row__cell-template-id list-row__cell-id">
+      <div class="cell-head__inner">
+        <label class="control-checkbox   ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="list_all_checker" value="" data-value="">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+      </div>
+    </div>
+  
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-name list-row__cell-name  ui-resizable" data-field-template="name" data-field-name="" data-field-code="name" style="">
+  <div class="cell-head__inner">
+    <div class="cell-head__inner-content">
+      <span class="cell-head__dots icon icon-v-dots"></span>
+
+      
+              <span class="cell-head__title">
+                      
+            Название сделки                  </span>
+      
+              <span class="cell-head__icon">
+          <span class="cell-head__icon-sortable cell-head__icon-sortable_desc"></span>
+
+          <span class="cell-head__icon-close js-cell-head__icon-close">
+            <svg class="svg-icon svg-common--cross-close-dims"><use xlink:href="#common--cross-close"></use></svg>
+          </span>
+        </span>
+          </div>
+
+          <div class="cell-head__resize-ghost"></div>
+      </div>
+
+  <div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div></div>
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-main_contact list-row__cell-main_contact  ui-resizable" data-field-template="main_contact" data-field-name="" data-field-code="main_contact" style="">
+  <div class="cell-head__inner">
+    <div class="cell-head__inner-content">
+      <span class="cell-head__dots icon icon-v-dots"></span>
+
+      
+              <span class="cell-head__title">
+                      
+            Основной контакт                  </span>
+      
+              <span class="cell-head__icon">
+          <span class="cell-head__icon-sortable cell-head__icon-sortable_desc"></span>
+
+          <span class="cell-head__icon-close js-cell-head__icon-close">
+            <svg class="svg-icon svg-common--cross-close-dims"><use xlink:href="#common--cross-close"></use></svg>
+          </span>
+        </span>
+          </div>
+
+          <div class="cell-head__resize-ghost"></div>
+      </div>
+
+  <div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div></div>
+      
+
+
+
+  
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head  list-row__cell-template-link list-row__cell-contact_company_name  ui-resizable" data-field-template="link" data-field-name="" data-field-code="contact_company_name" style="">
+  <div class="cell-head__inner">
+    <div class="cell-head__inner-content">
+      <span class="cell-head__dots icon icon-v-dots"></span>
+
+      
+              <span class="cell-head__title">
+                      
+            Компания контакта                  </span>
+      
+          </div>
+
+          <div class="cell-head__resize-ghost"></div>
+      </div>
+
+  <div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div></div>
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-status list-row__cell-status  ui-resizable" data-field-template="status" data-field-name="" data-field-code="status" style="">
+  <div class="cell-head__inner">
+    <div class="cell-head__inner-content">
+      <span class="cell-head__dots icon icon-v-dots"></span>
+
+      
+              <span class="cell-head__title">
+                      
+            Этап сделки                  </span>
+      
+              <span class="cell-head__icon">
+          <span class="cell-head__icon-sortable cell-head__icon-sortable_desc"></span>
+
+          <span class="cell-head__icon-close js-cell-head__icon-close">
+            <svg class="svg-icon svg-common--cross-close-dims"><use xlink:href="#common--cross-close"></use></svg>
+          </span>
+        </span>
+          </div>
+
+          <div class="cell-head__resize-ghost"></div>
+      </div>
+
+  <div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div></div>
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-budget list-row__cell-budget  ui-resizable" data-field-template="budget" data-field-name="" data-field-code="budget" style="">
+  <div class="cell-head__inner">
+    <div class="cell-head__inner-content">
+      <span class="cell-head__dots icon icon-v-dots"></span>
+
+      
+              <span class="cell-head__title">
+                      
+            Бюджет, ₽                  </span>
+      
+              <span class="cell-head__icon">
+          <span class="cell-head__icon-sortable cell-head__icon-sortable_desc"></span>
+
+          <span class="cell-head__icon-close js-cell-head__icon-close">
+            <svg class="svg-icon svg-common--cross-close-dims"><use xlink:href="#common--cross-close"></use></svg>
+          </span>
+        </span>
+          </div>
+
+          <div class="cell-head__resize-ghost"></div>
+      </div>
+
+  <div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div></div>
+  </div></div></div></div></div></div></div>
+
+<!-- Строка таблицы сделок — вариант 2 (leads-list, .list-row) -->
+<div class="list list-leads demo-wrap"><div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body__holder list__body__holder-table js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="list__table__holder js-hs-scroller custom-scroll demo-wrap"><div class="js-scroll-container list__table demo-wrap"><div data-id="26567647" data-url="/leads/detail/26567647" class="list-row js-list-row js-pager-list-item__1  js-page-delimiter js-item-id-26567647  " data-page="1" id="list_item_26567647">
+	                               
+ <div class="list-row__cell js-list-row__cell list-row__cell-template-id list-row__cell-id  ">
+  
+  <div class="content-table__item__inner" style="overflow:visible">
+    <label class="control-checkbox   ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_26567647" value="26567647" data-value="26567647">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+  </div>
+</div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-name list-row__cell-name  " data-field-code="name" data-field-id="10">
+      
+  
+<div class="content-table__item__inner content-table__item__inner-template-name ">
+  <div class="list-row__template-name__name ">
+    
+          <div class="list-row__tasks">
+        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+              </div>
+    
+                              
+                        <a href="/leads/detail/26567647" class="js-navigate-link list-row__template-name__table-wrapper__name-link" title="79310339024">79310339024</a>
+                    </div>
+
+      <div class="list-row__template-name__tags js-list-tag">
+      
+
+<div class="pipeline_leads__tags-inner" data-rest="">
+      <span class="pipeline_leads__tag pipeline_leads__tag-add">
+      
+    </span>
+  </div>
+    </div>
+  </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-main_contact list-row__cell-main_contact  " data-field-code="main_contact" data-field-id="20">
+      <div class="content-table__item__inner">
+  
+            <a href="/contacts/detail/24786627" title="Новый контакт" class="js-navigate-link ">Новый контакт</a>
+      </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-link list-row__cell-contact_company_name  " data-field-code="contact_company_name" data-field-id="30">
+      <div class="content-table__item__inner">
+      <span class="block-selectable">&nbsp;</span>
+  </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-status list-row__cell-status  " data-field-code="status" data-field-id="50">
+        
+    
+            
+                        
+  
+      <div class="content-table__item__inner">
+              <div class="note-lead__container note-lead__pipe-container" style="margin-left: 0">
+          <div class="note-lead__pipe">
+            <span class="node-lead__pipe-text block-selectable" style="font-size: 13px;">Воронка</span>
+          </div>
+
+          <div class="note-lead__status" style="background-color: #99ccff" title="Новая заявка">
+            <span class="note-lead__status-text block-selectable">Новая заявка</span>
+          </div>
+        </div>
+      
+          </div>
+    </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-budget list-row__cell-budget  " data-field-code="budget" data-field-id="60">
+      <div class="content-table__item__inner">
+        
+  <span class="block-selectable">
+          0
+      </span>
+</div>
+  </div>
+</div></div></div></div></div></div></div>
+
+<!-- Строка таблицы сделок — вариант 3 (leads-list, .list-row) -->
+<div class="list list-leads demo-wrap"><div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body__holder list__body__holder-table js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="list__table__holder js-hs-scroller custom-scroll demo-wrap"><div class="js-scroll-container list__table demo-wrap"><div data-id="26563989" data-url="/leads/detail/26563989" class="list-row js-list-row js-pager-list-item__1  js-item-id-26563989  " id="list_item_26563989">
+	                               
+ <div class="list-row__cell js-list-row__cell list-row__cell-template-id list-row__cell-id  ">
+  
+  <div class="content-table__item__inner" style="overflow:visible">
+    <label class="control-checkbox   ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_26563989" value="26563989" data-value="26563989">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+  </div>
+</div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-name list-row__cell-name  " data-field-code="name" data-field-id="10">
+      
+  
+<div class="content-table__item__inner content-table__item__inner-template-name ">
+  <div class="list-row__template-name__name ">
+    
+    
+                              
+                        <a href="/leads/detail/26563989" class="js-navigate-link list-row__template-name__table-wrapper__name-link" title="Повторный заказ">Повторный заказ</a>
+                    </div>
+
+      <div class="list-row__template-name__tags js-list-tag">
+      
+
+<div class="pipeline_leads__tags-inner" data-rest="">
+      <span class="pipeline_leads__tag pipeline_leads__tag-add">
+      
+    </span>
+  </div>
+    </div>
+  </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-main_contact list-row__cell-main_contact  " data-field-code="main_contact" data-field-id="20">
+      <div class="content-table__item__inner">
+  
+            <a href="/contacts/detail/26727547" title="Кл" class="js-navigate-link ">Кл</a>
+      </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-link list-row__cell-contact_company_name  " data-field-code="contact_company_name" data-field-id="30">
+      <div class="content-table__item__inner">
+      <span class="block-selectable">&nbsp;</span>
+  </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-status list-row__cell-status  " data-field-code="status" data-field-id="50">
+        
+    
+            
+                        
+  
+      <div class="content-table__item__inner">
+              <div class="note-lead__container note-lead__pipe-container" style="margin-left: 0">
+          <div class="note-lead__pipe">
+            <span class="node-lead__pipe-text block-selectable" style="font-size: 13px;">Воронка</span>
+          </div>
+
+          <div class="note-lead__status" style="background-color: #ccc8f9" title="связаться с клиентом">
+            <span class="note-lead__status-text block-selectable">связаться с клиентом</span>
+          </div>
+        </div>
+      
+          </div>
+    </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-budget list-row__cell-budget  " data-field-code="budget" data-field-id="60">
+      <div class="content-table__item__inner">
+        
+  <span class="block-selectable">
+          0
+      </span>
+</div>
+  </div>
+</div></div></div></div></div></div></div>
+
+<!-- Строка таблицы сделок — вариант 4 (leads-list, .list-row) -->
+<div class="list list-leads demo-wrap"><div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body__holder list__body__holder-table js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="list__table__holder js-hs-scroller custom-scroll demo-wrap"><div class="js-scroll-container list__table demo-wrap"><div data-id="26559823" data-url="/leads/detail/26559823" class="list-row js-list-row js-pager-list-item__1  js-item-id-26559823  " id="list_item_26559823">
+	                               
+ <div class="list-row__cell js-list-row__cell list-row__cell-template-id list-row__cell-id  ">
+  
+  <div class="content-table__item__inner" style="overflow:visible">
+    <label class="control-checkbox   ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_26559823" value="26559823" data-value="26559823">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+  </div>
+</div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-name list-row__cell-name  " data-field-code="name" data-field-id="10">
+      
+  
+<div class="content-table__item__inner content-table__item__inner-template-name has-tags">
+  <div class="list-row__template-name__name ">
+    
+          <div class="list-row__tasks">
+        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+              </div>
+    
+                              
+                        <a href="/leads/detail/26559823" class="js-navigate-link list-row__template-name__table-wrapper__name-link" title="79690832142">79690832142</a>
+                    </div>
+
+      <div class="list-row__template-name__tags js-list-tag">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+    </div>
+  </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-main_contact list-row__cell-main_contact  " data-field-code="main_contact" data-field-id="20">
+      <div class="content-table__item__inner">
+  
+            <a href="/contacts/detail/26815103" title="Александр" class="js-navigate-link ">Александр</a>
+      </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-link list-row__cell-contact_company_name  " data-field-code="contact_company_name" data-field-id="30">
+      <div class="content-table__item__inner">
+      <span class="block-selectable">&nbsp;</span>
+  </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-status list-row__cell-status  " data-field-code="status" data-field-id="50">
+        
+    
+            
+                        
+  
+      <div class="content-table__item__inner">
+              <div class="note-lead__container note-lead__pipe-container" style="margin-left: 0">
+          <div class="note-lead__pipe">
+            <span class="node-lead__pipe-text block-selectable" style="font-size: 13px;">Воронка</span>
+          </div>
+
+          <div class="note-lead__status" style="background-color: #99ccff" title="Новая заявка">
+            <span class="note-lead__status-text block-selectable">Новая заявка</span>
+          </div>
+        </div>
+      
+          </div>
+    </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-budget list-row__cell-budget  " data-field-code="budget" data-field-id="60">
+      <div class="content-table__item__inner">
+        
+  <span class="block-selectable">
+          0
+      </span>
+</div>
+  </div>
+</div></div></div></div></div></div></div>
+
+<!-- Строка таблицы сделок — вариант 5 (leads-list, .list-row) -->
+<div class="list list-leads demo-wrap"><div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body__holder list__body__holder-table js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="list__table__holder js-hs-scroller custom-scroll demo-wrap"><div class="js-scroll-container list__table demo-wrap"><div data-id="26539349" data-url="/leads/detail/26539349" class="list-row js-list-row js-pager-list-item__1  js-item-id-26539349  " id="list_item_26539349">
+	                               
+ <div class="list-row__cell js-list-row__cell list-row__cell-template-id list-row__cell-id  ">
+  
+  <div class="content-table__item__inner" style="overflow:visible">
+    <label class="control-checkbox   ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_26539349" value="26539349" data-value="26539349">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+  </div>
+</div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-name list-row__cell-name  " data-field-code="name" data-field-id="10">
+      
+  
+<div class="content-table__item__inner content-table__item__inner-template-name has-tags">
+  <div class="list-row__template-name__name ">
+    
+          <div class="list-row__tasks">
+        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+              </div>
+    
+                              
+                        <a href="/leads/detail/26539349" class="js-navigate-link list-row__template-name__table-wrapper__name-link" title="Повторная обработка">Повторная обработка</a>
+                    </div>
+
+      <div class="list-row__template-name__tags js-list-tag">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="142221" data-rest="0">Повторная</span>
+      </div>
+    </div>
+  </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-main_contact list-row__cell-main_contact  " data-field-code="main_contact" data-field-id="20">
+      <div class="content-table__item__inner">
+  
+            <a href="/contacts/detail/26037079" title="Кл" class="js-navigate-link ">Кл</a>
+      </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-link list-row__cell-contact_company_name  " data-field-code="contact_company_name" data-field-id="30">
+      <div class="content-table__item__inner">
+      <span class="block-selectable">&nbsp;</span>
+  </div>
+  </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-status list-row__cell-status  " data-field-code="status" data-field-id="50">
+        
+    
+            
+                        
+  
+      <div class="content-table__item__inner">
+              <div class="note-lead__container note-lead__pipe-container" style="margin-left: 0">
+          <div class="note-lead__pipe">
+            <span class="node-lead__pipe-text block-selectable" style="font-size: 13px;">Воронка</span>
+          </div>
+
+          <div class="note-lead__status" style="background-color: #ccc8f9" title="связаться с клиентом">
+            <span class="note-lead__status-text block-selectable">связаться с клиентом</span>
+          </div>
+        </div>
+      
+          </div>
+    </div>
+  
+
+                            
+              
+
+
+
+  
+
+
+
+
+<div class="list-row__cell js-list-row__cell list-row__cell-template-budget list-row__cell-budget  " data-field-code="budget" data-field-id="60">
+      <div class="content-table__item__inner">
+        
+  <span class="block-selectable">
+          0
+      </span>
+</div>
+  </div>
+</div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

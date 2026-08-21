@@ -1,0 +1,33 @@
+.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item:active {
+  fill:#000;
+}
+.card-tabs__dots .context-menu-pipeline .context-menu__item:active {
+  fill:#000;
+}
+.card-tabs__dots .context-menu-pipeline .context-menu__item:hover,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item:hover {
+  fill:#000;
+}
+.card-tabs__dots .context-menu-pipeline .context-menu__item_active .svg-icon__context,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_active .svg-icon__context {
+  color:#4c8bf7;
+}
+.card-tabs__dots .context-menu-pipeline .context-menu__item_active .button-input__context-menu__item__text,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_active .button-input__context-menu__item__text {
+  color:#4c8bf7;
+}
+.card-tabs__dots .context-menu-pipeline .context-menu__item_header,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_header {
+  border-top:1px solid var(--palette-border-primary);
+}
+.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_header:active {
+  background:var(--palette-background-primary);
+}
+.card-tabs__dots .context-menu-pipeline .context-menu__item_header:active {
+  background:var(--palette-background-primary);
+}
+.card-tabs__dots .context-menu-pipeline .context-menu__item_header:hover,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_header:hover {
+  background:var(--palette-background-primary);
+}
+.card-tabs__dots .context-menu-pipeline .context-menu__item_header .button-input__context-menu__item__text,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_header .button-input__context-menu__item__text {
+  color:#a3acae;
+}
+.card-tabs__dots .context-menu-pipeline .context-menu__item_divider,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_divider {
+  border-top:1px solid var(--palette-border-primary);
+}

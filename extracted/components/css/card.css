@@ -1,0 +1,50 @@
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.modal-payment_method__container .payment_method-left .card_number,.modal-payment_method__container .payment_method-left .cpf,.modal-payment_method__container .payment_method-left .name_on_card,.modal-payment_method__container .payment_method-left .person_name,.modal-payment_method__container .payment_method-left span.payment_en {display:block}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table .card_region__table_value {border:1px solid var(--palette-border-primary);min-width:320px;text-align:center}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table.table_region__half_td .card_region__table_value {min-width:150px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table .card_region__table_value.td_checkbox {min-width:100px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table .card_region__table_value.td_created_at {min-width:138px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table .card_region__table_value.td_phone_number {min-width:112px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table .card_region__table_value.td_user_id {min-width:110px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table .card_region__table_value.td_checkbox_log {min-width:150px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table .card_region__table_value.align_left {text-align:left}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table .card_region__table_value.creator {font-weight:700}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table th {border:1px solid var(--palette-border-primary);font-weight:700;text-align:center}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_header {color:var(--palette-text-primary);font-size:xx-large;font-weight:700}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_region_table.order_content_table .card_region__table_value {min-width:0;padding:0 5px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .card_documents_links a {font-size:18px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.calls-stats__table .content__support_card .card_region_table .card_region__table_value {border:none;min-width:200px;text-align:left}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.calls-stats__table .card_region__table_critical_value {color:#f37575}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.card_region_header {font-size:32px;font-weight:700}

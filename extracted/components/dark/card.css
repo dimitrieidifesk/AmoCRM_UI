@@ -1,0 +1,15 @@
+.content__support_card .card_region_table .card_region__table_value {
+  border:1px solid var(--palette-border-primary);
+}
+.content__support_card .card_region_table th {
+  border:1px solid var(--palette-border-primary);
+}
+.content__support_card .card_region_header {
+  color:var(--palette-text-primary);
+}
+.calls-stats__table .content__support_card .card_region_table .card_region__table_value {
+  border:none;
+}
+.calls-stats__table .card_region__table_critical_value {
+  color:#f37575;
+}

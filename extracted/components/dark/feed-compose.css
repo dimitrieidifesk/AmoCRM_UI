@@ -1,0 +1,165 @@
+.feed-compose.feed-compose_amojo-internal {
+  background:var(--palette-background-default);
+}
+.feed-compose_amojo .feed-compose__talk-id {
+  color:#58b98f;
+}
+.feed-compose_amojo .feed-amojo__button {
+  border:1px dashed #82868c;
+  color:#82868c;
+}
+.feed-compose_amojo .feed-amojo__whatsapp-templates-message {
+  color:#b4b4b4;
+}
+.feed-compose_amojo .feed-amojo__whatsapp-templates-button {
+  color:#4c8bf7;
+}
+.feed-compose_amojo .feed-amojo__whatsapp-templates-overdue {
+  color:#b4b4b4;
+}
+.feed-compose_amojo .feed-amojo__actions-shortener .control-checkbox__text {
+  color:var(--palette-text-secondary-dark);
+}
+.feed-compose_amojo .feed-amojo__actions-shortener-info__icon {
+  background-color:var(--palette-background-default);
+}
+.feed-compose_amojo .feed-amojo__actions-shortener-info__block {
+  background:var(--palette-background-default);
+  border:1px solid var(--palette-border-default);
+}
+.feed-compose_amojo .feed-amojo__actions-shortener-info__block:before {
+  border-left:9px solid transparent;
+  border-right:9px solid transparent;
+  border-top:9px solid #f5f5f5;
+}
+.feed-compose_amojo .feed-amojo__actions-shortener-info__block:after {
+  border-left:10px solid transparent;
+  border-right:10px solid transparent;
+  border-top:10px solid #ddd;
+}
+.feed-compose_amojo .feed-amojo__actions-antispam-timer {
+  color:#868b93;
+}
+.feed-compose_amojo .feed-amojo__actions-antispam-timer-time {
+  color:var(--palette-text-primary);
+}
+.feed-compose_amojo .feed-amojo__actions-emoji-icon {
+  color:var(--palette-text-secondary-dark);
+}
+.feed-compose_amojo .feed-amojo__actions-emotions-icon {
+  color:var(--palette-text-secondary-dark);
+}
+.feed-compose_amojo .feed-amojo__actions-attach {
+  color:var(--palette-text-secondary-dark);
+}
+.feed-compose_amojo .feed-amojo__actions-catalog {
+  background:none;
+  color:var(--palette-text-secondary-dark);
+}
+.feed-compose_amojo .feed-amojo__actions-catalog:hover {
+  color:var(--palette-text-primary);
+}
+.feed-compose_amojo .feed-amojo__actions-catalog svg {
+  fill:currentColor;
+}
+.feed-compose_amojo .control-contenteditable__suggestions-voice.tips-item.js-tips-item {
+  background:#ebf2ff;
+}
+.feed-compose_amojo .control-contenteditable__suggestions-voice.tips-item.js-tips-item:hover {
+  background:#a2c9fa;
+}
+.feed-compose_note .feed-note__actions-attach {
+  color:var(--palette-text-secondary-dark);
+}
+.feed-compose.feed-compose_task-new {
+  background:var(--palette-background-default);
+  border-color:#e8b539;
+}
+.feed-compose.feed-compose_task-expired {
+  background:var(--palette-background-default);
+  border-color:#e8397f;
+}
+.feed-compose.feed-compose_task-today {
+  background:var(--palette-background-default);
+  border-color:#24bc8c;
+}
+.feed-compose.feed-compose_task-future {
+  background:var(--palette-background-primary);
+}
+.feed-compose.minimized .feed-compose_mail .control--select--button {
+  background:none;
+  border:0;
+  color:#aeaeae;
+}
+.feed-compose.minimized .feed-compose_mail .compose-mail-header__title {
+  color:#aeaeae;
+}
+.feed-compose.minimized .feed-compose_mail .compose-mail-header__line {
+  border-bottom:0;
+}
+.feed-compose_mail .feed-compose__attaches {
+  background:var(--palette-background-default);
+  border-bottom:1px solid #ececec;
+  border-top:1px solid #ececec;
+}
+.feed-compose_mail .feed-compose__attaches .feed-note__joined-attach-item-remove {
+  background-color:var(--palette-background-default);
+}
+.feed-compose_mail__attach {
+  color:var(--palette-text-secondary-light);
+}
+.feed-compose_mail__content-type .control-checkbox__text {
+  color:var(--palette-text-secondary-light);
+}
+.feed-compose_mail__select .control--select--button {
+  background:transparent;
+}
+.feed-compose_mail__input {
+  background-color:transparent;
+  border:0;
+}
+.compose-sms-header__field .feed-compose_sms-phones__select {
+  color:#4c8bf7;
+}
+.feed-compose {
+  background:var(--palette-background-default);
+  background:var(--palette-background-primary);
+  border:1px solid var(--palette-border-default);
+  box-shadow:0 5px 10px 0 rgba(255,255,255,0.1);
+}
+.feed-compose .js-note.js-dnd-before:after {
+  background:var(--palette-background-default);
+  border:1px dashed #92989b;
+  color:var(--palette-text-secondary-light);
+}
+.feed-compose .js-note.js-dnd-after:after {
+  background:var(--palette-background-default);
+  border:1px dashed #313942;
+  color:var(--palette-text-primary);
+}
+.feed-compose.minimized .feed-compose__before {
+  color:var(--palette-placeholder-primary);
+}
+.feed-compose.minimized .feed-compose__before.feed-compose-delimiter {
+  border-bottom:none;
+}
+.feed-compose.voice-record.recording {
+  border:1px solid #ec5d5d;
+}
+.feed-compose.voice-record .feed-control__voice-container .feed-control__voice-timer {
+  color:#b4b4b4;
+}
+.feed-compose .feed-note__button_voice-record {
+  border:1px solid var(--palette-border-primary);
+  color:var(--palette-text-primary);
+}
+.feed-compose:not(.minimized) {
+  box-shadow:0 5px 10px 0 rgba(255,255,255,0.1);
+}
+.card-holder__feed .notes-wrapper .feed-compose:not(.minimized)+.notes-wrapper__compose-bottom:before,.thread-holder__feed .notes-wrapper .feed-compose:not(.minimized)+.notes-wrapper__compose-bottom:before {
+  border-color:transparent;
+}
+.todo-form .feed-compose {
+  border-color:var(--palette-border-default);
+  box-shadow:none;
+}

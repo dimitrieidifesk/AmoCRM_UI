@@ -1,0 +1,50 @@
+.spinner-icon {
+  border-color:#158fd2 transparent transparent #158fd2;
+}
+.button-input_blue:not(.button-input-disabled) .spinner-icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.button-input.button-input_danger-primary .spinner-icon {
+  border-left-color:var(--color-white);
+  border-top-color:var(--color-white);
+}
+.button-input_blue_outline:not(.button-input-disabled):active .spinner-icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.button-input_blue_outline:not(.button-input-disabled):hover .spinner-icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.analytics__pipeline .analytics-conversion .default-overlay .spinner-icon {
+  border-left-color:#158fd2!important;
+  border-top-color:#158fd2!important;
+}
+.r-by-activities__cell .spinner-icon {
+  border-left-color:#158fd2!important;
+  border-top-color:#158fd2!important;
+}
+#chart-loader>.spinner-icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.dashboard-theme__amo_analytics .spinner-icon {
+  border-left-color:var(--palette-action-droppable)!important;
+  border-top-color:var(--palette-action-droppable)!important;
+}
+.dashboard-color-scheme__white .spinner-icon {
+  border-left-color:var(--first-clr)!important;
+  border-top-color:var(--first-clr)!important;
+}
+.dashboard-color-scheme__black .spinner-icon {
+  border-left-color:var(--first-clr)!important;
+  border-top-color:var(--first-clr)!important;
+}
+.dp-sources__button-add_active .spinner-icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.modal-dp-item__button-add_pending .spinner-icon {
+  border-color:#fff;
+}

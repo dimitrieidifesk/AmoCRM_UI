@@ -1,0 +1,8 @@
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.personal-page-settings-item {align-items:baseline;display:flex}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.personal-page-settings-item:not(:last-child) .personal-page-settings-item__content {margin-bottom:20px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.personal-page-sms-templates__templates .personal-page-settings-item:last-child .personal-page-settings-item__content {margin-bottom:20px}

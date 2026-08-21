@@ -1,0 +1,22 @@
+.control-radio {
+  border:none;
+}
+.control-radio input[type=radio] {
+  background-color:var(--palette-background-primary);
+  border:0;
+}
+.control-radio input[type=radio]:disabled~.control-radio__helper {
+  background:transparent;
+}
+.control-radio input[type=radio]:checked~.control-radio__helper:before {
+  background:var(--palette-active-element-900);
+}
+body:not(.widget-settings-kommo) .widget-settings__choose-subscription .control-radio.icon-radio-checked .control-radio__helper {
+  border:1px solid #4077d6;
+}
+body:not(.widget-settings-kommo) .widget-settings__choose-subscription .control-radio.icon-radio-checked+.control-radio-label-text {
+  color:#4077d6;
+}
+.digital-pipeline__edit-bubble_create-and-send-from .digital-pipeline__trigger-profile-settings-container .digital-pipeline__trigger-button-form-description .control-radio input[type=radio]:checked~.control-radio__helper:before {
+  background-color:#008bfb;
+}

@@ -1,0 +1,65 @@
+.unsorted_detail__play__text {
+  color:var(--palette-text-primary);
+}
+.list__overlay:not(#sidebar_overlay),.unsorted_list__overlay:not(#sidebar_overlay) {
+  background:var(--palette-overlay-background-primary-600);
+}
+.unsorted_analytics_block {
+  background:var(--palette-background-primary);
+}
+.unsorted_analytics {
+  color:var(--palette-text-primary);
+}
+.unsorted_analytics li .progress-bar {
+  background:#cadceb;
+  color:#fff;
+}
+.unsorted_analytics .incoming .progress-bar {
+  background:linear-gradient(90deg,#b8d0e5,#cadceb);
+}
+.unsorted_analytics .moved_to_lead .progress-bar {
+  background:linear-gradient(90deg,#87c3fd,#afd7fd);
+}
+.unsorted_analytics li .progress-bar:before {
+  border-left:10px solid transparent;
+}
+.unsorted_analytics .moved_to_lead .progress-bar:before {
+  border-top:32px solid #87c3fd;
+}
+.unsorted_analytics .incoming .progress-bar:before {
+  border-top:32px solid #b8d0e5;
+}
+.unsorted_analytics li .progress-bar:nth-child(n+2):after {
+  border-bottom:32px solid #cadceb;
+  border-right:10px solid transparent;
+}
+.unsorted_analytics .percent {
+  color:var(--palette-text-primary);
+}
+.unsorted_analytics .unsorted_analytics_left .timeline_current {
+  background:linear-gradient(90deg,#99b5cd,#bacdde);
+}
+.unsorted_analytics .unsorted_analytics_left .timeline_bg {
+  background-color:#d7d7d7;
+}
+.unsorted_analytics .unsorted_analytics_left .timeline_bg:after {
+  border-top:1px dotted var(--palette-border-primary);
+}
+.unsorted_analytics_left .time_value {
+  color:var(--palette-text-primary);
+}
+.unsorted_analytics_right .progress-bar-element-info,.unsorted_analytics_right .progress-bar-element-title {
+  color:var(--palette-text-secondary-dark);
+}
+.unsorted_analytics_right .subtitle {
+  color:var(--palette-text-primary);
+}
+.unsorted_analytics.clearfix:before {
+  border-top:1px dotted #ccc;
+}
+.unsorted_analytics .unsorted_analytics_right .moved_to_lead .percent:after {
+  border-top:1px dotted #dadedf;
+}
+.unsorted_analytics-title {
+  color:var(--palette-text-primary);
+}

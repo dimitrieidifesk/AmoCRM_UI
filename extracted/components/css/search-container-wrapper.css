@@ -1,0 +1,73 @@
+/* css/67501.css */
+.aside-inbox .search-container-wrapper {border-bottom:1px solid var(--palette-border-primary);box-sizing:border-box;display:flex;flex-direction:column}
+
+/* css/67501.css */
+.aside-inbox .search-container-wrapper .search-options {align-items:center;display:flex;flex:1 1 0;flex-direction:row;height:100%;max-width:calc(100% - 50px);overflow:hidden;white-space:nowrap}
+
+/* css/67501.css */
+.aside-inbox .search-container-wrapper .search-options-wrapper {flex:1 1 0;max-width:60%;overflow:hidden}
+
+/* css/67501.css */
+.aside-inbox .search-container-wrapper .search-options-wrapper__list {display:flex;width:min-content}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  .aside-inbox .search-container-wrapper {border-right:7px solid var(--palette-scrollbar-track-background)}
+}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper {height:36px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper:not(.search-container-wrapper--scrolled) {border-bottom:unset}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .search-container {height:36px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .search-container__input {font-size:12px;line-height:16px;margin-top:0;padding-top:0}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .search-container__input::placeholder {color:var(--palette-placeholder-primary)}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .inbox-filter__overlay {top:36px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper.search-container_filter-show .svg-common--filter-inbox-small-dims {display:none}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .svg-common--filter-inbox-small-dims {margin-left:-1px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .button__filter {align-items:center}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .aside-top-search__icon {top:50%;transform:translateY(-50%)}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .aside__menu_container {align-items:center;display:flex;height:36px;margin:0;min-width:30px;padding:0}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .aside__menu_container .icon-search-cancel {margin:0}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .aside__menu_container:not(.aside__menu_container_open-filter) {display:none}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .list-top-search__options-showed {box-sizing:border-box;font-size:12px;height:24px;line-height:16px;margin:4px 2px 4px 4px;padding:0 8px 1px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .list-top-search__options-showed .options-text {margin:1px 0 0}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .list-top-search__options-showed .option-delete {margin:1px 0 0 4px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .list-top-search__options-showed #common--cross-close {height:7px;width:7px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper:not(.inbox-messaging__wrapper--global) .search-container-wrapper {border-right:none;width:calc(100% - 7px);z-index:104}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper:not(.inbox-messaging__wrapper--global) .search-container-wrapper {min-height:65px}

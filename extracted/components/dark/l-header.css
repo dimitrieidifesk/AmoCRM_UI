@@ -1,0 +1,15 @@
+.b-table__1 .l-header .title {
+  color:var(--palette-text-secondary-light);
+}
+.b-table__2 .l-header .progress {
+  background:#158fd2;
+}
+.b-table__2 .column__1 .l-header .progress {
+  background:#749e42;
+}
+.b-table__2 .column__2 .l-header .progress {
+  background:#7a5f29;
+}
+.analytics__pipeline .b-table__4 .column .l-header .title {
+  color:var(--palette-text-secondary-light);
+}

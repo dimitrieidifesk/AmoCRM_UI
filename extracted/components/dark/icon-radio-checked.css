@@ -1,0 +1,6 @@
+body:not(.widget-settings-kommo) .widget-settings__choose-subscription .control-radio.icon-radio-checked .control-radio__helper {
+  border:1px solid #4077d6;
+}
+body:not(.widget-settings-kommo) .widget-settings__choose-subscription .control-radio.icon-radio-checked+.control-radio-label-text {
+  color:#4077d6;
+}

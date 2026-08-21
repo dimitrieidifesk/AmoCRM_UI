@@ -1,0 +1,67 @@
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.dashboard_lead_status__label {border-radius:var(--border-radius-default);padding:1px 6px 2px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_wrapper__intro {margin:0 auto;min-height:100%;overflow:hidden;padding:0 30px 61px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_wrapper__intro .dashboard-top-block {align-items:center;display:flex;flex-direction:column;pointer-events:none;position:relative;transform:translateZ(0);transition:opacity .5s ease;z-index:21}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_wrapper__intro .dashboard-top-block.dashboard-top-block_hidden {opacity:0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_wrapper__intro .dashboard__title {align-items:flex-end;display:flex;font-size:40px;font-weight:700;height:100px;justify-content:center;margin-bottom:29px;overflow:hidden;position:relative;text-overflow:ellipsis;text-shadow:0 2px 3px rgba(0,0,0,.25);white-space:nowrap;z-index:2}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_wrapper__intro .dashboard__title__amma-inline {height:auto;line-height:.6;margin-bottom:46px;overflow:visible}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:portrait) {
+  .dashboard_wrapper__intro .list-top-search {width:249px}
+}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+body.dashboard #aside.aside--amma {pointer-events:none;visibility:hidden}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_contacts_plug__fade {background:hsla(0,0%,100%,.6);bottom:0;left:0;position:absolute;right:0;top:39px;z-index:1}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_contacts_plug__item__line {background:var(--palette-background-default);display:inline-block;height:3px;vertical-align:middle}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_contacts_plug__item__line.blue_line {background:#a0c8e0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+body.dashboard {min-width:1024px!important}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile__item_list .dashboard_contacts_plug__fade {background:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_widgets-input {margin-top:18px;position:relative}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_widgets-input>.icon {left:10px;position:absolute;top:8px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_widgets-input>input {padding-left:33px;width:100%}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_widgets-size-input {margin-top:10px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_widgets-size {margin-left:7px;width:30px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard_widgets-size__title:not(:first-child) {margin-left:30px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.add-widget-modal .modal-body__caption__edit .dashboard_widgets-icon-pencil2 {display:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .conversion-chart__stats,.dashboard-theme__amo_analytics .conversion-chart__stats-percent a,.dashboard-theme__amo_analytics .conversion-chart__stats-summary>a,.dashboard-theme__amo_analytics .conversion-chart__status-leads-count+div>a,.dashboard-theme__amo_analytics .conversion-chart__status-leads-count>a,.dashboard-theme__amo_analytics .conversion-chart__status-title,.dashboard-theme__amo_analytics .cubestats-toggler__item.active,.dashboard-theme__amo_analytics .cubestats-toggler__item:not(.active):hover,.dashboard-theme__amo_analytics .dashboard_wrapper__intro .dashboard__title,.dashboard-theme__amo_analytics .pie-chart__budget-title,.dashboard-theme__amo_analytics .pie-chart__column-title,.dashboard-theme__amo_analytics .pie-chart__leads-title,.dashboard-theme__amo_analytics .pie-chart__summary a,.dashboard-theme__amo_analytics .pie-chart__summary span,.dashboard-theme__amo_analytics .row-summary-data__first-line,.dashboard-theme__amo_analytics .row-summary-data__second-line,.dashboard-theme__amo_analytics .row-summary-data__second-line>a,.dashboard-theme__amo_analytics .row__percent>a,.dashboard-theme__amo_analytics .row__percent>span,.dashboard-theme__amo_analytics .status-lost-leads__text {color:var(--palette-text-primary);opacity:1;text-shadow:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .dashboard_wrapper__events__toggler {border-color:#36455a}

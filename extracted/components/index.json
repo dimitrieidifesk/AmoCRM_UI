@@ -1,0 +1,7287 @@
+[
+ {
+  "block": "control-checkbox",
+  "file": "html/control-checkbox.html",
+  "count": 10612,
+  "pages": [
+   "auth.raw",
+   "contacts-list",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/control-checkbox.css",
+  "cssRules": 93,
+  "category": "Переключатели и флаги",
+  "dark": "dark/control-checkbox.css"
+ },
+ {
+  "block": "svg-icon",
+  "file": "html/svg-icon.html",
+  "count": 807,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/svg-icon.css",
+  "cssRules": 141,
+  "category": "Иконки",
+  "dark": "dark/svg-icon.css"
+ },
+ {
+  "block": "text-input",
+  "file": "html/text-input.html",
+  "count": 430,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "stats"
+  ],
+  "css": "css/text-input.css",
+  "cssRules": 163,
+  "category": "Поля ввода",
+  "dark": "dark/text-input.css"
+ },
+ {
+  "block": "svg-common",
+  "file": "html/svg-common.html",
+  "count": 409,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/svg-common.css",
+  "cssRules": 260,
+  "category": "Иконки",
+  "dark": "dark/svg-common.css"
+ },
+ {
+  "block": "icon",
+  "file": "html/icon.html",
+  "count": 371,
+  "pages": [
+   "amo-market",
+   "auth.raw",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon.css",
+  "cssRules": 310,
+  "category": "Иконки",
+  "dark": "dark/icon.css"
+ },
+ {
+  "block": "grey",
+  "file": "html/grey.html",
+  "count": 358,
+  "pages": [
+   "auth.raw",
+   "dashboard"
+  ],
+  "css": "css/grey.css",
+  "cssRules": 3,
+  "category": "Разное",
+  "dark": "dark/grey.css"
+ },
+ {
+  "block": "h-text-overflow",
+  "file": "html/h-text-overflow.html",
+  "count": 353,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats"
+  ],
+  "css": "css/h-text-overflow.css",
+  "cssRules": 3,
+  "category": "Разное"
+ },
+ {
+  "block": "block-selectable",
+  "file": "html/block-selectable.html",
+  "count": 337,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/block-selectable.css",
+  "cssRules": 8,
+  "category": "Выбор и списки значений"
+ },
+ {
+  "block": "svg-digital",
+  "file": "html/svg-digital.html",
+  "count": 247,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-pipeline"
+  ],
+  "css": "css/svg-digital.css",
+  "cssRules": 196,
+  "category": "Иконки",
+  "dark": "dark/svg-digital.css"
+ },
+ {
+  "block": "ui-sortable-handle",
+  "file": "html/ui-sortable-handle.html",
+  "count": 216,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-pipeline",
+   "tasks"
+  ],
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "list-row",
+  "file": "html/list-row.html",
+  "count": 186,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "leads-list",
+   "settings",
+   "settings-users"
+  ],
+  "css": "css/list-row.css",
+  "cssRules": 113,
+  "category": "Таблицы и списки",
+  "dark": "dark/list-row.css"
+ },
+ {
+  "block": "icon-v-dots",
+  "file": "html/icon-v-dots.html",
+  "count": 176,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/icon-v-dots.css",
+  "cssRules": 3,
+  "category": "Иконки"
+ },
+ {
+  "block": "button-input",
+  "file": "html/button-input.html",
+  "count": 140,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/button-input.css",
+  "cssRules": 307,
+  "category": "Кнопки",
+  "dark": "dark/button-input.css"
+ },
+ {
+  "block": "custom-scroll",
+  "file": "html/custom-scroll.html",
+  "count": 89,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/custom-scroll.css",
+  "cssRules": 26,
+  "category": "Разное",
+  "dark": "dark/custom-scroll.css"
+ },
+ {
+  "block": "pipeline",
+  "file": "html/pipeline.html",
+  "count": 80,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-pipeline",
+   "tasks"
+  ],
+  "css": "css/pipeline.css",
+  "cssRules": 369,
+  "category": "Воронка и статусы",
+  "dark": "dark/pipeline.css"
+ },
+ {
+  "block": "button-input-inner",
+  "file": "html/button-input-inner.html",
+  "count": 76,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/button-input-inner.css",
+  "cssRules": 33,
+  "category": "Кнопки",
+  "dark": "dark/button-input-inner.css"
+ },
+ {
+  "block": "icon-checkbox",
+  "file": "html/icon-checkbox.html",
+  "count": 72,
+  "pages": [
+   "auth.raw",
+   "contacts-list",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-checkbox.css",
+  "cssRules": 2,
+  "category": "Переключатели и флаги",
+  "dark": "dark/icon-checkbox.css"
+ },
+ {
+  "block": "control",
+  "file": "html/control.html",
+  "count": 71,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "stats"
+  ],
+  "css": "css/control.css",
+  "cssRules": 580,
+  "category": "Разное",
+  "dark": "dark/control.css"
+ },
+ {
+  "block": "checkboxes",
+  "file": "html/checkboxes.html",
+  "count": 71,
+  "pages": [
+   "contacts-list",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/checkboxes.css",
+  "cssRules": 197,
+  "category": "Переключатели и флаги",
+  "dark": "dark/checkboxes.css"
+ },
+ {
+  "block": "icon-v-ico-2",
+  "file": "html/icon-v-ico-2.html",
+  "count": 71,
+  "pages": [
+   "contacts-list",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-v-ico-2.css",
+  "cssRules": 2,
+  "category": "Иконки"
+ },
+ {
+  "block": "h-abs-position-center",
+  "file": "html/h-abs-position-center.html",
+  "count": 70,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/h-abs-position-center.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "tips-item",
+  "file": "html/tips-item.html",
+  "count": 69,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/tips-item.css",
+  "cssRules": 55,
+  "category": "Подсказки и уведомления",
+  "dark": "dark/tips-item.css"
+ },
+ {
+  "block": "notification-inner",
+  "file": "html/notification-inner.html",
+  "count": 68,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/notification-inner.css",
+  "cssRules": 22,
+  "category": "Подсказки и уведомления",
+  "dark": "dark/notification-inner.css"
+ },
+ {
+  "block": "icon-inline",
+  "file": "html/icon-inline.html",
+  "count": 66,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-inline.css",
+  "cssRules": 5,
+  "category": "Иконки"
+ },
+ {
+  "block": "feed-note-wrapper",
+  "file": "html/feed-note-wrapper.html",
+  "count": 61,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/feed-note-wrapper.css",
+  "cssRules": 472,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-wrapper.css"
+ },
+ {
+  "block": "n-avatar",
+  "file": "html/n-avatar.html",
+  "count": 59,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/n-avatar.css",
+  "cssRules": 14,
+  "category": "Аватары и пользователи",
+  "dark": "dark/n-avatar.css"
+ },
+ {
+  "block": "spinner-icon",
+  "file": "html/spinner-icon.html",
+  "count": 58,
+  "pages": [
+   "amo-market",
+   "auth.raw",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/spinner-icon.css",
+  "cssRules": 53,
+  "category": "Загрузка и прогресс",
+  "dark": "dark/spinner-icon.css"
+ },
+ {
+  "block": "icon-pencil",
+  "file": "html/icon-pencil.html",
+  "count": 56,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/icon-pencil.css",
+  "cssRules": 5,
+  "category": "Иконки",
+  "dark": "dark/icon-pencil.css"
+ },
+ {
+  "block": "svg-card-calendar-dims",
+  "file": "html/svg-card-calendar-dims.html",
+  "count": 56,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/svg-card-calendar-dims.css",
+  "cssRules": 4,
+  "category": "Карточки и виджеты",
+  "dark": "dark/svg-card-calendar-dims.css"
+ },
+ {
+  "block": "svg-leads",
+  "file": "html/svg-leads.html",
+  "count": 56,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/svg-leads.css",
+  "cssRules": 16,
+  "category": "Иконки"
+ },
+ {
+  "block": "ui-title",
+  "file": "html/ui-title.html",
+  "count": 55,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/ui-title.css",
+  "cssRules": 15,
+  "category": "Разное",
+  "dark": "dark/ui-title.css"
+ },
+ {
+  "block": "tips-icon-container",
+  "file": "html/tips-icon-container.html",
+  "count": 51,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/tips-icon-container.css",
+  "cssRules": 5,
+  "category": "Подсказки и уведомления"
+ },
+ {
+  "block": "tips-icon",
+  "file": "html/tips-icon.html",
+  "count": 51,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/tips-icon.css",
+  "cssRules": 9,
+  "category": "Подсказки и уведомления"
+ },
+ {
+  "block": "list-row-plug",
+  "file": "html/list-row-plug.html",
+  "count": 51,
+  "pages": [
+   "dashboard"
+  ],
+  "category": "Таблицы и списки"
+ },
+ {
+  "block": "black",
+  "file": "html/black.html",
+  "count": 50,
+  "pages": [
+   "contacts-list"
+  ],
+  "css": "css/black.css",
+  "cssRules": 5,
+  "category": "Разное",
+  "dark": "dark/black.css"
+ },
+ {
+  "block": "field-show-data-actions",
+  "file": "html/field-show-data-actions.html",
+  "count": 50,
+  "pages": [
+   "contacts-list"
+  ],
+  "css": "css/field-show-data-actions.css",
+  "cssRules": 1,
+  "category": "Поля ввода"
+ },
+ {
+  "block": "svg-controls",
+  "file": "html/svg-controls.html",
+  "count": 49,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/svg-controls.css",
+  "cssRules": 77,
+  "category": "Иконки",
+  "dark": "dark/svg-controls.css"
+ },
+ {
+  "block": "grid-item",
+  "file": "html/grid-item.html",
+  "count": 48,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/grid-item.css",
+  "cssRules": 27,
+  "category": "Таблицы и списки",
+  "dark": "dark/grid-item.css"
+ },
+ {
+  "block": "js",
+  "file": "html/js.html",
+  "count": 45,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/js.css",
+  "cssRules": 2,
+  "category": "Разное",
+  "dark": "dark/js.css"
+ },
+ {
+  "block": "icon-accept-green",
+  "file": "html/icon-accept-green.html",
+  "count": 44,
+  "pages": [
+   "contacts-list",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/icon-accept-green.css",
+  "cssRules": 2,
+  "category": "Иконки"
+ },
+ {
+  "block": "k-active",
+  "file": "html/k-active.html",
+  "count": 42,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-active.css",
+  "cssRules": 31,
+  "category": "Разное",
+  "dark": "dark/k-active.css"
+ },
+ {
+  "block": "custom",
+  "file": "html/custom.html",
+  "count": 40,
+  "pages": [
+   "auth.raw",
+   "contacts-list",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/custom.css",
+  "cssRules": 31,
+  "category": "Разное",
+  "dark": "dark/custom.css"
+ },
+ {
+  "block": "h-hidden",
+  "file": "html/h-hidden.html",
+  "count": 37,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/h-hidden.css",
+  "cssRules": 2,
+  "category": "Разное"
+ },
+ {
+  "block": "pipeline-select",
+  "file": "html/pipeline-select.html",
+  "count": 36,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "tasks"
+  ],
+  "css": "css/pipeline-select.css",
+  "cssRules": 64,
+  "category": "Выбор и списки значений",
+  "dark": "dark/pipeline-select.css"
+ },
+ {
+  "block": "cell-head",
+  "file": "html/cell-head.html",
+  "count": 36,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "leads-list",
+   "settings",
+   "settings-users"
+  ],
+  "css": "css/cell-head.css",
+  "cssRules": 46,
+  "category": "Таблицы и списки",
+  "dark": "dark/cell-head.css"
+ },
+ {
+  "block": "ui-draggable-handle",
+  "file": "html/ui-draggable-handle.html",
+  "count": 33,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "button-input-wrapper",
+  "file": "html/button-input-wrapper.html",
+  "count": 31,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/button-input-wrapper.css",
+  "cssRules": 3,
+  "category": "Кнопки"
+ },
+ {
+  "block": "button-input-with-menu",
+  "file": "html/button-input-with-menu.html",
+  "count": 31,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/button-input-with-menu.css",
+  "cssRules": 15,
+  "category": "Кнопки",
+  "dark": "dark/button-input-with-menu.css"
+ },
+ {
+  "block": "date",
+  "file": "html/date.html",
+  "count": 31,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/date.css",
+  "cssRules": 197,
+  "category": "Задачи и календарь",
+  "dark": "dark/date.css"
+ },
+ {
+  "block": "k-in-month",
+  "file": "html/k-in-month.html",
+  "count": 31,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-in-month.css",
+  "cssRules": 11,
+  "category": "Разное",
+  "dark": "dark/k-in-month.css"
+ },
+ {
+  "block": "inbox-holder",
+  "file": "html/inbox-holder.html",
+  "count": 30,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/inbox-holder.css",
+  "cssRules": 54,
+  "category": "Карточки и виджеты",
+  "dark": "dark/inbox-holder.css"
+ },
+ {
+  "block": "acdcls-2",
+  "file": "html/acdcls-2.html",
+  "count": 30,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "feed-note-fixer",
+  "file": "html/feed-note-fixer.html",
+  "count": 30,
+  "pages": [
+   "contact-detail",
+   "lead-detail"
+  ],
+  "css": "css/feed-note-fixer.css",
+  "cssRules": 14,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-fixer.css"
+ },
+ {
+  "block": "feed-note",
+  "file": "html/feed-note.html",
+  "count": 30,
+  "pages": [
+   "contact-detail",
+   "lead-detail"
+  ],
+  "css": "css/feed-note.css",
+  "cssRules": 333,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note.css"
+ },
+ {
+  "block": "ui-draggable",
+  "file": "html/ui-draggable.html",
+  "count": 29,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "",
+  "file": "html/.html",
+  "count": 28,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/.css",
+  "cssRules": 329,
+  "category": "Разное",
+  "dark": "dark/.css"
+ },
+ {
+  "block": "multisuggest",
+  "file": "html/multisuggest.html",
+  "count": 26,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/multisuggest.css",
+  "cssRules": 43,
+  "category": "Выбор и списки значений",
+  "dark": "dark/multisuggest.css"
+ },
+ {
+  "block": "search-options",
+  "file": "html/search-options.html",
+  "count": 25,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/search-options.css",
+  "cssRules": 8,
+  "category": "Фильтры и поиск",
+  "dark": "dark/search-options.css"
+ },
+ {
+  "block": "search-options-wrapper",
+  "file": "html/search-options-wrapper.html",
+  "count": 25,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/search-options-wrapper.css",
+  "cssRules": 2,
+  "category": "Фильтры и поиск"
+ },
+ {
+  "block": "tips",
+  "file": "html/tips.html",
+  "count": 24,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/tips.css",
+  "cssRules": 29,
+  "category": "Подсказки и уведомления",
+  "dark": "dark/tips.css"
+ },
+ {
+  "block": "feed-note-system-common",
+  "file": "html/feed-note-system-common.html",
+  "count": 24,
+  "pages": [
+   "contact-detail",
+   "lead-detail"
+  ],
+  "category": "Лента, чат, письма"
+ },
+ {
+  "block": "ui-resizable",
+  "file": "html/ui-resizable.html",
+  "count": 24,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "settings",
+   "settings-pipeline",
+   "settings-users"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "ui-resizable-handle",
+  "file": "html/ui-resizable-handle.html",
+  "count": 24,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "settings",
+   "settings-pipeline",
+   "settings-users"
+  ],
+  "css": "css/ui-resizable-handle.css",
+  "cssRules": 3,
+  "category": "Разное"
+ },
+ {
+  "block": "ui-resizable-e",
+  "file": "html/ui-resizable-e.html",
+  "count": 24,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "settings",
+   "settings-pipeline",
+   "settings-users"
+  ],
+  "css": "css/ui-resizable-e.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "ui-sortable",
+  "file": "html/ui-sortable.html",
+  "count": 24,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-pipeline",
+   "tasks"
+  ],
+  "css": "css/ui-sortable.css",
+  "cssRules": 4,
+  "category": "Меню и навигация",
+  "dark": "dark/ui-sortable.css"
+ },
+ {
+  "block": "crm-ui-kit-theme-z-UP3",
+  "file": "html/crm-ui-kit-theme-z-UP3.html",
+  "count": 22,
+  "pages": [
+   "amo-market"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "info",
+  "file": "html/info.html",
+  "count": 22,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/info.css",
+  "cssRules": 12,
+  "category": "Разное",
+  "dark": "dark/info.css"
+ },
+ {
+  "block": "button-cancel",
+  "file": "html/button-cancel.html",
+  "count": 22,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/button-cancel.css",
+  "cssRules": 32,
+  "category": "Кнопки",
+  "dark": "dark/button-cancel.css"
+ },
+ {
+  "block": "users",
+  "file": "html/users.html",
+  "count": 22,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/users.css",
+  "cssRules": 52,
+  "category": "Аватары и пользователи",
+  "dark": "dark/users.css"
+ },
+ {
+  "block": "range",
+  "file": "html/range.html",
+  "count": 22,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/range.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "navigate-link-nodecor",
+  "file": "html/navigate-link-nodecor.html",
+  "count": 22,
+  "pages": [
+   "settings",
+   "settings-users",
+   "stats"
+  ],
+  "css": "css/navigate-link-nodecor.css",
+  "cssRules": 1,
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "tips-svg-icon",
+  "file": "html/tips-svg-icon.html",
+  "count": 21,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/tips-svg-icon.css",
+  "cssRules": 2,
+  "category": "Подсказки и уведомления"
+ },
+ {
+  "block": "control-price",
+  "file": "html/control-price.html",
+  "count": 20,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats"
+  ],
+  "css": "css/control-price.css",
+  "cssRules": 9,
+  "category": "Разное",
+  "dark": "dark/control-price.css"
+ },
+ {
+  "block": "control-wrapper",
+  "file": "html/control-wrapper.html",
+  "count": 20,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/control-wrapper.css",
+  "cssRules": 8,
+  "category": "Разное",
+  "dark": "dark/control-wrapper.css"
+ },
+ {
+  "block": "aside",
+  "file": "html/aside.html",
+  "count": 19,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/aside.css",
+  "cssRules": 48,
+  "category": "Меню и навигация",
+  "dark": "dark/aside.css"
+ },
+ {
+  "block": "button-input-disabled",
+  "file": "html/button-input-disabled.html",
+  "count": 19,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/button-input-disabled.css",
+  "cssRules": 41,
+  "category": "Кнопки",
+  "dark": "dark/button-input-disabled.css"
+ },
+ {
+  "block": "date-filter-in-search",
+  "file": "html/date-filter-in-search.html",
+  "count": 19,
+  "pages": [
+   "contacts-list",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "tasks"
+  ],
+  "category": "Фильтры и поиск"
+ },
+ {
+  "block": "item",
+  "file": "html/item.html",
+  "count": 19,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/item.css",
+  "cssRules": 34,
+  "category": "Разное",
+  "dark": "dark/item.css"
+ },
+ {
+  "block": "search-more",
+  "file": "html/search-more.html",
+  "count": 18,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/search-more.css",
+  "cssRules": 11,
+  "category": "Фильтры и поиск",
+  "dark": "dark/search-more.css"
+ },
+ {
+  "block": "svg-notes",
+  "file": "html/svg-notes.html",
+  "count": 18,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/svg-notes.css",
+  "cssRules": 29,
+  "category": "Лента, чат, письма"
+ },
+ {
+  "block": "hs-wrapper",
+  "file": "html/hs-wrapper.html",
+  "count": 18,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/hs-wrapper.css",
+  "cssRules": 19,
+  "category": "Разное",
+  "dark": "dark/hs-wrapper.css"
+ },
+ {
+  "block": "title",
+  "file": "html/title.html",
+  "count": 18,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/title.css",
+  "cssRules": 21,
+  "category": "Разное",
+  "dark": "dark/title.css"
+ },
+ {
+  "block": "l-half",
+  "file": "html/l-half.html",
+  "count": 18,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/l-half.css",
+  "cssRules": 4,
+  "category": "Разное",
+  "dark": "dark/l-half.css"
+ },
+ {
+  "block": "dd1520ae",
+  "file": "html/dd1520ae.html",
+  "count": 17,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/dd1520ae.css",
+  "cssRules": 6,
+  "category": "Разное",
+  "dark": "dark/dd1520ae.css"
+ },
+ {
+  "block": "button-input-more-inner",
+  "file": "html/button-input-more-inner.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/button-input-more-inner.css",
+  "cssRules": 18,
+  "category": "Кнопки",
+  "dark": "dark/button-input-more-inner.css"
+ },
+ {
+  "block": "inbox-wrapper",
+  "file": "html/inbox-wrapper.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/inbox-wrapper.css",
+  "cssRules": 6,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "inbox-direct-chat-container",
+  "file": "html/inbox-direct-chat-container.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/inbox-direct-chat-container.css",
+  "cssRules": 1,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "aside-inbox",
+  "file": "html/aside-inbox.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/aside-inbox.css",
+  "cssRules": 41,
+  "category": "Меню и навигация",
+  "dark": "dark/aside-inbox.css"
+ },
+ {
+  "block": "search-container-wrapper",
+  "file": "html/search-container-wrapper.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/search-container-wrapper.css",
+  "cssRules": 24,
+  "category": "Фильтры и поиск",
+  "dark": "dark/search-container-wrapper.css"
+ },
+ {
+  "block": "inbox-list",
+  "file": "html/inbox-list.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/inbox-list.css",
+  "cssRules": 9,
+  "category": "Карточки и виджеты",
+  "dark": "dark/inbox-list.css"
+ },
+ {
+  "block": "button-scroll",
+  "file": "html/button-scroll.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/button-scroll.css",
+  "cssRules": 5,
+  "category": "Кнопки",
+  "dark": "dark/button-scroll.css"
+ },
+ {
+  "block": "search-container",
+  "file": "html/search-container.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/search-container.css",
+  "cssRules": 28,
+  "category": "Фильтры и поиск",
+  "dark": "dark/search-container.css"
+ },
+ {
+  "block": "aside-clear-button",
+  "file": "html/aside-clear-button.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/aside-clear-button.css",
+  "cssRules": 3,
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "counter-container",
+  "file": "html/counter-container.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/counter-container.css",
+  "cssRules": 2,
+  "category": "Подсказки и уведомления"
+ },
+ {
+  "block": "icon-search-cancel",
+  "file": "html/icon-search-cancel.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-search-cancel.css",
+  "cssRules": 4,
+  "category": "Фильтры и поиск"
+ },
+ {
+  "block": "default-overlay",
+  "file": "html/default-overlay.html",
+  "count": 16,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/default-overlay.css",
+  "cssRules": 20,
+  "category": "Модальные окна",
+  "dark": "dark/default-overlay.css"
+ },
+ {
+  "block": "card",
+  "file": "html/card.html",
+  "count": 16,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/card.css",
+  "cssRules": 17,
+  "category": "Карточки и виджеты",
+  "dark": "dark/card.css"
+ },
+ {
+  "block": "short",
+  "file": "html/short.html",
+  "count": 16,
+  "pages": [
+   "dashboard"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "windows",
+  "file": "html/windows.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/windows.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "flexbox",
+  "file": "html/flexbox.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "flexboxlegacy",
+  "file": "html/flexboxlegacy.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "canvas",
+  "file": "html/canvas.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "canvastext",
+  "file": "html/canvastext.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "webgl",
+  "file": "html/webgl.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "geolocation",
+  "file": "html/geolocation.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "postmessage",
+  "file": "html/postmessage.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Лента, чат, письма"
+ },
+ {
+  "block": "no-websqldatabase",
+  "file": "html/no-websqldatabase.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "indexeddb",
+  "file": "html/indexeddb.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "hashchange",
+  "file": "html/hashchange.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "history",
+  "file": "html/history.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "draganddrop",
+  "file": "html/draganddrop.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "websockets",
+  "file": "html/websockets.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "rgba",
+  "file": "html/rgba.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "hsla",
+  "file": "html/hsla.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "multiplebgs",
+  "file": "html/multiplebgs.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Подсказки и уведомления"
+ },
+ {
+  "block": "backgroundsize",
+  "file": "html/backgroundsize.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "borderimage",
+  "file": "html/borderimage.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "borderradius",
+  "file": "html/borderradius.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "boxshadow",
+  "file": "html/boxshadow.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "textshadow",
+  "file": "html/textshadow.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "opacity",
+  "file": "html/opacity.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "cssanimations",
+  "file": "html/cssanimations.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "csscolumns",
+  "file": "html/csscolumns.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "cssgradients",
+  "file": "html/cssgradients.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "cssreflections",
+  "file": "html/cssreflections.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "csstransforms",
+  "file": "html/csstransforms.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "csstransforms3d",
+  "file": "html/csstransforms3d.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "csstransitions",
+  "file": "html/csstransitions.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "fontface",
+  "file": "html/fontface.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "generatedcontent",
+  "file": "html/generatedcontent.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "video",
+  "file": "html/video.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "audio",
+  "file": "html/audio.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/audio.css",
+  "cssRules": 7,
+  "category": "Разное"
+ },
+ {
+  "block": "localstorage",
+  "file": "html/localstorage.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "sessionstorage",
+  "file": "html/sessionstorage.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "webworkers",
+  "file": "html/webworkers.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "no-applicationcache",
+  "file": "html/no-applicationcache.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "svg",
+  "file": "html/svg.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Иконки"
+ },
+ {
+  "block": "inlinesvg",
+  "file": "html/inlinesvg.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "smil",
+  "file": "html/smil.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "svgclippaths",
+  "file": "html/svgclippaths.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Иконки"
+ },
+ {
+  "block": "h-widgets-closed",
+  "file": "html/h-widgets-closed.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/h-widgets-closed.css",
+  "cssRules": 6,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "chrome",
+  "file": "html/chrome.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/chrome.css",
+  "cssRules": 5,
+  "category": "Разное"
+ },
+ {
+  "block": "devicePixelRatio-1",
+  "file": "html/devicePixelRatio-1.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "scrollbar-width-15",
+  "file": "html/scrollbar-width-15.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "left-menu",
+  "file": "html/left-menu.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/left-menu.css",
+  "cssRules": 12,
+  "category": "Меню и навигация",
+  "dark": "dark/left-menu.css"
+ },
+ {
+  "block": "left-menu-fake",
+  "file": "html/left-menu-fake.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/left-menu-fake.css",
+  "cssRules": 5,
+  "category": "Меню и навигация",
+  "dark": "dark/left-menu-fake.css"
+ },
+ {
+  "block": "card-holder",
+  "file": "html/card-holder.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/card-holder.css",
+  "cssRules": 53,
+  "category": "Карточки и виджеты",
+  "dark": "dark/card-holder.css"
+ },
+ {
+  "block": "card-widgets",
+  "file": "html/card-widgets.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/card-widgets.css",
+  "cssRules": 25,
+  "category": "Карточки и виджеты",
+  "dark": "dark/card-widgets.css"
+ },
+ {
+  "block": "card-widgets-on-off-top",
+  "file": "html/card-widgets-on-off-top.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/card-widgets-on-off-top.css",
+  "cssRules": 3,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "icon-widgets-toggle-state",
+  "file": "html/icon-widgets-toggle-state.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-widgets-toggle-state.css",
+  "cssRules": 3,
+  "category": "Переключатели и флаги",
+  "dark": "dark/icon-widgets-toggle-state.css"
+ },
+ {
+  "block": "add-widget-icon",
+  "file": "html/add-widget-icon.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/add-widget-icon.css",
+  "cssRules": 2,
+  "category": "Карточки и виджеты",
+  "dark": "dark/add-widget-icon.css"
+ },
+ {
+  "block": "offline-notifier",
+  "file": "html/offline-notifier.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/offline-notifier.css",
+  "cssRules": 6,
+  "category": "Разное",
+  "dark": "dark/offline-notifier.css"
+ },
+ {
+  "block": "popup-inbox",
+  "file": "html/popup-inbox.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/popup-inbox.css",
+  "cssRules": 15,
+  "category": "Модальные окна",
+  "dark": "dark/popup-inbox.css"
+ },
+ {
+  "block": "left-menu-overlay",
+  "file": "html/left-menu-overlay.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Модальные окна"
+ },
+ {
+  "block": "icon-notifications-bell",
+  "file": "html/icon-notifications-bell.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-notifications-bell.css",
+  "cssRules": 3,
+  "category": "Подсказки и уведомления",
+  "dark": "dark/icon-notifications-bell.css"
+ },
+ {
+  "block": "inbox-counter",
+  "file": "html/inbox-counter.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/inbox-counter.css",
+  "cssRules": 2,
+  "category": "Карточки и виджеты",
+  "dark": "dark/inbox-counter.css"
+ },
+ {
+  "block": "icon-settings",
+  "file": "html/icon-settings.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-settings.css",
+  "cssRules": 6,
+  "category": "Иконки",
+  "dark": "dark/icon-settings.css"
+ },
+ {
+  "block": "icon-amo-market",
+  "file": "html/icon-amo-market.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-amo-market.css",
+  "cssRules": 6,
+  "category": "Иконки",
+  "dark": "dark/icon-amo-market.css"
+ },
+ {
+  "block": "icon-stats",
+  "file": "html/icon-stats.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-stats.css",
+  "cssRules": 6,
+  "category": "Иконки",
+  "dark": "dark/icon-stats.css"
+ },
+ {
+  "block": "icon-mail3",
+  "file": "html/icon-mail3.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-mail3.css",
+  "cssRules": 4,
+  "category": "Лента, чат, письма",
+  "dark": "dark/icon-mail3.css"
+ },
+ {
+  "block": "icon-catalogs",
+  "file": "html/icon-catalogs.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-catalogs.css",
+  "cssRules": 4,
+  "category": "Иконки",
+  "dark": "dark/icon-catalogs.css"
+ },
+ {
+  "block": "icon-agents-and-bots",
+  "file": "html/icon-agents-and-bots.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-agents-and-bots.css",
+  "cssRules": 4,
+  "category": "Иконки",
+  "dark": "dark/icon-agents-and-bots.css"
+ },
+ {
+  "block": "icon-calendar2",
+  "file": "html/icon-calendar2.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-calendar2.css",
+  "cssRules": 5,
+  "category": "Задачи и календарь",
+  "dark": "dark/icon-calendar2.css"
+ },
+ {
+  "block": "icon-customers",
+  "file": "html/icon-customers.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-customers.css",
+  "cssRules": 4,
+  "category": "Иконки",
+  "dark": "dark/icon-customers.css"
+ },
+ {
+  "block": "icon-notifications",
+  "file": "html/icon-notifications.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-notifications.css",
+  "cssRules": 4,
+  "category": "Подсказки и уведомления",
+  "dark": "dark/icon-notifications.css"
+ },
+ {
+  "block": "icon-leads",
+  "file": "html/icon-leads.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-leads.css",
+  "cssRules": 4,
+  "category": "Иконки",
+  "dark": "dark/icon-leads.css"
+ },
+ {
+  "block": "icon-dash",
+  "file": "html/icon-dash.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-dash.css",
+  "cssRules": 3,
+  "category": "Иконки",
+  "dark": "dark/icon-dash.css"
+ },
+ {
+  "block": "icon-off",
+  "file": "html/icon-off.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-off.css",
+  "cssRules": 2,
+  "category": "Иконки"
+ },
+ {
+  "block": "icon-pencil2",
+  "file": "html/icon-pencil2.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/icon-pencil2.css",
+  "cssRules": 2,
+  "category": "Иконки"
+ },
+ {
+  "block": "project",
+  "file": "html/project.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/project.css",
+  "cssRules": 14,
+  "category": "Разное",
+  "dark": "dark/project.css"
+ },
+ {
+  "block": "plug-users",
+  "file": "html/plug-users.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Аватары и пользователи"
+ },
+ {
+  "block": "achcls-1",
+  "file": "html/achcls-1.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "acdcls-6",
+  "file": "html/acdcls-6.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "acdcls-3",
+  "file": "html/acdcls-3.html",
+  "count": 15,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "feed-note-wrapper-lead",
+  "file": "html/feed-note-wrapper-lead.html",
+  "count": 15,
+  "pages": [
+   "contact-detail",
+   "lead-detail"
+  ],
+  "css": "css/feed-note-wrapper-lead.css",
+  "cssRules": 7,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-wrapper-lead.css"
+ },
+ {
+  "block": "clearfix",
+  "file": "html/clearfix.html",
+  "count": 15,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/clearfix.css",
+  "cssRules": 5,
+  "category": "Разное",
+  "dark": "dark/clearfix.css"
+ },
+ {
+  "block": "card-cf-actions-tip",
+  "file": "html/card-cf-actions-tip.html",
+  "count": 15,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/card-cf-actions-tip.css",
+  "cssRules": 1,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "pipeline-select-wrapper",
+  "file": "html/pipeline-select-wrapper.html",
+  "count": 14,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "tasks"
+  ],
+  "css": "css/pipeline-select-wrapper.css",
+  "cssRules": 72,
+  "category": "Выбор и списки значений",
+  "dark": "dark/pipeline-select-wrapper.css"
+ },
+ {
+  "block": "control-toggler",
+  "file": "html/control-toggler.html",
+  "count": 14,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/control-toggler.css",
+  "cssRules": 14,
+  "category": "Переключатели и флаги",
+  "dark": "dark/control-toggler.css"
+ },
+ {
+  "block": "svg-tasks",
+  "file": "html/svg-tasks.html",
+  "count": 14,
+  "pages": [
+   "tasks"
+  ],
+  "css": "css/svg-tasks.css",
+  "cssRules": 79,
+  "category": "Задачи и календарь"
+ },
+ {
+  "block": "stopped",
+  "file": "html/stopped.html",
+  "count": 13,
+  "pages": [
+   "amo-market",
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-pipeline",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/stopped.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "button-input-more",
+  "file": "html/button-input-more.html",
+  "count": 13,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/button-input-more.css",
+  "cssRules": 22,
+  "category": "Кнопки",
+  "dark": "dark/button-input-more.css"
+ },
+ {
+  "block": "column",
+  "file": "html/column.html",
+  "count": 13,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "leads-list",
+   "stats"
+  ],
+  "css": "css/column.css",
+  "cssRules": 47,
+  "category": "Разное",
+  "dark": "dark/column.css"
+ },
+ {
+  "block": "filter-search",
+  "file": "html/filter-search.html",
+  "count": 13,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/filter-search.css",
+  "cssRules": 37,
+  "category": "Фильтры и поиск",
+  "dark": "dark/filter-search.css"
+ },
+ {
+  "block": "first",
+  "file": "html/first.html",
+  "count": 13,
+  "pages": [
+   "contacts-list",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/first.css",
+  "cssRules": 8,
+  "category": "Разное",
+  "dark": "dark/first.css"
+ },
+ {
+  "block": "personal-page-settings-item",
+  "file": "html/personal-page-settings-item.html",
+  "count": 13,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/personal-page-settings-item.css",
+  "cssRules": 3,
+  "category": "Аватары и пользователи"
+ },
+ {
+  "block": "icon-mail-dark",
+  "file": "html/icon-mail-dark.html",
+  "count": 12,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/icon-mail-dark.css",
+  "cssRules": 1,
+  "category": "Лента, чат, письма"
+ },
+ {
+  "block": "ui-droppable",
+  "file": "html/ui-droppable.html",
+  "count": 12,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-pipeline",
+   "tasks"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "subtitle",
+  "file": "html/subtitle.html",
+  "count": 12,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/subtitle.css",
+  "cssRules": 4,
+  "category": "Разное",
+  "dark": "dark/subtitle.css"
+ },
+ {
+  "block": "list-top-search",
+  "file": "html/list-top-search.html",
+  "count": 11,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/list-top-search.css",
+  "cssRules": 33,
+  "category": "Таблицы и списки",
+  "dark": "dark/list-top-search.css"
+ },
+ {
+  "block": "k-out-of-month",
+  "file": "html/k-out-of-month.html",
+  "count": 11,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-out-of-month.css",
+  "cssRules": 3,
+  "category": "Разное",
+  "dark": "dark/k-out-of-month.css"
+ },
+ {
+  "block": "control-radio",
+  "file": "html/control-radio.html",
+  "count": 11,
+  "pages": [
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline"
+  ],
+  "css": "css/control-radio.css",
+  "cssRules": 23,
+  "category": "Переключатели и флаги",
+  "dark": "dark/control-radio.css"
+ },
+ {
+  "block": "control-radio-label-text",
+  "file": "html/control-radio-label-text.html",
+  "count": 11,
+  "pages": [
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline"
+  ],
+  "css": "css/control-radio-label-text.css",
+  "cssRules": 22,
+  "category": "Переключатели и флаги",
+  "dark": "dark/control-radio-label-text.css"
+ },
+ {
+  "block": "l-inner",
+  "file": "html/l-inner.html",
+  "count": 11,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/l-inner.css",
+  "cssRules": 7,
+  "category": "Разное",
+  "dark": "dark/l-inner.css"
+ },
+ {
+  "block": "percent",
+  "file": "html/percent.html",
+  "count": 11,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/percent.css",
+  "cssRules": 7,
+  "category": "Разное",
+  "dark": "dark/percent.css"
+ },
+ {
+  "block": "list-top-search-responsive",
+  "file": "html/list-top-search-responsive.html",
+  "count": 10,
+  "pages": [
+   "contact-detail",
+   "contacts-list",
+   "dashboard",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/list-top-search-responsive.css",
+  "cssRules": 24,
+  "category": "Таблицы и списки"
+ },
+ {
+  "block": "pagination-link",
+  "file": "html/pagination-link.html",
+  "count": 10,
+  "pages": [
+   "contacts-list",
+   "leads-list"
+  ],
+  "css": "css/pagination-link.css",
+  "cssRules": 5,
+  "category": "Меню и навигация",
+  "dark": "dark/pagination-link.css"
+ },
+ {
+  "block": "military",
+  "file": "html/military.html",
+  "count": 10,
+  "pages": [
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats"
+  ],
+  "css": "css/military.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "switcher",
+  "file": "html/switcher.html",
+  "count": 10,
+  "pages": [
+   "settings",
+   "settings-pipeline"
+  ],
+  "css": "css/switcher.css",
+  "cssRules": 150,
+  "category": "Переключатели и флаги",
+  "dark": "dark/switcher.css"
+ },
+ {
+  "block": "company",
+  "file": "html/company.html",
+  "count": 9,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "search-results",
+  "file": "html/search-results.html",
+  "count": 9,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "imbox",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/search-results.css",
+  "cssRules": 28,
+  "category": "Фильтры и поиск",
+  "dark": "dark/search-results.css"
+ },
+ {
+  "block": "dashboard-main-bg",
+  "file": "html/dashboard-main-bg.html",
+  "count": 9,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-main-bg.css",
+  "cssRules": 7,
+  "category": "Разное",
+  "dark": "dark/dashboard-main-bg.css"
+ },
+ {
+  "block": "draggable",
+  "file": "html/draggable.html",
+  "count": 9,
+  "pages": [
+   "settings-pipeline"
+  ],
+  "css": "css/draggable.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "l-content",
+  "file": "html/l-content.html",
+  "count": 9,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/l-content.css",
+  "cssRules": 26,
+  "category": "Разное",
+  "dark": "dark/l-content.css"
+ },
+ {
+  "block": "graph",
+  "file": "html/graph.html",
+  "count": 9,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/graph.css",
+  "cssRules": 4,
+  "category": "Аналитика и графики"
+ },
+ {
+  "block": "subvalue",
+  "file": "html/subvalue.html",
+  "count": 9,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/subvalue.css",
+  "cssRules": 5,
+  "category": "Разное",
+  "dark": "dark/subvalue.css"
+ },
+ {
+  "block": "decoration",
+  "file": "html/decoration.html",
+  "count": 9,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/decoration.css",
+  "cssRules": 3,
+  "category": "Разное",
+  "dark": "dark/decoration.css"
+ },
+ {
+  "block": "svg-settings",
+  "file": "html/svg-settings.html",
+  "count": 8,
+  "pages": [
+   "amo-market",
+   "settings"
+  ],
+  "css": "css/svg-settings.css",
+  "cssRules": 20,
+  "category": "Иконки"
+ },
+ {
+  "block": "card-entity-form",
+  "file": "html/card-entity-form.html",
+  "count": 8,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "list",
+  "file": "html/list.html",
+  "count": 8,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline",
+   "settings-users",
+   "tasks"
+  ],
+  "css": "css/list.css",
+  "cssRules": 24,
+  "category": "Таблицы и списки",
+  "dark": "dark/list.css"
+ },
+ {
+  "block": "leads-transfer",
+  "file": "html/leads-transfer.html",
+  "count": 8,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/leads-transfer.css",
+  "cssRules": 30,
+  "category": "Разное",
+  "dark": "dark/leads-transfer.css"
+ },
+ {
+  "block": "block-counter",
+  "file": "html/block-counter.html",
+  "count": 8,
+  "pages": [
+   "tasks"
+  ],
+  "css": "css/block-counter.css",
+  "cssRules": 2,
+  "category": "Подсказки и уведомления",
+  "dark": "dark/block-counter.css"
+ },
+ {
+  "block": "context-menu-pipeline",
+  "file": "html/context-menu-pipeline.html",
+  "count": 7,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "tasks"
+  ],
+  "css": "css/context-menu-pipeline.css",
+  "cssRules": 18,
+  "category": "Меню и навигация",
+  "dark": "dark/context-menu-pipeline.css"
+ },
+ {
+  "block": "svg-cards",
+  "file": "html/svg-cards.html",
+  "count": 7,
+  "pages": [
+   "contact-detail",
+   "dashboard",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/svg-cards.css",
+  "cssRules": 26,
+  "category": "Карточки и виджеты",
+  "dark": "dark/svg-cards.css"
+ },
+ {
+  "block": "svg-dashboard",
+  "file": "html/svg-dashboard.html",
+  "count": 7,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/svg-dashboard.css",
+  "cssRules": 10,
+  "category": "Иконки",
+  "dark": "dark/svg-dashboard.css"
+ },
+ {
+  "block": "svg-inbox",
+  "file": "html/svg-inbox.html",
+  "count": 7,
+  "pages": [
+   "imbox",
+   "pipeline-interactive"
+  ],
+  "css": "css/svg-inbox.css",
+  "cssRules": 47,
+  "category": "Карточки и виджеты",
+  "dark": "dark/svg-inbox.css"
+ },
+ {
+  "block": "std-link",
+  "file": "html/std-link.html",
+  "count": 6,
+  "pages": [
+   "amo-market",
+   "imbox",
+   "settings",
+   "settings-users"
+  ],
+  "css": "css/std-link.css",
+  "cssRules": 5,
+  "category": "Разное",
+  "dark": "dark/std-link.css"
+ },
+ {
+  "block": "feed-note-wrapper-field",
+  "file": "html/feed-note-wrapper-field.html",
+  "count": 6,
+  "pages": [
+   "contact-detail",
+   "lead-detail"
+  ],
+  "css": "css/feed-note-wrapper-field.css",
+  "cssRules": 9,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-wrapper-field.css"
+ },
+ {
+  "block": "expandable",
+  "file": "html/expandable.html",
+  "count": 6,
+  "pages": [
+   "contact-detail",
+   "lead-detail"
+  ],
+  "css": "css/expandable.css",
+  "cssRules": 5,
+  "category": "Разное",
+  "dark": "dark/expandable.css"
+ },
+ {
+  "block": "linked-forms-holder",
+  "file": "html/linked-forms-holder.html",
+  "count": 6,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/linked-forms-holder.css",
+  "cssRules": 5,
+  "category": "Разное",
+  "dark": "dark/linked-forms-holder.css"
+ },
+ {
+  "block": "no-items",
+  "file": "html/no-items.html",
+  "count": 6,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/no-items.css",
+  "cssRules": 1,
+  "category": "Разное",
+  "dark": "dark/no-items.css"
+ },
+ {
+  "block": "control-phone",
+  "file": "html/control-phone.html",
+  "count": 6,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/control-phone.css",
+  "cssRules": 4,
+  "category": "Разное",
+  "dark": "dark/control-phone.css"
+ },
+ {
+  "block": "icon-phone-dark",
+  "file": "html/icon-phone-dark.html",
+  "count": 6,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/icon-phone-dark.css",
+  "cssRules": 1,
+  "category": "Иконки"
+ },
+ {
+  "block": "linked-forms",
+  "file": "html/linked-forms.html",
+  "count": 6,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "control-fullname",
+  "file": "html/control-fullname.html",
+  "count": 6,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/control-fullname.css",
+  "cssRules": 6,
+  "category": "Разное",
+  "dark": "dark/control-fullname.css"
+ },
+ {
+  "block": "list-row-head",
+  "file": "html/list-row-head.html",
+  "count": 6,
+  "pages": [
+   "contacts-list",
+   "dashboard",
+   "leads-list",
+   "settings",
+   "settings-users"
+  ],
+  "css": "css/list-row-head.css",
+  "cssRules": 33,
+  "category": "Таблицы и списки",
+  "dark": "dark/list-row-head.css"
+ },
+ {
+  "block": "icon-trash",
+  "file": "html/icon-trash.html",
+  "count": 6,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-pipeline",
+   "tasks"
+  ],
+  "css": "css/icon-trash.css",
+  "cssRules": 2,
+  "category": "Иконки"
+ },
+ {
+  "block": "file-icon",
+  "file": "html/file-icon.html",
+  "count": 6,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/file-icon.css",
+  "cssRules": 3,
+  "category": "Разное",
+  "dark": "dark/file-icon.css"
+ },
+ {
+  "block": "file-description",
+  "file": "html/file-description.html",
+  "count": 6,
+  "pages": [
+   "dashboard"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "hs-fixed-header",
+  "file": "html/hs-fixed-header.html",
+  "count": 6,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive",
+   "tasks"
+  ],
+  "css": "css/hs-fixed-header.css",
+  "cssRules": 17,
+  "category": "Меню и навигация",
+  "dark": "dark/hs-fixed-header.css"
+ },
+ {
+  "block": "aside-toggleable",
+  "file": "html/aside-toggleable.html",
+  "count": 6,
+  "pages": [
+   "settings",
+   "settings-users",
+   "stats"
+  ],
+  "css": "css/aside-toggleable.css",
+  "cssRules": 83,
+  "category": "Переключатели и флаги",
+  "dark": "dark/aside-toggleable.css"
+ },
+ {
+  "block": "l-items",
+  "file": "html/l-items.html",
+  "count": 6,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/l-items.css",
+  "cssRules": 11,
+  "category": "Разное",
+  "dark": "dark/l-items.css"
+ },
+ {
+  "block": "status-lost-leads",
+  "file": "html/status-lost-leads.html",
+  "count": 6,
+  "pages": [
+   "stats"
+  ],
+  "category": "Воронка и статусы"
+ },
+ {
+  "block": "auth",
+  "file": "html/auth.html",
+  "count": 5,
+  "pages": [
+   "auth.raw"
+  ],
+  "css": "css/auth.css",
+  "cssRules": 35,
+  "category": "Разное",
+  "dark": "dark/auth.css"
+ },
+ {
+  "block": "feed-note-with-context",
+  "file": "html/feed-note-with-context.html",
+  "count": 5,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/feed-note-with-context.css",
+  "cssRules": 1,
+  "category": "Лента, чат, письма"
+ },
+ {
+  "block": "delete",
+  "file": "html/delete.html",
+  "count": 5,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/delete.css",
+  "cssRules": 6,
+  "category": "Разное",
+  "dark": "dark/delete.css"
+ },
+ {
+  "block": "main-entity-id",
+  "file": "html/main-entity-id.html",
+  "count": 5,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "element",
+  "file": "html/element.html",
+  "count": 5,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/element.css",
+  "cssRules": 125,
+  "category": "Разное",
+  "dark": "dark/element.css"
+ },
+ {
+  "block": "tag",
+  "file": "html/tag.html",
+  "count": 5,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/tag.css",
+  "cssRules": 20,
+  "category": "Разное",
+  "dark": "dark/tag.css"
+ },
+ {
+  "block": "notice",
+  "file": "html/notice.html",
+  "count": 5,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "tasks"
+  ],
+  "css": "css/notice.css",
+  "cssRules": 8,
+  "category": "Разное"
+ },
+ {
+  "block": "icon-radio-checked",
+  "file": "html/icon-radio-checked.html",
+  "count": 5,
+  "pages": [
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings",
+   "settings-pipeline"
+  ],
+  "css": "css/icon-radio-checked.css",
+  "cssRules": 2,
+  "category": "Переключатели и флаги",
+  "dark": "dark/icon-radio-checked.css"
+ },
+ {
+  "block": "c79ce074",
+  "file": "html/c79ce074.html",
+  "count": 4,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/c79ce074.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "c6c11328",
+  "file": "html/c6c11328.html",
+  "count": 4,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/c6c11328.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "amocrm",
+  "file": "html/amocrm.html",
+  "count": 4,
+  "pages": [
+   "auth.raw"
+  ],
+  "css": "css/amocrm.css",
+  "cssRules": 2,
+  "category": "Разное"
+ },
+ {
+  "block": "text-input-visible-placeholder",
+  "file": "html/text-input-visible-placeholder.html",
+  "count": 4,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/text-input-visible-placeholder.css",
+  "cssRules": 1,
+  "category": "Поля ввода",
+  "dark": "dark/text-input-visible-placeholder.css"
+ },
+ {
+  "block": "text-input-textarea",
+  "file": "html/text-input-textarea.html",
+  "count": 4,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/text-input-textarea.css",
+  "cssRules": 12,
+  "category": "Поля ввода",
+  "dark": "dark/text-input-textarea.css"
+ },
+ {
+  "block": "list-column-code-id",
+  "file": "html/list-column-code-id.html",
+  "count": 4,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "settings",
+   "settings-users"
+  ],
+  "category": "Таблицы и списки"
+ },
+ {
+  "block": "tags-lib",
+  "file": "html/tags-lib.html",
+  "count": 4,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/tags-lib.css",
+  "cssRules": 5,
+  "category": "Разное"
+ },
+ {
+  "block": "suggest",
+  "file": "html/suggest.html",
+  "count": 4,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/suggest.css",
+  "cssRules": 2,
+  "category": "Выбор и списки значений"
+ },
+ {
+  "block": "multiple",
+  "file": "html/multiple.html",
+  "count": 4,
+  "pages": [
+   "contacts-list",
+   "imbox",
+   "leads-list",
+   "tasks"
+  ],
+  "css": "css/multiple.css",
+  "cssRules": 17,
+  "category": "Подсказки и уведомления",
+  "dark": "dark/multiple.css"
+ },
+ {
+  "block": "filter-pipelines-multiselect",
+  "file": "html/filter-pipelines-multiselect.html",
+  "count": 4,
+  "pages": [
+   "contacts-list",
+   "imbox",
+   "leads-list",
+   "tasks"
+  ],
+  "css": "css/filter-pipelines-multiselect.css",
+  "cssRules": 5,
+  "category": "Выбор и списки значений",
+  "dark": "dark/filter-pipelines-multiselect.css"
+ },
+ {
+  "block": "spinner-icon-abs-center",
+  "file": "html/spinner-icon-abs-center.html",
+  "count": 4,
+  "pages": [
+   "dashboard",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "tasks"
+  ],
+  "css": "css/spinner-icon-abs-center.css",
+  "cssRules": 6,
+  "category": "Загрузка и прогресс"
+ },
+ {
+  "block": "businessbots",
+  "file": "html/businessbots.html",
+  "count": 4,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/businessbots.css",
+  "cssRules": 5,
+  "category": "Разное",
+  "dark": "dark/businessbots.css"
+ },
+ {
+  "block": "businessbots-container",
+  "file": "html/businessbots-container.html",
+  "count": 4,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "statistic-filter",
+  "file": "html/statistic-filter.html",
+  "count": 4,
+  "pages": [
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats"
+  ],
+  "category": "Фильтры и поиск"
+ },
+ {
+  "block": "hs-scroll-map",
+  "file": "html/hs-scroll-map.html",
+  "count": 4,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive",
+   "settings-pipeline",
+   "tasks"
+  ],
+  "css": "css/hs-scroll-map.css",
+  "cssRules": 4,
+  "category": "Разное",
+  "dark": "dark/hs-scroll-map.css"
+ },
+ {
+  "block": "block-selection-prepended",
+  "file": "html/block-selection-prepended.html",
+  "count": 4,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive",
+   "stats",
+   "tasks"
+  ],
+  "css": "css/block-selection-prepended.css",
+  "cssRules": 5,
+  "category": "Выбор и списки значений"
+ },
+ {
+  "block": "default",
+  "file": "html/default.html",
+  "count": 4,
+  "pages": [
+   "pipeline-interactive"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "control-user",
+  "file": "html/control-user.html",
+  "count": 4,
+  "pages": [
+   "pipeline-interactive"
+  ],
+  "css": "css/control-user.css",
+  "cssRules": 3,
+  "category": "Аватары и пользователи",
+  "dark": "dark/control-user.css"
+ },
+ {
+  "block": "row",
+  "file": "html/row.html",
+  "count": 4,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/row.css",
+  "cssRules": 17,
+  "category": "Таблицы и списки",
+  "dark": "dark/row.css"
+ },
+ {
+  "block": "l-header",
+  "file": "html/l-header.html",
+  "count": 4,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/l-header.css",
+  "cssRules": 16,
+  "category": "Меню и навигация",
+  "dark": "dark/l-header.css"
+ },
+ {
+  "block": "l-lift",
+  "file": "html/l-lift.html",
+  "count": 4,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/l-lift.css",
+  "cssRules": 27,
+  "category": "Разное",
+  "dark": "dark/l-lift.css"
+ },
+ {
+  "block": "progress",
+  "file": "html/progress.html",
+  "count": 4,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/progress.css",
+  "cssRules": 18,
+  "category": "Загрузка и прогресс",
+  "dark": "dark/progress.css"
+ },
+ {
+  "block": "atwho-container",
+  "file": "html/atwho-container.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "atwho-view",
+  "file": "html/atwho-view.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/atwho-view.css",
+  "cssRules": 7,
+  "category": "Разное",
+  "dark": "dark/atwho-view.css"
+ },
+ {
+  "block": "atwho-view-ul",
+  "file": "html/atwho-view-ul.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "notes-wrapper",
+  "file": "html/notes-wrapper.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/notes-wrapper.css",
+  "cssRules": 63,
+  "category": "Лента, чат, письма",
+  "dark": "dark/notes-wrapper.css"
+ },
+ {
+  "block": "feed-compose",
+  "file": "html/feed-compose.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/feed-compose.css",
+  "cssRules": 151,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-compose.css"
+ },
+ {
+  "block": "control-contenteditable",
+  "file": "html/control-contenteditable.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/control-contenteditable.css",
+  "cssRules": 3,
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "control-airewriter",
+  "file": "html/control-airewriter.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "feed-compose-switcher",
+  "file": "html/feed-compose-switcher.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/feed-compose-switcher.css",
+  "cssRules": 7,
+  "category": "Переключатели и флаги",
+  "dark": "dark/feed-compose-switcher.css"
+ },
+ {
+  "block": "tip-label-badge",
+  "file": "html/tip-label-badge.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Подсказки и уведомления"
+ },
+ {
+  "block": "feed-search-wrapper",
+  "file": "html/feed-search-wrapper.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/feed-search-wrapper.css",
+  "cssRules": 1,
+  "category": "Лента, чат, письма"
+ },
+ {
+  "block": "feed-note-wrapper-tag",
+  "file": "html/feed-note-wrapper-tag.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-detail"
+  ],
+  "category": "Лента, чат, письма"
+ },
+ {
+  "block": "feed-note-external",
+  "file": "html/feed-note-external.html",
+  "count": 3,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/feed-note-external.css",
+  "cssRules": 60,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-external.css"
+ },
+ {
+  "block": "screen-processed",
+  "file": "html/screen-processed.html",
+  "count": 3,
+  "pages": [
+   "contact-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "f5",
+  "file": "html/f5.html",
+  "count": 3,
+  "pages": [
+   "contact-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "note-time-label",
+  "file": "html/note-time-label.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-detail"
+  ],
+  "css": "css/note-time-label.css",
+  "cssRules": 3,
+  "category": "Лента, чат, письма",
+  "dark": "dark/note-time-label.css"
+ },
+ {
+  "block": "feed-search",
+  "file": "html/feed-search.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/feed-search.css",
+  "cssRules": 26,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-search.css"
+ },
+ {
+  "block": "card-top-save-button",
+  "file": "html/card-top-save-button.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/card-top-save-button.css",
+  "cssRules": 1,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "card-tabs-wrapper",
+  "file": "html/card-tabs-wrapper.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/card-tabs-wrapper.css",
+  "cssRules": 5,
+  "category": "Меню и навигация",
+  "dark": "dark/card-tabs-wrapper.css"
+ },
+ {
+  "block": "card-tabs",
+  "file": "html/card-tabs.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/card-tabs.css",
+  "cssRules": 4,
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "card-tabs-slider",
+  "file": "html/card-tabs-slider.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/card-tabs-slider.css",
+  "cssRules": 3,
+  "category": "Меню и навигация",
+  "dark": "dark/card-tabs-slider.css"
+ },
+ {
+  "block": "doubles",
+  "file": "html/doubles.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/doubles.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "icon-save-and-create",
+  "file": "html/icon-save-and-create.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/icon-save-and-create.css",
+  "cssRules": 2,
+  "category": "Иконки"
+ },
+ {
+  "block": "icon-dots-card",
+  "file": "html/icon-dots-card.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/icon-dots-card.css",
+  "cssRules": 1,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "icon-dots",
+  "file": "html/icon-dots.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/icon-dots.css",
+  "cssRules": 1,
+  "category": "Иконки"
+ },
+ {
+  "block": "button-input-more-icon",
+  "file": "html/button-input-more-icon.html",
+  "count": 3,
+  "pages": [
+   "contact-detail",
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/button-input-more-icon.css",
+  "cssRules": 9,
+  "category": "Кнопки"
+ },
+ {
+  "block": "pagination-pages",
+  "file": "html/pagination-pages.html",
+  "count": 3,
+  "pages": [
+   "contacts-list",
+   "leads-list",
+   "settings-users"
+  ],
+  "css": "css/pagination-pages.css",
+  "cssRules": 3,
+  "category": "Меню и навигация",
+  "dark": "dark/pagination-pages.css"
+ },
+ {
+  "block": "filter-search-multifilter",
+  "file": "html/filter-search-multifilter.html",
+  "count": 3,
+  "pages": [
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/filter-search-multifilter.css",
+  "cssRules": 7,
+  "category": "Фильтры и поиск"
+ },
+ {
+  "block": "filter",
+  "file": "html/filter.html",
+  "count": 3,
+  "pages": [
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/filter.css",
+  "cssRules": 26,
+  "category": "Фильтры и поиск",
+  "dark": "dark/filter.css"
+ },
+ {
+  "block": "icon-clock-red",
+  "file": "html/icon-clock-red.html",
+  "count": 3,
+  "pages": [
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/icon-clock-red.css",
+  "cssRules": 2,
+  "category": "Иконки"
+ },
+ {
+  "block": "icon-clock-yellow",
+  "file": "html/icon-clock-yellow.html",
+  "count": 3,
+  "pages": [
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/icon-clock-yellow.css",
+  "cssRules": 1,
+  "category": "Иконки"
+ },
+ {
+  "block": "clip-text-overflow",
+  "file": "html/clip-text-overflow.html",
+  "count": 3,
+  "pages": [
+   "leads-list",
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/clip-text-overflow.css",
+  "cssRules": 2,
+  "category": "Разное"
+ },
+ {
+  "block": "pipeline-scroller",
+  "file": "html/pipeline-scroller.html",
+  "count": 3,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive",
+   "tasks"
+  ],
+  "css": "css/pipeline-scroller.css",
+  "cssRules": 16,
+  "category": "Воронка и статусы",
+  "dark": "dark/pipeline-scroller.css"
+ },
+ {
+  "block": "big",
+  "file": "html/big.html",
+  "count": 3,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/big.css",
+  "cssRules": 4,
+  "category": "Разное",
+  "dark": "dark/big.css"
+ },
+ {
+  "block": "dg-container",
+  "file": "html/dg-container.html",
+  "count": 2,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/dg-container.css",
+  "cssRules": 33,
+  "category": "Разное",
+  "dark": "dark/dg-container.css"
+ },
+ {
+  "block": "icon-login",
+  "file": "html/icon-login.html",
+  "count": 2,
+  "pages": [
+   "auth.raw"
+  ],
+  "css": "css/icon-login.css",
+  "cssRules": 1,
+  "category": "Иконки"
+ },
+ {
+  "block": "feed-note-wrapper-call",
+  "file": "html/feed-note-wrapper-call.html",
+  "count": 2,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/feed-note-wrapper-call.css",
+  "cssRules": 11,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-wrapper-call.css"
+ },
+ {
+  "block": "edit",
+  "file": "html/edit.html",
+  "count": 2,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/edit.css",
+  "cssRules": 39,
+  "category": "Разное",
+  "dark": "dark/edit.css"
+ },
+ {
+  "block": "icon-delete-trash",
+  "file": "html/icon-delete-trash.html",
+  "count": 2,
+  "pages": [
+   "contact-detail",
+   "lead-detail"
+  ],
+  "css": "css/icon-delete-trash.css",
+  "cssRules": 3,
+  "category": "Иконки"
+ },
+ {
+  "block": "pagination-buttons",
+  "file": "html/pagination-buttons.html",
+  "count": 2,
+  "pages": [
+   "contacts-list",
+   "leads-list"
+  ],
+  "css": "css/pagination-buttons.css",
+  "cssRules": 2,
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "icon-page-next",
+  "file": "html/icon-page-next.html",
+  "count": 2,
+  "pages": [
+   "contacts-list",
+   "leads-list"
+  ],
+  "css": "css/icon-page-next.css",
+  "cssRules": 1,
+  "category": "Иконки"
+ },
+ {
+  "block": "icon-page-prev",
+  "file": "html/icon-page-prev.html",
+  "count": 2,
+  "pages": [
+   "contacts-list",
+   "leads-list"
+  ],
+  "css": "css/icon-page-prev.css",
+  "cssRules": 1,
+  "category": "Иконки"
+ },
+ {
+  "block": "head_2",
+  "file": "html/head_2.html",
+  "count": 2,
+  "pages": [
+   "contacts-list",
+   "leads-list"
+  ],
+  "css": "css/head_2.css",
+  "cssRules": 6,
+  "category": "Разное",
+  "dark": "dark/head_2.css"
+ },
+ {
+  "block": "button-done-input",
+  "file": "html/button-done-input.html",
+  "count": 2,
+  "pages": [
+   "contacts-list",
+   "leads-list"
+  ],
+  "css": "css/button-done-input.css",
+  "cssRules": 1,
+  "category": "Кнопки"
+ },
+ {
+  "block": "list-top-search-no-filter",
+  "file": "html/list-top-search-no-filter.html",
+  "count": 2,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/list-top-search-no-filter.css",
+  "cssRules": 3,
+  "category": "Таблицы и списки",
+  "dark": "dark/list-top-search-no-filter.css"
+ },
+ {
+  "block": "responsive-toggler-container",
+  "file": "html/responsive-toggler-container.html",
+  "count": 2,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/responsive-toggler-container.css",
+  "cssRules": 16,
+  "category": "Переключатели и флаги",
+  "dark": "dark/responsive-toggler-container.css"
+ },
+ {
+  "block": "slide-in",
+  "file": "html/slide-in.html",
+  "count": 2,
+  "pages": [
+   "imbox",
+   "pipeline-interactive"
+  ],
+  "css": "css/slide-in.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "inbox-multiaction",
+  "file": "html/inbox-multiaction.html",
+  "count": 2,
+  "pages": [
+   "imbox",
+   "pipeline-interactive"
+  ],
+  "css": "css/inbox-multiaction.css",
+  "cssRules": 15,
+  "category": "Карточки и виджеты",
+  "dark": "dark/inbox-multiaction.css"
+ },
+ {
+  "block": "inbox-filter",
+  "file": "html/inbox-filter.html",
+  "count": 2,
+  "pages": [
+   "imbox",
+   "pipeline-interactive"
+  ],
+  "css": "css/inbox-filter.css",
+  "cssRules": 28,
+  "category": "Карточки и виджеты",
+  "dark": "dark/inbox-filter.css"
+ },
+ {
+  "block": "filter-tags-items",
+  "file": "html/filter-tags-items.html",
+  "count": 2,
+  "pages": [
+   "imbox",
+   "stats"
+  ],
+  "category": "Фильтры и поиск"
+ },
+ {
+  "block": "bots",
+  "file": "html/bots.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/bots.css",
+  "cssRules": 13,
+  "category": "Разное",
+  "dark": "dark/bots.css"
+ },
+ {
+  "block": "subscribers",
+  "file": "html/subscribers.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/subscribers.css",
+  "cssRules": 3,
+  "category": "Разное",
+  "dark": "dark/subscribers.css"
+ },
+ {
+  "block": "subscribers-toggle",
+  "file": "html/subscribers-toggle.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/subscribers-toggle.css",
+  "cssRules": 2,
+  "category": "Переключатели и флаги",
+  "dark": "dark/subscribers-toggle.css"
+ },
+ {
+  "block": "subscribers-container",
+  "file": "html/subscribers-container.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/subscribers-container.css",
+  "cssRules": 4,
+  "category": "Разное",
+  "dark": "dark/subscribers-container.css"
+ },
+ {
+  "block": "subscribers-add",
+  "file": "html/subscribers-add.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "contact",
+  "file": "html/contact.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/contact.css",
+  "cssRules": 3,
+  "category": "Аватары и пользователи",
+  "dark": "dark/contact.css"
+ },
+ {
+  "block": "card-budget",
+  "file": "html/card-budget.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "currency-symbol",
+  "file": "html/currency-symbol.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/currency-symbol.css",
+  "cssRules": 2,
+  "category": "Разное",
+  "dark": "dark/currency-symbol.css"
+ },
+ {
+  "block": "pipeline-select-view",
+  "file": "html/pipeline-select-view.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/pipeline-select-view.css",
+  "cssRules": 20,
+  "category": "Выбор и списки значений",
+  "dark": "dark/pipeline-select-view.css"
+ },
+ {
+  "block": "card-cf-lead-status-select",
+  "file": "html/card-cf-lead-status-select.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/card-cf-lead-status-select.css",
+  "cssRules": 22,
+  "category": "Выбор и списки значений",
+  "dark": "dark/card-cf-lead-status-select.css"
+ },
+ {
+  "block": "prevent-opening-to-top",
+  "file": "html/prevent-opening-to-top.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "css": "css/prevent-opening-to-top.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "form-top-card-pipeline-select",
+  "file": "html/form-top-card-pipeline-select.html",
+  "count": 2,
+  "pages": [
+   "lead-add",
+   "lead-detail"
+  ],
+  "category": "Выбор и списки значений"
+ },
+ {
+  "block": "list-pipeline",
+  "file": "html/list-pipeline.html",
+  "count": 2,
+  "pages": [
+   "leads-pipeline",
+   "pipeline-interactive"
+  ],
+  "css": "css/list-pipeline.css",
+  "cssRules": 34,
+  "category": "Таблицы и списки",
+  "dark": "dark/list-pipeline.css"
+ },
+ {
+  "block": "std-link-nodecor",
+  "file": "html/std-link-nodecor.html",
+  "count": 2,
+  "pages": [
+   "settings",
+   "settings-users"
+  ],
+  "css": "css/std-link-nodecor.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "work-area",
+  "file": "html/work-area.html",
+  "count": 2,
+  "pages": [
+   "settings",
+   "stats"
+  ],
+  "css": "css/work-area.css",
+  "cssRules": 39,
+  "category": "Разное",
+  "dark": "dark/work-area.css"
+ },
+ {
+  "block": "files",
+  "file": "html/files.html",
+  "count": 2,
+  "pages": [
+   "settings"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "add-button-control",
+  "file": "html/add-button-control.html",
+  "count": 2,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/add-button-control.css",
+  "cssRules": 7,
+  "category": "Разное",
+  "dark": "dark/add-button-control.css"
+ },
+ {
+  "block": "add-button-control-style",
+  "file": "html/add-button-control-style.html",
+  "count": 2,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/add-button-control-style.css",
+  "cssRules": 6,
+  "category": "Разное",
+  "dark": "dark/add-button-control-style.css"
+ },
+ {
+  "block": "personal-page-add-mapper-button",
+  "file": "html/personal-page-add-mapper-button.html",
+  "count": 2,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/personal-page-add-mapper-button.css",
+  "cssRules": 1,
+  "category": "Аватары и пользователи"
+ },
+ {
+  "block": "public-integration-edit-version-image-loader",
+  "file": "html/public-integration-edit-version-image-loader.html",
+  "count": 2,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/public-integration-edit-version-image-loader.css",
+  "cssRules": 14,
+  "category": "Загрузка и прогресс",
+  "dark": "dark/public-integration-edit-version-image-loader.css"
+ },
+ {
+  "block": "hs-at-start",
+  "file": "html/hs-at-start.html",
+  "count": 2,
+  "pages": [
+   "settings",
+   "stats"
+  ],
+  "css": "css/hs-at-start.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "time",
+  "file": "html/time.html",
+  "count": 2,
+  "pages": [
+   "settings",
+   "stats"
+  ],
+  "css": "css/time.css",
+  "cssRules": 1,
+  "category": "Задачи и календарь",
+  "dark": "dark/time.css"
+ },
+ {
+  "block": "l-analytics",
+  "file": "html/l-analytics.html",
+  "count": 2,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/l-analytics.css",
+  "cssRules": 16,
+  "category": "Аналитика и графики",
+  "dark": "dark/l-analytics.css"
+ },
+ {
+  "block": "l-left",
+  "file": "html/l-left.html",
+  "count": 2,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/l-left.css",
+  "cssRules": 9,
+  "category": "Разное"
+ },
+ {
+  "block": "l-right",
+  "file": "html/l-right.html",
+  "count": 2,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/l-right.css",
+  "cssRules": 8,
+  "category": "Разное",
+  "dark": "dark/l-right.css"
+ },
+ {
+  "block": "string",
+  "file": "html/string.html",
+  "count": 2,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/string.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "container_4",
+  "file": "html/container_4.html",
+  "count": 2,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/container_4.css",
+  "cssRules": 2,
+  "category": "Разное"
+ },
+ {
+  "block": "progress-bar",
+  "file": "html/progress-bar.html",
+  "count": 2,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/progress-bar.css",
+  "cssRules": 11,
+  "category": "Загрузка и прогресс",
+  "dark": "dark/progress-bar.css"
+ },
+ {
+  "block": "timeline",
+  "file": "html/timeline.html",
+  "count": 2,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/timeline.css",
+  "cssRules": 6,
+  "category": "Задачи и календарь",
+  "dark": "dark/timeline.css"
+ },
+ {
+  "block": "line-toggler",
+  "file": "html/line-toggler.html",
+  "count": 2,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/line-toggler.css",
+  "cssRules": 5,
+  "category": "Переключатели и флаги",
+  "dark": "dark/line-toggler.css"
+ },
+ {
+  "block": "sidebar",
+  "file": "html/sidebar.html",
+  "count": 2,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/sidebar.css",
+  "cssRules": 12,
+  "category": "Меню и навигация",
+  "dark": "dark/sidebar.css"
+ },
+ {
+  "block": "next",
+  "file": "html/next.html",
+  "count": 2,
+  "pages": [
+   "tasks"
+  ],
+  "css": "css/next.css",
+  "cssRules": 2,
+  "category": "Разное",
+  "dark": "dark/next.css"
+ },
+ {
+  "block": "amo-market",
+  "file": "html/amo-market.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/amo-market.css",
+  "cssRules": 8,
+  "category": "Разное",
+  "dark": "dark/amo-market.css"
+ },
+ {
+  "block": "amo-market-page",
+  "file": "html/amo-market-page.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/amo-market-page.css",
+  "cssRules": 5,
+  "category": "Разное"
+ },
+ {
+  "block": "e472d1ec",
+  "file": "html/e472d1ec.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/e472d1ec.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "recommended",
+  "file": "html/recommended.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "crm-ui-kit-theme-wjLKz",
+  "file": "html/crm-ui-kit-theme-wjLKz.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "integrations-slider",
+  "file": "html/integrations-slider.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/integrations-slider.css",
+  "cssRules": 19,
+  "category": "Разное",
+  "dark": "dark/integrations-slider.css"
+ },
+ {
+  "block": "dg-wrapper",
+  "file": "html/dg-wrapper.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/dg-wrapper.css",
+  "cssRules": 33,
+  "category": "Разное",
+  "dark": "dark/dg-wrapper.css"
+ },
+ {
+  "block": "banner",
+  "file": "html/banner.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/banner.css",
+  "cssRules": 4,
+  "category": "Подсказки и уведомления",
+  "dark": "dark/banner.css"
+ },
+ {
+  "block": "left",
+  "file": "html/left.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/left.css",
+  "cssRules": 14,
+  "category": "Разное"
+ },
+ {
+  "block": "right",
+  "file": "html/right.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/right.css",
+  "cssRules": 20,
+  "category": "Разное"
+ },
+ {
+  "block": "dg-left",
+  "file": "html/dg-left.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/dg-left.css",
+  "cssRules": 8,
+  "category": "Разное",
+  "dark": "dark/dg-left.css"
+ },
+ {
+  "block": "dg-center",
+  "file": "html/dg-center.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/dg-center.css",
+  "cssRules": 3,
+  "category": "Разное"
+ },
+ {
+  "block": "dg-right",
+  "file": "html/dg-right.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/dg-right.css",
+  "cssRules": 8,
+  "category": "Разное",
+  "dark": "dark/dg-right.css"
+ },
+ {
+  "block": "dg-outright",
+  "file": "html/dg-outright.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/dg-outright.css",
+  "cssRules": 5,
+  "category": "Разное"
+ },
+ {
+  "block": "dg-outleft",
+  "file": "html/dg-outleft.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/dg-outleft.css",
+  "cssRules": 7,
+  "category": "Разное",
+  "dark": "dark/dg-outleft.css"
+ },
+ {
+  "block": "d6dd9c36",
+  "file": "html/d6dd9c36.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/d6dd9c36.css",
+  "cssRules": 3,
+  "category": "Разное",
+  "dark": "dark/d6dd9c36.css"
+ },
+ {
+  "block": "context-button-container",
+  "file": "html/context-button-container.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "crm-ui-kit-theme-smVzj",
+  "file": "html/crm-ui-kit-theme-smVzj.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "icon-list",
+  "file": "html/icon-list.html",
+  "count": 1,
+  "pages": [
+   "amo-market"
+  ],
+  "css": "css/icon-list.css",
+  "cssRules": 2,
+  "category": "Иконки"
+ },
+ {
+  "block": "standart",
+  "file": "html/standart.html",
+  "count": 1,
+  "pages": [
+   "auth.raw"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "marg",
+  "file": "html/marg.html",
+  "count": 1,
+  "pages": [
+   "auth.raw"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "small",
+  "file": "html/small.html",
+  "count": 1,
+  "pages": [
+   "auth.raw"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "icon-checkbox-label",
+  "file": "html/icon-checkbox-label.html",
+  "count": 1,
+  "pages": [
+   "auth.raw"
+  ],
+  "css": "css/icon-checkbox-label.css",
+  "cssRules": 1,
+  "category": "Переключатели и флаги",
+  "dark": "dark/icon-checkbox-label.css"
+ },
+ {
+  "block": "icon-password",
+  "file": "html/icon-password.html",
+  "count": 1,
+  "pages": [
+   "auth.raw"
+  ],
+  "css": "css/icon-password.css",
+  "cssRules": 1,
+  "category": "Иконки"
+ },
+ {
+  "block": "feed-note-wrapper-contact",
+  "file": "html/feed-note-wrapper-contact.html",
+  "count": 1,
+  "pages": [
+   "contact-detail"
+  ],
+  "category": "Лента, чат, письма"
+ },
+ {
+  "block": "feed-note-wrapper-grouped-complex",
+  "file": "html/feed-note-wrapper-grouped-complex.html",
+  "count": 1,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/feed-note-wrapper-grouped-complex.css",
+  "cssRules": 28,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-wrapper-grouped-complex.css"
+ },
+ {
+  "block": "feed-note-wrapper-note",
+  "file": "html/feed-note-wrapper-note.html",
+  "count": 1,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/feed-note-wrapper-note.css",
+  "cssRules": 38,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-wrapper-note.css"
+ },
+ {
+  "block": "feed-note-wrapper-task",
+  "file": "html/feed-note-wrapper-task.html",
+  "count": 1,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/feed-note-wrapper-task.css",
+  "cssRules": 48,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-wrapper-task.css"
+ },
+ {
+  "block": "feed-note-incoming",
+  "file": "html/feed-note-incoming.html",
+  "count": 1,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/feed-note-incoming.css",
+  "cssRules": 83,
+  "category": "Лента, чат, письма",
+  "dark": "dark/feed-note-incoming.css"
+ },
+ {
+  "block": "card-leads",
+  "file": "html/card-leads.html",
+  "count": 1,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/card-leads.css",
+  "cssRules": 14,
+  "category": "Карточки и виджеты",
+  "dark": "dark/card-leads.css"
+ },
+ {
+  "block": "currency",
+  "file": "html/currency.html",
+  "count": 1,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/currency.css",
+  "cssRules": 5,
+  "category": "Разное",
+  "dark": "dark/currency.css"
+ },
+ {
+  "block": "icon-print",
+  "file": "html/icon-print.html",
+  "count": 1,
+  "pages": [
+   "contact-detail"
+  ],
+  "css": "css/icon-print.css",
+  "cssRules": 1,
+  "category": "Иконки"
+ },
+ {
+  "block": "list-contacts",
+  "file": "html/list-contacts.html",
+  "count": 1,
+  "pages": [
+   "contacts-list"
+  ],
+  "category": "Таблицы и списки"
+ },
+ {
+  "block": "list-contacts-caption",
+  "file": "html/list-contacts-caption.html",
+  "count": 1,
+  "pages": [
+   "contacts-list"
+  ],
+  "category": "Таблицы и списки"
+ },
+ {
+  "block": "dashboard",
+  "file": "html/dashboard.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard.css",
+  "cssRules": 22,
+  "category": "Разное",
+  "dark": "dark/dashboard.css"
+ },
+ {
+  "block": "dashboard-main-holder",
+  "file": "html/dashboard-main-holder.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-main-holder.css",
+  "cssRules": 3,
+  "category": "Разное"
+ },
+ {
+  "block": "dashboard-superlog",
+  "file": "html/dashboard-superlog.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-superlog.css",
+  "cssRules": 3,
+  "category": "Разное",
+  "dark": "dark/dashboard-superlog.css"
+ },
+ {
+  "block": "dashboard-top",
+  "file": "html/dashboard-top.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-top.css",
+  "cssRules": 2,
+  "category": "Разное"
+ },
+ {
+  "block": "dashboard-tiles-wrapper",
+  "file": "html/dashboard-tiles-wrapper.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-tiles-wrapper.css",
+  "cssRules": 2,
+  "category": "Карточки и виджеты",
+  "dark": "dark/dashboard-tiles-wrapper.css"
+ },
+ {
+  "block": "dashboard-tile-nps",
+  "file": "html/dashboard-tile-nps.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-tile-nps.css",
+  "cssRules": 3,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "dashboard-tile-files",
+  "file": "html/dashboard-tile-files.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-tile-files.css",
+  "cssRules": 4,
+  "category": "Карточки и виджеты",
+  "dark": "dark/dashboard-tile-files.css"
+ },
+ {
+  "block": "dashboard-tile-download-list",
+  "file": "html/dashboard-tile-download-list.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-tile-download-list.css",
+  "cssRules": 1,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "dashboard-tile-online",
+  "file": "html/dashboard-tile-online.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-tile-online.css",
+  "cssRules": 14,
+  "category": "Карточки и виджеты",
+  "dark": "dark/dashboard-tile-online.css"
+ },
+ {
+  "block": "dashboard-tile-goals",
+  "file": "html/dashboard-tile-goals.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-tile-goals.css",
+  "cssRules": 5,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "goals-o-meter",
+  "file": "html/goals-o-meter.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/goals-o-meter.css",
+  "cssRules": 2,
+  "category": "Разное"
+ },
+ {
+  "block": "goals-switcher",
+  "file": "html/goals-switcher.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "category": "Переключатели и флаги"
+ },
+ {
+  "block": "responsive",
+  "file": "html/responsive.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/responsive.css",
+  "cssRules": 28,
+  "category": "Разное",
+  "dark": "dark/responsive.css"
+ },
+ {
+  "block": "funnel",
+  "file": "html/funnel.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "category": "Воронка и статусы"
+ },
+ {
+  "block": "dashboard-chart",
+  "file": "html/dashboard-chart.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-chart.css",
+  "cssRules": 1,
+  "category": "Аналитика и графики"
+ },
+ {
+  "block": "dashboard-chart-info-list",
+  "file": "html/dashboard-chart-info-list.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-chart-info-list.css",
+  "cssRules": 1,
+  "category": "Аналитика и графики"
+ },
+ {
+  "block": "dashboard-search",
+  "file": "html/dashboard-search.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-search.css",
+  "cssRules": 24,
+  "category": "Фильтры и поиск",
+  "dark": "dark/dashboard-search.css"
+ },
+ {
+  "block": "dashboard-top-block",
+  "file": "html/dashboard-top-block.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/dashboard-top-block.css",
+  "cssRules": 2,
+  "category": "Разное"
+ },
+ {
+  "block": "spinner-icon-white",
+  "file": "html/spinner-icon-white.html",
+  "count": 1,
+  "pages": [
+   "dashboard"
+  ],
+  "css": "css/spinner-icon-white.css",
+  "cssRules": 1,
+  "category": "Загрузка и прогресс",
+  "dark": "dark/spinner-icon-white.css"
+ },
+ {
+  "block": "widget-creator-hover",
+  "file": "html/widget-creator-hover.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/widget-creator-hover.css",
+  "cssRules": 4,
+  "category": "Карточки и виджеты",
+  "dark": "dark/widget-creator-hover.css"
+ },
+ {
+  "block": "kalendae",
+  "file": "html/kalendae.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/kalendae.css",
+  "cssRules": 51,
+  "category": "Разное",
+  "dark": "dark/kalendae.css"
+ },
+ {
+  "block": "k-floating",
+  "file": "html/k-floating.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-floating.css",
+  "cssRules": 3,
+  "category": "Разное",
+  "dark": "dark/k-floating.css"
+ },
+ {
+  "block": "k-calendar",
+  "file": "html/k-calendar.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-calendar.css",
+  "cssRules": 1,
+  "category": "Задачи и календарь"
+ },
+ {
+  "block": "k-btn-close",
+  "file": "html/k-btn-close.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-btn-close.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "k-title",
+  "file": "html/k-title.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-title.css",
+  "cssRules": 7,
+  "category": "Разное"
+ },
+ {
+  "block": "k-header",
+  "file": "html/k-header.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-header.css",
+  "cssRules": 4,
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "k-days",
+  "file": "html/k-days.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-days.css",
+  "cssRules": 20,
+  "category": "Разное",
+  "dark": "dark/k-days.css"
+ },
+ {
+  "block": "k-today",
+  "file": "html/k-today.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-today.css",
+  "cssRules": 16,
+  "category": "Разное",
+  "dark": "dark/k-today.css"
+ },
+ {
+  "block": "k-btn-previous-year",
+  "file": "html/k-btn-previous-year.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-btn-previous-year.css",
+  "cssRules": 3,
+  "category": "Разное"
+ },
+ {
+  "block": "k-btn-previous-month",
+  "file": "html/k-btn-previous-month.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-btn-previous-month.css",
+  "cssRules": 9,
+  "category": "Разное",
+  "dark": "dark/k-btn-previous-month.css"
+ },
+ {
+  "block": "k-btn-next-year",
+  "file": "html/k-btn-next-year.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-btn-next-year.css",
+  "cssRules": 3,
+  "category": "Разное"
+ },
+ {
+  "block": "k-btn-next-month",
+  "file": "html/k-btn-next-month.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-btn-next-month.css",
+  "cssRules": 9,
+  "category": "Разное",
+  "dark": "dark/k-btn-next-month.css"
+ },
+ {
+  "block": "k-caption",
+  "file": "html/k-caption.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/k-caption.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "inbox-messaging-page",
+  "file": "html/inbox-messaging-page.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/inbox-messaging-page.css",
+  "cssRules": 3,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "inbox-messaging-wrapper",
+  "file": "html/inbox-messaging-wrapper.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/inbox-messaging-wrapper.css",
+  "cssRules": 1,
+  "category": "Карточки и виджеты",
+  "dark": "dark/inbox-messaging-wrapper.css"
+ },
+ {
+  "block": "widget-creator",
+  "file": "html/widget-creator.html",
+  "count": 1,
+  "pages": [
+   "imbox"
+  ],
+  "css": "css/widget-creator.css",
+  "cssRules": 4,
+  "category": "Карточки и виджеты",
+  "dark": "dark/widget-creator.css"
+ },
+ {
+  "block": "autosizejs",
+  "file": "html/autosizejs.html",
+  "count": 1,
+  "pages": [
+   "lead-detail"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "list-leads",
+  "file": "html/list-leads.html",
+  "count": 1,
+  "pages": [
+   "leads-list"
+  ],
+  "css": "css/list-leads.css",
+  "cssRules": 2,
+  "category": "Таблицы и списки"
+ },
+ {
+  "block": "pagination-ellipsis",
+  "file": "html/pagination-ellipsis.html",
+  "count": 1,
+  "pages": [
+   "leads-list"
+  ],
+  "css": "css/pagination-ellipsis.css",
+  "cssRules": 1,
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "notifications-overlay",
+  "file": "html/notifications-overlay.html",
+  "count": 1,
+  "pages": [
+   "pipeline-interactive"
+  ],
+  "css": "css/notifications-overlay.css",
+  "cssRules": 2,
+  "category": "Модальные окна",
+  "dark": "dark/notifications-overlay.css"
+ },
+ {
+  "block": "default-overlay-visible",
+  "file": "html/default-overlay-visible.html",
+  "count": 1,
+  "pages": [
+   "pipeline-interactive"
+  ],
+  "css": "css/default-overlay-visible.css",
+  "cssRules": 3,
+  "category": "Модальные окна",
+  "dark": "dark/default-overlay-visible.css"
+ },
+ {
+  "block": "inbox-expanded",
+  "file": "html/inbox-expanded.html",
+  "count": 1,
+  "pages": [
+   "pipeline-interactive"
+  ],
+  "css": "css/inbox-expanded.css",
+  "cssRules": 1,
+  "category": "Карточки и виджеты"
+ },
+ {
+  "block": "list-digital-pipeline",
+  "file": "html/list-digital-pipeline.html",
+  "count": 1,
+  "pages": [
+   "settings-pipeline"
+  ],
+  "css": "css/list-digital-pipeline.css",
+  "cssRules": 8,
+  "category": "Таблицы и списки",
+  "dark": "dark/list-digital-pipeline.css"
+ },
+ {
+  "block": "digital-pipeline",
+  "file": "html/digital-pipeline.html",
+  "count": 1,
+  "pages": [
+   "settings-pipeline"
+  ],
+  "css": "css/digital-pipeline.css",
+  "cssRules": 1,
+  "category": "Воронка и статусы"
+ },
+ {
+  "block": "dp-sources",
+  "file": "html/dp-sources.html",
+  "count": 1,
+  "pages": [
+   "settings-pipeline"
+  ],
+  "css": "css/dp-sources.css",
+  "cssRules": 2,
+  "category": "Воронка и статусы",
+  "dark": "dark/dp-sources.css"
+ },
+ {
+  "block": "dp-leads-loss-reasons",
+  "file": "html/dp-leads-loss-reasons.html",
+  "count": 1,
+  "pages": [
+   "settings-pipeline"
+  ],
+  "css": "css/dp-leads-loss-reasons.css",
+  "cssRules": 2,
+  "category": "Воронка и статусы",
+  "dark": "dark/dp-leads-loss-reasons.css"
+ },
+ {
+  "block": "dp-leads-win-customer",
+  "file": "html/dp-leads-win-customer.html",
+  "count": 1,
+  "pages": [
+   "settings-pipeline"
+  ],
+  "css": "css/dp-leads-win-customer.css",
+  "cssRules": 4,
+  "category": "Воронка и статусы",
+  "dark": "dark/dp-leads-win-customer.css"
+ },
+ {
+  "block": "right-button",
+  "file": "html/right-button.html",
+  "count": 1,
+  "pages": [
+   "settings-pipeline"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "list-user",
+  "file": "html/list-user.html",
+  "count": 1,
+  "pages": [
+   "settings-users"
+  ],
+  "css": "css/list-user.css",
+  "cssRules": 13,
+  "category": "Таблицы и списки",
+  "dark": "dark/list-user.css"
+ },
+ {
+  "block": "user",
+  "file": "html/user.html",
+  "count": 1,
+  "pages": [
+   "settings-users"
+  ],
+  "css": "css/user.css",
+  "cssRules": 26,
+  "category": "Аватары и пользователи",
+  "dark": "dark/user.css"
+ },
+ {
+  "block": "undefined",
+  "file": "html/undefined.html",
+  "count": 1,
+  "pages": [
+   "settings-users"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "files-load",
+  "file": "html/files-load.html",
+  "count": 1,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/files-load.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "personal-page-sms-provider-item",
+  "file": "html/personal-page-sms-provider-item.html",
+  "count": 1,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/personal-page-sms-provider-item.css",
+  "cssRules": 3,
+  "category": "Аватары и пользователи"
+ },
+ {
+  "block": "chat-copy",
+  "file": "html/chat-copy.html",
+  "count": 1,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/chat-copy.css",
+  "cssRules": 8,
+  "category": "Лента, чат, письма",
+  "dark": "dark/chat-copy.css"
+ },
+ {
+  "block": "list-left-menu-settings",
+  "file": "html/list-left-menu-settings.html",
+  "count": 1,
+  "pages": [
+   "settings"
+  ],
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "hs-at-end",
+  "file": "html/hs-at-end.html",
+  "count": 1,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/hs-at-end.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "products",
+  "file": "html/products.html",
+  "count": 1,
+  "pages": [
+   "settings"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "invoices",
+  "file": "html/invoices.html",
+  "count": 1,
+  "pages": [
+   "settings"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "customers",
+  "file": "html/customers.html",
+  "count": 1,
+  "pages": [
+   "settings"
+  ],
+  "css": "css/customers.css",
+  "cssRules": 19,
+  "category": "Разное",
+  "dark": "dark/customers.css"
+ },
+ {
+  "block": "countries",
+  "file": "html/countries.html",
+  "count": 1,
+  "pages": [
+   "settings"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "analytics-sidebar",
+  "file": "html/analytics-sidebar.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "category": "Меню и навигация"
+ },
+ {
+  "block": "pipeline-head",
+  "file": "html/pipeline-head.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/pipeline-head.css",
+  "cssRules": 1,
+  "category": "Воронка и статусы"
+ },
+ {
+  "block": "analytics-conversion",
+  "file": "html/analytics-conversion.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/analytics-conversion.css",
+  "cssRules": 1,
+  "category": "Аналитика и графики",
+  "dark": "dark/analytics-conversion.css"
+ },
+ {
+  "block": "l-duration",
+  "file": "html/l-duration.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "category": "Разное"
+ },
+ {
+  "block": "unsorted",
+  "file": "html/unsorted.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/unsorted.css",
+  "cssRules": 45,
+  "category": "Разное",
+  "dark": "dark/unsorted.css"
+ },
+ {
+  "block": "active",
+  "file": "html/active.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/active.css",
+  "cssRules": 76,
+  "category": "Разное",
+  "dark": "dark/active.css"
+ },
+ {
+  "block": "static-lift",
+  "file": "html/static-lift.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/static-lift.css",
+  "cssRules": 3,
+  "category": "Аналитика и графики",
+  "dark": "dark/static-lift.css"
+ },
+ {
+  "block": "subcaption",
+  "file": "html/subcaption.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/subcaption.css",
+  "cssRules": 1,
+  "category": "Разное",
+  "dark": "dark/subcaption.css"
+ },
+ {
+  "block": "text",
+  "file": "html/text.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/text.css",
+  "cssRules": 7,
+  "category": "Разное",
+  "dark": "dark/text.css"
+ },
+ {
+  "block": "total",
+  "file": "html/total.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/total.css",
+  "cssRules": 20,
+  "category": "Разное",
+  "dark": "dark/total.css"
+ },
+ {
+  "block": "summ",
+  "file": "html/summ.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/summ.css",
+  "cssRules": 1,
+  "category": "Разное",
+  "dark": "dark/summ.css"
+ },
+ {
+  "block": "value",
+  "file": "html/value.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/value.css",
+  "cssRules": 1,
+  "category": "Разное",
+  "dark": "dark/value.css"
+ },
+ {
+  "block": "incoming",
+  "file": "html/incoming.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/incoming.css",
+  "cssRules": 4,
+  "category": "Разное",
+  "dark": "dark/incoming.css"
+ },
+ {
+  "block": "moved",
+  "file": "html/moved.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/moved.css",
+  "cssRules": 5,
+  "category": "Разное",
+  "dark": "dark/moved.css"
+ },
+ {
+  "block": "progress-bar-good-sorted",
+  "file": "html/progress-bar-good-sorted.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/progress-bar-good-sorted.css",
+  "cssRules": 1,
+  "category": "Загрузка и прогресс"
+ },
+ {
+  "block": "progress-bar-chats",
+  "file": "html/progress-bar-chats.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "category": "Лента, чат, письма"
+ },
+ {
+  "block": "progress-bar-element-info",
+  "file": "html/progress-bar-element-info.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/progress-bar-element-info.css",
+  "cssRules": 1,
+  "category": "Загрузка и прогресс",
+  "dark": "dark/progress-bar-element-info.css"
+ },
+ {
+  "block": "progress-bar-element-title",
+  "file": "html/progress-bar-element-title.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/progress-bar-element-title.css",
+  "cssRules": 2,
+  "category": "Загрузка и прогресс",
+  "dark": "dark/progress-bar-element-title.css"
+ },
+ {
+  "block": "sub",
+  "file": "html/sub.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/sub.css",
+  "cssRules": 1,
+  "category": "Разное"
+ },
+ {
+  "block": "dashboard-analytics-title",
+  "file": "html/dashboard-analytics-title.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/dashboard-analytics-title.css",
+  "cssRules": 1,
+  "category": "Аналитика и графики",
+  "dark": "dark/dashboard-analytics-title.css"
+ },
+ {
+  "block": "top-chart",
+  "file": "html/top-chart.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/top-chart.css",
+  "cssRules": 11,
+  "category": "Аналитика и графики",
+  "dark": "dark/top-chart.css"
+ },
+ {
+  "block": "filter-sidebar",
+  "file": "html/filter-sidebar.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/filter-sidebar.css",
+  "cssRules": 9,
+  "category": "Меню и навигация",
+  "dark": "dark/filter-sidebar.css"
+ },
+ {
+  "block": "filter-icon",
+  "file": "html/filter-icon.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/filter-icon.css",
+  "cssRules": 6,
+  "category": "Фильтры и поиск",
+  "dark": "dark/filter-icon.css"
+ },
+ {
+  "block": "icon-arrow",
+  "file": "html/icon-arrow.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/icon-arrow.css",
+  "cssRules": 1,
+  "category": "Таблицы и списки"
+ },
+ {
+  "block": "icon-right",
+  "file": "html/icon-right.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/icon-right.css",
+  "cssRules": 8,
+  "category": "Иконки",
+  "dark": "dark/icon-right.css"
+ },
+ {
+  "block": "sidebar-white",
+  "file": "html/sidebar-white.html",
+  "count": 1,
+  "pages": [
+   "stats"
+  ],
+  "css": "css/sidebar-white.css",
+  "cssRules": 16,
+  "category": "Меню и навигация",
+  "dark": "dark/sidebar-white.css"
+ },
+ {
+  "block": "list-todo-line",
+  "file": "html/list-todo-line.html",
+  "count": 1,
+  "pages": [
+   "tasks"
+  ],
+  "css": "css/list-todo-line.css",
+  "cssRules": 35,
+  "category": "Таблицы и списки",
+  "dark": "dark/list-todo-line.css"
+ },
+ {
+  "block": "after",
+  "file": "html/after.html",
+  "count": 1,
+  "pages": [
+   "tasks"
+  ],
+  "css": "css/after.css",
+  "cssRules": 1,
+  "category": "Разное",
+  "dark": "dark/after.css"
+ },
+ {
+  "block": "done",
+  "file": "html/done.html",
+  "count": 1,
+  "pages": [
+   "tasks"
+  ],
+  "css": "css/done.css",
+  "cssRules": 1,
+  "category": "Разное",
+  "dark": "dark/done.css"
+ },
+ {
+  "block": "todo-line",
+  "file": "html/todo-line.html",
+  "count": 1,
+  "pages": [
+   "tasks"
+  ],
+  "css": "css/todo-line.css",
+  "cssRules": 16,
+  "category": "Задачи и календарь",
+  "dark": "dark/todo-line.css"
+ }
+]

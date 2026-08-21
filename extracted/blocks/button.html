@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Кнопки — amoCRM</title>
+<link rel="stylesheet" href="button.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Кнопки</b>
+  <span>leads-list · .button-input · вариантов: 8</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol fill="currentColor" viewBox="0 0 13 3" id="controls--button-more" xmlns="http://www.w3.org/2000/svg"><defs><style>.aldcls-1{fill-rule:evenodd}</style></defs><path id="aldmore" class="aldcls-1" d="M2134 268.5a1.5 1.5 0 11-1.5 1.5 1.5 1.5 0 011.5-1.5zm5 0a1.5 1.5 0 11-1.5 1.5 1.5 1.5 0 011.5-1.5zm5 0a1.5 1.5 0 11-1.5 1.5 1.5 1.5 0 011.5-1.5z" transform="translate(-2132.5 -268.5)"></path></symbol><symbol fill="currentColor" viewBox="0 0 9 9" id="controls--button-add" xmlns="http://www.w3.org/2000/svg"><defs><style>.alacls-1{fill-rule:evenodd}</style></defs><path data-name="+" class="alacls-1" d="M9 5H5v4H4V5H0V4h4V0h1v4h4v1z"></path></symbol></svg>
+<!-- Кнопки — вариант 1 (leads-list, .button-input) -->
+<div class="left-menu demo-wrap"><div class="nav__top__wrapper demo-wrap"><div class="project_info demo-wrap"><div class="project_info-body demo-wrap"><span class="project_info-body-support demo-wrap"><a class="js-support demo-wrap"><button type="button" class="button-input    plug-users_groups-body-button" tabindex="">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Обратиться за поддержкой
+                                        </span>
+          
+                  </span>          </button></a></span></div></div></div></div>
+
+<!-- Кнопки — вариант 2 (leads-list, .button-input) -->
+<div class="aside aside-inbox demo-wrap"><div class="aside__inner demo-wrap"><div class="search-container-wrapper demo-wrap"><form class="search-container demo-wrap"><div class="search-more demo-wrap"><div class="button-input-wrapper search-more__button-wrapper demo-wrap"><button type="button" class="button-input  button-input-with-menu  search-more__button" tabindex="" title="Button_more">
+              <span class="button-input-inner  search-more__inner-icon">          
+          <svg class="svg-icon svg-controls--button-more-dims"><use xlink:href="#controls--button-more"></use></svg>
+          
+          
+                  </span>          </button></div></div></form></div></div></div>
+
+<!-- Кнопки — вариант 3 (leads-list, .button-input) -->
+<div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body-right__top demo-wrap"><div class="list__top__actions demo-wrap"><div class="list-top-nav__icon-button list-top-nav__icon-button_dark list-top-nav__icon-button_context list-top-nav__button-more demo-wrap"><div class="button-input-wrapper button-input-more demo-wrap"><button type="button" class="button-input  button-input-with-menu  " tabindex="" title="Еще">
+              <span class="button-input-inner  button-input-more-inner">          
+          <svg class="svg-icon svg-controls--button-more-dims"><use xlink:href="#controls--button-more"></use></svg>
+          
+          
+                  </span>          </button></div></div></div></div></div></div>
+
+<!-- Кнопки — вариант 4 (leads-list, .button-input) -->
+<div class="list list-leads demo-wrap"><div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body-right__top demo-wrap"><div class="list__top__actions demo-wrap"><a class="js-navigate-link list-top-nav__button-setup demo-wrap"><span class="button-input button-input_add">
+                    <span class="button-input-inner__text button-input-inner__text_short-settings">
+            Настроить
+          </span>
+          <span class="button-input-inner__text">
+            Настроить воронку
+          </span>
+        </span></a></div></div></div></div></div>
+
+<!-- Кнопки — вариант 5 (leads-list, .button-input) -->
+<div class="list list-leads demo-wrap"><div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body-right__top demo-wrap"><div class="list__top__actions demo-wrap"><a href="/leads/add/" data-href="/leads/add/" class="button-input button-input_add button-input_add-lead content-table__name-link button-input_blue js-navigate-link">
+    <svg class="svg-icon svg-controls--button-add-dims"><use xlink:href="#controls--button-add"></use></svg>
+    <span class="button-input-inner__text button-input-inner__text_short ">
+      Сделка
+    </span>
+    <span class="button-input-inner__text">Новая сделка</span>
+  </a></div></div></div></div></div>
+
+<!-- Кнопки — вариант 6 (leads-list, .button-input) -->
+<div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body-right__top demo-wrap"><div class="list-top-search list-top-search-responsive demo-wrap"><div class="js-filter-sidebar filter-search hidden filter-search-multifilter filter-search_two-pane demo-wrap"><div class="modal-body__actions filter__params_manage demo-wrap"><button type="button" class="button-input   button-input-disabled js-modal-accept js-button-with-loader modal-body__actions__save button-input_blue filter__params_manage__apply" tabindex="1" id="filter_apply">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Применить
+                                        </span>
+          
+                  </span>          </button></div></div></div></div></div></div>
+
+<!-- Кнопки — вариант 7 (leads-list, .button-input) -->
+<div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body-right__top demo-wrap"><div class="list-top-search list-top-search-responsive demo-wrap"><div class="js-filter-sidebar filter-search hidden filter-search-multifilter filter-search_two-pane demo-wrap"><div class="modal-body__actions filter__params_manage demo-wrap"><button type="button" class="button-input button-cancel js-search-filter-clear" tabindex="2" style="">
+  <span>Сбросить</span>
+</button></div></div></div></div></div></div>
+
+<!-- Кнопки — вариант 8 (leads-list, .button-input) -->
+<div class="list list-leads demo-wrap"><div class="list__body clearfix demo-wrap"><div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body__holder list__body__holder-table js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="column_settings demo-wrap"><div class="column_settings__done_wrapper demo-wrap"><button type="button" class="button-input   button-input-disabled button-done-input" tabindex="-1" id="column_settings__submit">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Готово
+                                        </span>
+          
+                  </span>          </button></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

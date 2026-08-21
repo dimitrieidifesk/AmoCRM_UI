@@ -1,0 +1,11 @@
+/* css/67501.css */
+.aside-clear-button .icon-search-cancel_hidden {display:none!important}
+
+/* css/67501.css */
+.inbox__spiner.loading-full .aside__menu_container .icon-search-cancel,.search-container.loading-full .aside__menu_container .icon-search-cancel {display:none}
+
+/* css/67501.css */
+.icon.icon-search-cancel {background-position:0 -1811px;height:13px;width:13px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .search-container-wrapper .aside__menu_container .icon-search-cancel {margin:0}

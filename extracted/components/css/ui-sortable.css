@@ -1,0 +1,11 @@
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#statuses_form_wrapper .content__account__note.bottom .ui-sortable .status input::-webkit-input-placeholder {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#statuses_form_wrapper .content__account__note.bottom .ui-sortable .status {cursor:move;margin-left:0;position:relative}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#statuses_form_wrapper .content__account__note.bottom .ui-sortable .status .button-delete.remove-status-variant .icon-delete-trash {display:inline-block;height:12px;width:11px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#statuses_form_wrapper .content__account__note.bottom .ui-sortable .tips .status-possible-color {height:18px;margin:3px 2px 3px 1px;width:18px}

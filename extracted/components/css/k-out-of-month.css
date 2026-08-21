@@ -1,0 +1,8 @@
+/* css/chunks/17058.8445901074478f5e.css */
+.dbcf6d42 .k-out-of-month {visibility:hidden}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span.k-out-of-month {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.k-in-month.k-active~.k-out-of-month {color:var(--palette-text-secondary-light)}

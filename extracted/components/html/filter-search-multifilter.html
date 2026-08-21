@@ -1,0 +1,522 @@
+<!-- filter-search-multifilter — пример 1, страница: leads-list -->
+<div class="js-filter-sidebar filter-search hidden  filter-search-multifilter filter-search_two-pane" id="sidebar">
+  <div class="filter-search__wrapper custom-scroll">
+    <div class="filter-search__inner">
+      <div class="filter-search__left">
+        <ul class="filter-search__list js-filter-list" id="filter_list">
+                          
+
+                          <li class="filter__list__item filter__list__item-system-preset filter__list__item-system-can-edit filter__list__item-default  js-filter__common_settings__item-sortable js-filter-preset-link filter__list__item-selected" title="Открытые сделки" data-id="ID" data-sort="1" data-preset-key="all">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?skip_filter=Y" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: block;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Только мои сделки" data-id="ID" data-sort="2" data-preset-key="my">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[main_user][]=11594366&amp;filter[!status_id][]=142&amp;filter[!status_id][]=143&amp;useFilter=y&amp;sel=my" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Успешно завершенные" data-id="ID" data-sort="3" data-preset-key="complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[status_id][]=142&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Нереализованные сделки" data-id="ID" data-sort="4" data-preset-key="bad_complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[status_id][]=143&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=bad_complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки без задач" data-id="ID" data-sort="5" data-preset-key="leads_without_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[tasks][]=no_tasks&amp;useFilter=y&amp;sel=leads_without_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-yellow filter__list__item__icon" title="Сделки без задач"></span><span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки c просроченными задачами" data-id="ID" data-sort="6" data-preset-key="leads_with_failed_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[tasks][]=failed_tasks&amp;useFilter=y&amp;sel=leads_with_failed_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-red filter__list__item__icon" title="Сделки c просроченными задачами"></span><span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                          <li class="filter__list__item    filter__common_settings__item-trash js-filter__common_settings__item-sortable js-filter-preset-link " title="Удаленные" data-id="" data-sort="1006" data-preset-key="recycle_bin">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/trash/" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+            
+  <li class="filter__list__item filter__list__item-save js-filter-save hidden" title="Сохранить">
+    <a href="#" class="js-navigate-link filter__list__item__link">
+      <span class="filter__list__item__inner"></span>
+    </a>
+  </li>
+                </ul>
+      </div>
+
+      <div class="filter-search__right">
+        <form action="/leads/list/" method="GET" id="filter_form" class="filter__form">
+          <div class="filter-search__form-wrapper">
+                                                            <div class="filter-search__entity-wrapper" data-element-type="2">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                  <div class="filter-search__entity-wrapper filter-search__entity-wrapper_contracted" data-element-type="24">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                  <div class="filter-search__entity-wrapper filter-search__entity-wrapper_contracted" data-element-type="1">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                  <div class="filter-search__entity-wrapper filter-search__entity-wrapper_contracted" data-element-type="3">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                                    </div>
+
+          
+                  <div id="filter-search__tags-lib" class="filter-search__tags-lib tags-lib"><h3 class="filter-search__entity-header tags-lib__header "><span class="filter-search__entity-header-text"></span><span class="filter-search__entity-header-spacer"></span><span class="tags-lib__link-text tags-lib__link-text_manage js-tags-lib__manage"></span><div class="tags-lib__tags-logic-holder card-holder__fields"></div></h3><div class="suggest tags-lib__suggest js-suggest"><ul class="suggest__list js-suggest-list"></ul><ul class="suggest__items-suggest tags-lib__items-suggest "></ul></div></div></form>
+      </div>
+    </div>
+  </div>
+
+    <div id="search-suggest-drop-down-menu" class="search-results custom-scroll">
+    <div id="search-suggest-drop-down-menu_container">
+
+
+    
+    
+    
+  
+  
+  
+  
+  
+  
+              
+                  
+                  
+                      
+                    
+                    
+                    
+                    
+  
+
+</div>
+  </div>
+
+  <div class="modal-body__actions filter__params_manage">
+      
+    
+        <button type="button" class="button-input   button-input-disabled js-modal-accept js-button-with-loader modal-body__actions__save button-input_blue filter__params_manage__apply" tabindex="1" id="filter_apply">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Применить
+                                        </span>
+          
+                  </span>          </button>
+
+    
+          
+<button type="button" class="button-input button-cancel js-search-filter-clear" tabindex="2" style="">
+  <span>Сбросить</span>
+</button>
+    
+                </div>
+</div>
+
+<!-- filter-search-multifilter — пример 2, страница: leads-pipeline -->
+<div class="js-filter-sidebar filter-search hidden  filter-search-multifilter filter-search_two-pane" id="sidebar">
+  <div class="filter-search__wrapper custom-scroll">
+    <div class="filter-search__inner">
+      <div class="filter-search__left">
+        <ul class="filter-search__list js-filter-list" id="filter_list">
+                          
+
+                          <li class="filter__list__item filter__list__item-system-preset filter__list__item-system-can-edit filter__list__item-default  js-filter__common_settings__item-sortable js-filter-preset-link filter__list__item-selected" title="Открытые сделки" data-id="ID" data-sort="1" data-preset-key="all">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?skip_filter=Y" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: block;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Только мои сделки" data-id="ID" data-sort="2" data-preset-key="my">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[main_user][]=11594366&amp;filter[!status_id][]=142&amp;filter[!status_id][]=143&amp;useFilter=y&amp;sel=my" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Успешно завершенные" data-id="ID" data-sort="3" data-preset-key="complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[pipe][8702138][]=142&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Нереализованные сделки" data-id="ID" data-sort="4" data-preset-key="bad_complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[pipe][8702138][]=143&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=bad_complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки без задач" data-id="ID" data-sort="5" data-preset-key="leads_without_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[tasks][]=no_tasks&amp;useFilter=y&amp;sel=leads_without_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-yellow filter__list__item__icon" title="Сделки без задач"></span><span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки c просроченными задачами" data-id="ID" data-sort="6" data-preset-key="leads_with_failed_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[tasks][]=failed_tasks&amp;useFilter=y&amp;sel=leads_with_failed_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-red filter__list__item__icon" title="Сделки c просроченными задачами"></span><span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+            
+  <li class="filter__list__item filter__list__item-save js-filter-save hidden" title="Сохранить">
+    <a href="#" class="js-navigate-link filter__list__item__link">
+      <span class="filter__list__item__inner"></span>
+    </a>
+  </li>
+                </ul>
+      </div>
+
+      <div class="filter-search__right">
+        <form action="/leads/pipeline/8702138/" method="GET" id="filter_form" class="filter__form">
+          <div class="filter-search__form-wrapper">
+                                                            <div class="filter-search__entity-wrapper" data-element-type="2">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                  <div class="filter-search__entity-wrapper filter-search__entity-wrapper_contracted" data-element-type="24">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                  <div class="filter-search__entity-wrapper filter-search__entity-wrapper_contracted" data-element-type="1">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                  <div class="filter-search__entity-wrapper filter-search__entity-wrapper_contracted" data-element-type="3">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                                    </div>
+
+          
+                  <div id="filter-search__tags-lib" class="filter-search__tags-lib tags-lib"><h3 class="filter-search__entity-header tags-lib__header "><span class="filter-search__entity-header-text"></span><span class="filter-search__entity-header-spacer"></span><span class="tags-lib__link-text tags-lib__link-text_manage js-tags-lib__manage"></span><div class="tags-lib__tags-logic-holder card-holder__fields"></div></h3><div class="suggest tags-lib__suggest js-suggest"><ul class="suggest__list js-suggest-list"></ul><ul class="suggest__items-suggest tags-lib__items-suggest "></ul></div></div></form>
+      </div>
+    </div>
+  </div>
+
+    <div id="search-suggest-drop-down-menu" class="search-results custom-scroll">
+    <div id="search-suggest-drop-down-menu_container">
+
+
+    
+    
+    
+  
+  
+  
+  
+  
+  
+              
+                  
+                  
+                      
+                    
+                    
+                    
+                    
+  
+
+</div>
+  </div>
+
+  <div class="modal-body__actions filter__params_manage">
+      
+    
+        <button type="button" class="button-input   button-input-disabled js-modal-accept js-button-with-loader modal-body__actions__save button-input_blue filter__params_manage__apply" tabindex="1" id="filter_apply">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Применить
+                                        </span>
+          
+                  </span>          </button>
+
+    
+          
+<button type="button" class="button-input button-cancel js-search-filter-clear" tabindex="2" style="">
+  <span>Сбросить</span>
+</button>
+    
+                </div>
+</div>
+
+<!-- filter-search-multifilter — пример 3, страница: pipeline-interactive -->
+<div class="js-filter-sidebar filter-search hidden  filter-search-multifilter filter-search_two-pane" id="sidebar">
+  <div class="filter-search__wrapper custom-scroll">
+    <div class="filter-search__inner">
+      <div class="filter-search__left">
+        <ul class="filter-search__list js-filter-list" id="filter_list">
+                          
+
+                          <li class="filter__list__item filter__list__item-system-preset filter__list__item-system-can-edit filter__list__item-default  js-filter__common_settings__item-sortable js-filter-preset-link filter__list__item-selected" title="Открытые сделки" data-id="ID" data-sort="1" data-preset-key="all">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?skip_filter=Y" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: block;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Только мои сделки" data-id="ID" data-sort="2" data-preset-key="my">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[main_user][]=11594366&amp;filter[!status_id][]=142&amp;filter[!status_id][]=143&amp;useFilter=y&amp;sel=my" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Успешно завершенные" data-id="ID" data-sort="3" data-preset-key="complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[pipe][8702138][]=142&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Нереализованные сделки" data-id="ID" data-sort="4" data-preset-key="bad_complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[pipe][8702138][]=143&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=bad_complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки без задач" data-id="ID" data-sort="5" data-preset-key="leads_without_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[tasks][]=no_tasks&amp;useFilter=y&amp;sel=leads_without_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-yellow filter__list__item__icon" title="Сделки без задач"></span><span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки c просроченными задачами" data-id="ID" data-sort="6" data-preset-key="leads_with_failed_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/pipeline/8702138/?filter[tasks][]=failed_tasks&amp;useFilter=y&amp;sel=leads_with_failed_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-red filter__list__item__icon" title="Сделки c просроченными задачами"></span><span class="filter__list__item__inner"></span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"></span><span class="filter_items__edit__save"></span>
+        </span>
+      </li>
+            
+  <li class="filter__list__item filter__list__item-save js-filter-save hidden" title="Сохранить">
+    <a href="#" class="js-navigate-link filter__list__item__link">
+      <span class="filter__list__item__inner"></span>
+    </a>
+  </li>
+                </ul>
+      </div>
+
+      <div class="filter-search__right">
+        <form action="/leads/pipeline/8702138/" method="GET" id="filter_form" class="filter__form">
+          <div class="filter-search__form-wrapper">
+                                                            <div class="filter-search__entity-wrapper" data-element-type="2">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                  <div class="filter-search__entity-wrapper filter-search__entity-wrapper_contracted" data-element-type="24">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                  <div class="filter-search__entity-wrapper filter-search__entity-wrapper_contracted" data-element-type="1">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                  <div class="filter-search__entity-wrapper filter-search__entity-wrapper_contracted" data-element-type="3">
+                    <h3 class="filter-search__entity-header js-filter-search__entity-header"></h3>
+                    <div class="filter__custom_settings__list" id="filter_fields"></div>
+                  </div>
+                                                    </div>
+
+          
+                  <div id="filter-search__tags-lib" class="filter-search__tags-lib tags-lib"><h3 class="filter-search__entity-header tags-lib__header "><span class="filter-search__entity-header-text"></span><span class="filter-search__entity-header-spacer"></span><span class="tags-lib__link-text tags-lib__link-text_manage js-tags-lib__manage"></span><div class="tags-lib__tags-logic-holder card-holder__fields"></div></h3><div class="suggest tags-lib__suggest js-suggest"><ul class="suggest__list js-suggest-list"></ul><ul class="suggest__items-suggest tags-lib__items-suggest "></ul></div></div></form>
+      </div>
+    </div>
+  </div>
+
+    <div id="search-suggest-drop-down-menu" class="search-results custom-scroll">
+    <div id="search-suggest-drop-down-menu_container">
+
+
+    
+    
+    
+  
+  
+  
+  
+  
+  
+              
+                  
+                  
+                      
+                    
+                    
+                    
+                    
+  
+
+</div>
+  </div>
+
+  <div class="modal-body__actions filter__params_manage">
+      
+    
+        <button type="button" class="button-input   button-input-disabled js-modal-accept js-button-with-loader modal-body__actions__save button-input_blue filter__params_manage__apply" tabindex="1" id="filter_apply">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Применить
+                                        </span>
+          
+                  </span>          </button>
+
+    
+          
+<button type="button" class="button-input button-cancel js-search-filter-clear" tabindex="2" style="">
+  <span>Сбросить</span>
+</button>
+    
+                </div>
+</div>

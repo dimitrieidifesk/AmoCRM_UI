@@ -1,0 +1,3 @@
+.text-input:not(.text-input-visible-placeholder):focus::placeholder {
+  color:transparent;
+}

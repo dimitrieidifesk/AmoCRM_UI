@@ -1,0 +1,20 @@
+/* css/67501.css */
+.cell-edit-date_of_nearest_task_add .feed-compose-switcher {cursor:default}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-compose_mail .feed-compose-switcher {box-sizing:border-box;display:flex;flex-shrink:0;height:var(--feed-compose-row-height);white-space:nowrap}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-compose-switcher {cursor:pointer;height:18px;position:relative}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-compose-switcher:before {bottom:-3px;content:"";left:-1px;position:absolute;right:-1px;top:-8px}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail-thread-element .feed-compose-switcher {cursor:default}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail-thread-element .feed-compose-switcher .feed-compose-switcher__text {color:var(--palette-text-secondary-light);-webkit-text-decoration:none;text-decoration:none}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.todo-form .feed-compose-switcher {display:none}

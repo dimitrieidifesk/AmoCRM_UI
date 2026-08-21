@@ -1,0 +1,15 @@
+.hs-fixed-header .pipeline_status__head_title,.list-customers .pipeline_status__head_title,.list-pipeline .pipeline_status__head_title,.list-todo-line .pipeline_status__head_title {
+  color:var(--palette-text-primary);
+}
+.list-pipeline .pipeline_leads__quick_add__wrapper {
+  background:var(--palette-background-default);
+}
+.list-pipeline .pipeline_leads__quick_add_button {
+  border:1px dashed var(--palette-border-default);
+}
+.list-pipeline .pipeline_leads__quick_add_button,.pipeline_leads__quick_add_form.pipeline-item__quick-add {
+  background:var(--palette-background-default);
+}
+.list-pipeline .pipeline_cell-head--active {
+  background-color:var(--palette-background-default);
+}

@@ -1,0 +1,17 @@
+/* css/67501.css */
+.head_2 {font-size:18px}
+
+/* css/67501.css */
+.head_2,.head_3 {color:var(--palette-text-primary)}
+
+/* css/chunks/settings_redesign.ca6f886916a3aec9.css */
+.modal-redesign-beta-confirm .modal-body__caption.head_2 {font-weight:400}
+
+/* css/chunks/settings_redesign.ca6f886916a3aec9.css */
+.modal-redesign-beta-confirm .modal-body__caption.head_2 strong {font-weight:700}
+
+/* css/chunks/settings_redesign.ca6f886916a3aec9.css */
+.modal-redesign-beta-confirm .modal-body__caption.head_2 p.redesign-beta-archived-p {margin:0}
+
+/* css/chunks/settings_redesign.ca6f886916a3aec9.css */
+.modal-redesign-beta-confirm .modal-body__caption.head_2 p.redesign-beta-archived-p:first-of-type {margin-bottom:24px}

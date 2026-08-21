@@ -1,0 +1,13 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-tabs {display:flex;height:29px;margin:0 calc(var(--fields_side_padding) - 8px);position:relative;-webkit-user-select:none;user-select:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-tabs.dots-active .card-tabs-slider,.card-tabs.dots-active .card-tabs__item_preload:after {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-tabs.dots-active .card-tabs__dots {z-index:16}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .card-tabs {height:auto!important}
+}

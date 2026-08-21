@@ -1,0 +1,6 @@
+.nav__menu__item__icon.icon-agents-and-bots:before {
+  background-image:var(--icon-nav-menu-agents-and-bots);
+}
+.nav__menu__item-selected .nav__menu__item__icon.icon-agents-and-bots:before {
+  background-image:var(--icon-nav-menu-agents-and-bots-active);
+}

@@ -1,0 +1,43 @@
+.grid-item_convertable .dashboard-tile__settings-title {
+  border-bottom:1px solid #4c8bf7;
+}
+.dashboard-skin__amo .grid-item_edit .dashboard-tile__item.dashboard-tile__item_top-chart {
+  background:rgba(35,109,180,0.95);
+  background:_;
+}
+.dashboard-skin__amo .grid-item_loading .dashboard-tile__item {
+  background:linear-gradient(313deg,rgba(35,109,180,0.95),rgba(65,135,211,0.95) 48%,rgba(35,109,180,0.95));
+}
+.dashboard-skin__amo .grid-item_loading .dashboard-tile__item.dashboard-tile__item_top-chart {
+  background:linear-gradient(313deg,rgba(35,109,180,0.45),rgba(65,135,211,0.45) 48%,rgba(35,109,180,0.45));
+}
+.dashboard-skin__black .grid-item_edit .dashboard-tile__item.dashboard-tile__item_top-chart {
+  background:rgba(255,255,255,0.95);
+  background:_;
+}
+.dashboard-skin__black .grid-item_loading .dashboard-tile__item {
+  background:linear-gradient(313deg,rgba(255,255,255,0.95),rgba(45,126,169,0.95) 48%,rgba(255,255,255,0.95));
+}
+.dashboard-skin__black .grid-item_loading .dashboard-tile__item.dashboard-tile__item_top-chart {
+  background:linear-gradient(313deg,rgba(255,255,255,0.45),rgba(45,126,169,0.45) 48%,rgba(255,255,255,0.45));
+}
+.dashboard-skin__white .grid-item_edit .dashboard-tile__item.dashboard-tile__item_top-chart {
+  background:rgba(15,15,15,0.95);
+  background:_;
+}
+.dashboard-skin__white .grid-item_loading .dashboard-tile__item {
+  background:linear-gradient(313deg,rgba(15,15,15,0.95) 13%,rgba(85,134,234,0.95) 50%,rgba(15,15,15,0.95) 87%);
+}
+.dashboard-skin__white .grid-item_loading .dashboard-tile__item.dashboard-tile__item_top-chart {
+  background:linear-gradient(313deg,rgba(15,15,15,0.45) 13%,rgba(85,134,234,0.45) 50%,rgba(15,15,15,0.45) 87%);
+}
+.dashboard-skin__violet .grid-item_edit .dashboard-tile__item.dashboard-tile__item_top-chart {
+  background:rgba(55,96,176,0.95);
+  background:linear-gradient(180deg,rgba(55,96,176,0.95),rgba(56,47,147,0.95));
+}
+.dashboard-skin__violet .grid-item_loading .dashboard-tile__item {
+  background:linear-gradient(313deg,rgba(56,47,147,0.95),rgba(55,96,176,0.95) 48%,rgba(56,47,147,0.95));
+}
+.dashboard-skin__violet .grid-item_loading .dashboard-tile__item.dashboard-tile__item_top-chart {
+  background:linear-gradient(313deg,rgba(56,47,147,0.45),rgba(55,96,176,0.45) 48%,rgba(56,47,147,0.45));
+}

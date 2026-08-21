@@ -1,0 +1,39 @@
+.responsive_toggler .control-toggler__item-selected {
+  color:var(--palette-text-primary);
+}
+.responsive-toggler-container_leads-statuses-container .responsive_toggler .control-toggler__item:before {
+  background:none;
+}
+.responsive_toggler .button-input {
+  background:var(--palette-background-default);
+}
+.responsive-toggler-container .responsive_toggler .button-input {
+  background:none;
+}
+.responsive_toggler .control-toggler__item:not(.control-toggler__item-selected):hover:before {
+  background:#f8f8f8!important;
+}
+.dashboard-skin__amo .goals-o-meter__current-goal,.dashboard-skin__amo .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected {
+  color:#fff;
+}
+.dashboard-skin__amo .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected:before {
+  border-color:#fff;
+}
+.dashboard-skin__black .goals-o-meter__current-goal,.dashboard-skin__black .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected {
+  color:#fff;
+}
+.dashboard-skin__black .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected:before {
+  border-color:#fff;
+}
+.dashboard-skin__white .goals-o-meter__current-goal,.dashboard-skin__white .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected {
+  color:#173041;
+}
+.dashboard-skin__white .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected:before {
+  border-color:#173041;
+}
+.dashboard-skin__violet .goals-o-meter__current-goal,.dashboard-skin__violet .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected {
+  color:#fff;
+}
+.dashboard-skin__violet .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected:before {
+  border-color:#fff;
+}

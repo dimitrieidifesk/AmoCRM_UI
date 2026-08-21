@@ -1,0 +1,3 @@
+.analytics__pipeline .l-analytics.row:last-child {
+  background:var(--palette-background-primary);
+}

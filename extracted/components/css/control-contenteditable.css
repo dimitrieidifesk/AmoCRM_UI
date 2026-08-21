@@ -1,0 +1,8 @@
+/* css/67501.css */
+.control-contenteditable {cursor:text;position:relative}
+
+/* css/67501.css */
+.control-contenteditable_suggested .control-contenteditable__area {font-weight:700}
+
+/* css/67501.css */
+html.no-touch .control-contenteditable_suggested .control-contenteditable__area {line-height:18px}

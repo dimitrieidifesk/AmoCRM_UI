@@ -1,0 +1,49 @@
+/* css/chunks/pipeline.25226562e98f979a.css */
+.todo-line_content .pipeline__no-items {margin-left:0;padding:3px 0}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content {padding:0}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline__body {margin:0}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_row {display:flex;justify-content:center;padding:0 15px}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_row-head {height:55px;margin:0}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_row>.pipeline_cell {padding-left:7px;padding-right:7px}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_row>.pipeline_cell:first-child {padding-left:15px}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_row>.pipeline_cell:last-child {display:flex;flex-direction:column;padding-right:7px}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_cell {flex:1 0 auto;max-width:350px;min-width:305px;padding-right:0}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_cell-aside-item {width:unset}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_cell>.pipeline_cell {flex-grow:0;height:auto;margin-bottom:19px;width:100%}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_cell .pipeline_cell .pipeline_items__list {min-height:auto}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_cell-head {flex-shrink:0;height:67px;min-width:0}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_status__head {padding-bottom:7px}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .todo-line_content .pipeline_status__head .block-counter {color:var(--palette-text-primary);display:block;font-size:15px;font-weight:400;opacity:.7;padding-top:1px;text-transform:none}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+@media only screen and (-webkit-min-device-pixel-ratio:2),only screen and (-webkit-min-device-pixel-ratio:2.3636363636363638),only screen and (min-device-pixel-ratio:2),only screen and (min-resolution:227dpi),only screen and (min-resolution:2dppx) {
+  .todo-line_item-icon-inner {margin-top:-1px}
+}

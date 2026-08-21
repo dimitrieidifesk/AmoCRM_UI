@@ -1,0 +1,44 @@
+/* css/67501.css */
+.ui-title {font-family:PT Sans,Arial,sans-serif;font-weight:700}
+
+/* css/67501.css */
+.ui-title--s {font-size:12px;line-height:16px}
+
+/* css/67501.css */
+.ui-title--m {font-size:14px;line-height:20px}
+
+/* css/67501.css */
+.ui-title--l {font-size:15px;line-height:19px}
+
+/* css/67501.css */
+.ui-title--xl {font-size:18px;line-height:25px}
+
+/* css/67501.css */
+.ui-title--xxl {font-size:24px;line-height:31px}
+
+/* css/67501.css */
+.ui-title--3xl {font-size:32px;line-height:38px}
+
+/* css/67501.css */
+.ui-title--caption {font-family:PT Sans Caption,Arial Black,sans-serif;line-height:normal}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.amo-market-application__head .ui-title {color:var(--palette-text-primary);font-weight:400}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.amo-market-sales-head .ui-title {font-weight:400}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton__settings-sources .ui-title {font-weight:400;padding:11px 0 4px 22px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.files-modal-linked-entities__group .ui-title {margin-bottom:4px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.files-modal-linked-entities__group--companies .ui-title,.files-modal-linked-entities__group--contacts .ui-title {margin-bottom:-4px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.modal-api-limits-package-info__list-item .ui-title {display:inline-block;font-weight:400}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.modal-ai-tokens-package-info__list-item .ui-title {display:inline-block;font-weight:400}

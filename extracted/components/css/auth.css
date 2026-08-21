@@ -1,0 +1,239 @@
+/* css/auth.css */
+.auth_form_wrapper,
+.auth_form,
+.auth_form_wrapper div,
+.auth_form_wrapper span,
+.auth_form_wrapper input,
+.auth_form_wrapper button {-webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;}
+
+/* css/auth.css */
+.auth_form_wrapper {position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 100;
+
+  width: 374px;
+
+  font-size: 15px;
+  font-family: 'PT Sans', Arial, sans-serif;
+  color: var(--color-steel-mist);
+
+  background: #162b3a;}
+
+/* css/auth.css */
+.auth_form__field_wrapper {margin-top: 12px;}
+
+/* css/auth.css */
+.auth_form__field_wrapper_captcha {display: flex;
+  align-items: center;}
+
+/* css/auth.css */
+.auth_form {padding: 0 39px;
+  position: absolute;
+  width: 100%;
+  top: 33.5%;
+  z-index: 100;}
+
+/* css/auth.css */
+.auth_form:before {content: '';
+  position: absolute;
+  top: -65.6px;
+  left: 41%;
+  z-index: -1;
+
+  width: 159px;
+  height: 150px;
+  margin-left: -46px;
+
+  background-image: url(/frontend/images/interface/i/amocrm.svg);
+  background-size: contain;
+  background-repeat: no-repeat;}
+
+/* css/auth.css */
+.auth_form.auth_kommo:before {background-image: url(/frontend/images/interface/i/auth/logo-kommo_150x150.png);
+  width: 148px;
+  top: -120px;
+  margin-left: -40.5px;}
+
+/* css/auth.css */
+.auth_form__sso_text {font-weight: 700;}
+
+/* css/auth.css */
+.auth_form__sso_text_wrapper {color: #ffffff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-51%, -48%);}
+
+/* css/auth.css */
+.custom_input__wrapper .auth_form__icon {position: absolute;
+  top: 5px;
+  left: 8px;
+  -webkit-transform: translateZ(0);
+  -ms-transform: translateZ(0);
+  -o-transform: translateZ(0);
+  transform: translateZ(0);}
+
+/* css/auth.css */
+.auth_mfa-error-wrapper,
+.auth_mfa-active-error-wrapper {margin-top: 5px;}
+
+/* css/auth.css */
+.auth_mfa-resend-wrapper {display: flex;
+  align-items: center;
+  gap: 4px;}
+
+/* css/auth.css */
+.auth_recovery-resend-wrapper {display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-top: 4px;}
+
+/* css/auth.css */
+.auth_recovery-resend-container {margin-top: 10px;}
+
+/* css/auth.css */
+.auth_mfa-resend-loader,
+.auth_recovery-resend-loader {scale: 0.8;}
+
+/* css/auth.css */
+.auth_mfa-resend,
+.auth_recovery-resend {color: var(--color-dodger-blue);
+  text-decoration: underline;
+
+  cursor: pointer;}
+
+/* css/auth.css */
+.auth_mfa-error {font-size: 15px;
+  color: var(--color-begonia);}
+
+/* css/auth.css */
+.auth_form__forgot_password {position: absolute;
+  text-decoration: none;
+  text-align: right;
+  color: #2e4567;
+  right: 10px;
+  top: 8px;
+  cursor: pointer;}
+
+/* css/auth.css */
+.auth_form__captcha_img_container {display: inline-block;
+  position: relative;}
+
+/* css/auth.css */
+.auth_form__reload_captcha {display: inline-block;
+  margin-left: 21px;
+  margin-bottom: 2px;
+  cursor: pointer;}
+
+/* css/auth.css */
+.auth_form__field_wrapper-buttons {text-align: justify;
+  margin-bottom: -10px;}
+
+/* css/auth.css */
+.auth_form__field_wrapper-sso {position: relative;
+  height: 36px;
+  background: #6ba572;
+  border-radius: var(--border-radius-default) 2px 2px var(--border-radius-default);
+  cursor: pointer;
+  margin-top: 30px;}
+
+/* css/auth.css */
+.auth_form_text {height: 100px;
+  display: table-cell;
+  vertical-align: bottom;}
+
+/* css/auth.css */
+.auth_form__field_wrapper-buttons:after {content: '';
+  display: inline-block;
+  width: 100%;}
+
+/* css/auth.css */
+.auth_form__submit,
+.auth_form__lockout-enable,
+.auth__mfa-active-confirm {padding-top: 1px;
+  margin: 0 0 1px;
+  border: none;
+  font-size: 15px;
+  background: #1891d4;
+  border-radius: var(--border-radius-default);
+  width: 140px;
+  height: 36px;
+  cursor: pointer;
+  font-style: normal;
+  font-weight: normal;
+  line-height: normal;
+  color: #ffffff;}
+
+/* css/auth.css */
+.auth_form__submit.btn-disabled,
+.auth_form__lockout-enable.btn-disabled {cursor: default;
+  opacity: 0.5;}
+
+/* css/auth.css */
+.auth_form__register,
+.auth_form__lockout-switch,
+.auth_form__lockout-back {display: inline-block;
+  font-size: 15px;
+  text-decoration: none;
+  background: #162b3a;
+  border: 1px solid #2b4a5d;
+  border-radius: var(--border-radius-default);
+  width: 140px;
+  padding: 8px 0px 7px;
+  cursor: pointer;
+  text-align: center;
+  font-style: normal;
+  font-weight: normal;
+  line-height: normal;
+  color: #ffffff;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;}
+
+/* css/auth.css */
+.auth_form__lockout-switch {margin-left: 16px;}
+
+/* css/auth.css */
+.auth_form .icon-checkbox {width: 19px;
+  height: 19px;
+  vertical-align: middle;
+  background: transparent;}
+
+/* css/auth.css */
+.auth_form .icon-checkbox-label {display: inline-block;
+  vertical-align: middle;
+
+  font-size: 15px;
+  line-height: normal;
+  font-weight: normal;
+  font-style: normal;
+  letter-spacing: 0.3px;
+  color: var(--color-steel-mist);
+
+  cursor: pointer;}
+
+/* css/auth.css */
+.auth_form__error {color: #f37575;
+  margin-top: 5px;
+  line-height: normal;}
+
+/* css/auth.css */
+.session_end_wrapper .auth_form__forgot_password {top: 10px;}
+
+/* css/auth.css */
+.auth_form__remember {margin-top: 5px;}
+
+/* css/auth.css */
+.auth_form_buttons_wrapper {display: flex;
+  align-items: center;}
+
+/* css/auth.css */
+.auth_form__text {margin-bottom: 20px;
+
+  .auth_form__text_link {
+    color: var(--color-dodger-blue);
+  }}

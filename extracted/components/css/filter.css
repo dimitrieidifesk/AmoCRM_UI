@@ -1,0 +1,77 @@
+/* css/67501.css */
+.list-small-screen .filter {-webkit-backface-visibility:hidden;position:relative;z-index:1}
+
+/* css/67501.css */
+.filter__list__item .filter_items__user_value_placeholder,.filter__list__item a {-webkit-backface-visibility:hidden;color:var(--palette-text-secondary-light);display:block;max-width:100%;overflow:hidden;-webkit-text-decoration:none;text-decoration:none;text-overflow:ellipsis;white-space:nowrap}
+
+/* css/67501.css */
+.filter__holder:not(.filter-add-mode-active) .filter__list__item-filter.showed .caption,.filter__list__item-selected .filter_items__user_value_placeholder,.filter__list__item-selected a {color:#1b94d7;font-weight:700}
+
+/* css/67501.css */
+.filter__list__item-selected.filter__list__item-edit-mode .filter_items__user_value_placeholder,.filter__list__item-selected.filter__list__item-edit-mode a {font-weight:400}
+
+/* css/67501.css */
+.filter__common_settings__item-preset.js-filter__common_settings__item-sortable .filter_items__user_value_placeholder,.filter__common_settings__item-preset.js-filter__common_settings__item-sortable a {right:45px}
+
+/* css/67501.css */
+.filter__common_settings__item_selected .filter_items__user_value,.filter__common_settings__item_selected .filter_items__user_value_placeholder,.filter__common_settings__item_selected a {color:var(--palette-text-primary)}
+
+/* css/67501.css */
+.filter_items__edit {cursor:pointer;display:block;height:100%;position:absolute;right:-4px;top:0;width:56px;z-index:3}
+
+/* css/67501.css */
+.list-small-screen .filter_items__edit {right:21px}
+
+/* css/67501.css */
+.filter_items__edit__btn {left:24px;opacity:.4;padding:10px;position:absolute;top:8px}
+
+/* css/67501.css */
+.filter_items__edit__btn .icon-pencil {background:var(--icon-pencil);background-repeat:no-repeat}
+
+/* css/67501.css */
+.filter_items__edit__delete,.filter_items__edit__save {display:inline-block;left:23px;opacity:0;padding:7px;position:absolute;top:11px;transform:scale(0);transform-origin:50% 50%;transition:transform .1s ease}
+
+/* css/67501.css */
+.filter_items__edit__delete {left:0;top:-5px}
+
+/* css/67501.css */
+.filter__list__item-edit-mode .filter_items__edit__delete,.filter__list__item-edit-mode .filter_items__edit__save {opacity:1;transform:scale(1)}
+
+/* css/67501.css */
+.filter_items__user_value {background:transparent;color:var(--palette-text-secondary-light);line-height:20px;position:relative;width:100%;z-index:1}
+
+/* css/67501.css */
+.filter__list__item-edit-mode .filter_items__edit__btn {display:none}
+
+/* css/67501.css */
+.filter__list__item .filter_items__edit.filter_items__system-edit {display:none}
+
+/* css/67501.css */
+.filter__list__item.filter__list__item-system-preset.filter__list__item-system-can-edit .filter_items__edit {display:block}
+
+/* css/67501.css */
+.filter__list__item.filter__common_settings__item-trash .filter_items__edit {display:none}
+
+/* css/67501.css */
+.filter_items__user_value_placeholder {display:inline-block;height:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;width:100%}
+
+/* css/67501.css */
+.filter_items__handle {cursor:move;display:none;height:100%;left:-30px;position:absolute;top:0;width:30px}
+
+/* css/67501.css */
+.filter__list__item-edit-sortable-mode .filter_items__handle {display:block}
+
+/* css/67501.css */
+.list-small-screen .filter_items__handle {left:0}
+
+/* css/67501.css */
+.filter_items__handle .icon {left:16px;position:absolute;top:16px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter_items__handle {left:-16px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter_next_date .date_filter {z-index:18}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter_next_date .date_filter .custom_select__item-today {margin-top:2px}

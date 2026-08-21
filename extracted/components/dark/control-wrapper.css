@@ -1,0 +1,11 @@
+.card-holder__fields .card-fields__top-name-input-wrapper .card-fields__top-name-input:not(.control-wrapper),.inbox-messaging-card-header .card-fields__top-name-input-wrapper .card-fields__top-name-input:not(.control-wrapper),.segments-page-item__fields .card-fields__top-name-input-wrapper .card-fields__top-name-input:not(.control-wrapper) {
+  border-bottom:1px solid transparent;
+}
+.card-holder__fields .card-fields__top-name-input-wrapper .card-fields__top-name-input:not(.control-wrapper):focus,.inbox-messaging-card-header .card-fields__top-name-input-wrapper .card-fields__top-name-input:not(.control-wrapper):focus,.segments-page-item__fields .card-fields__top-name-input-wrapper .card-fields__top-name-input:not(.control-wrapper):focus {
+  border-bottom-color:var(--edit_border_color);
+}
+.control-wrapper:after {
+  border-left:3px solid transparent;
+  border-right:3px solid transparent;
+  border-top:4px solid #000;
+}

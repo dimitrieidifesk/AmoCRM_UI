@@ -1,0 +1,98 @@
+/* css/67501.css */
+.operday .list-row:not(.list-row-head):hover {background-color:var(--palette-background-default)!important}
+
+/* css/67501.css */
+.operday-analytic__modal .list-row:not(.list-row-head):hover {background-color:var(--palette-background-default)!important}
+
+/* css/67501.css */
+html.no-touch .list-row:not(.list-row-head):not(.list-row_failed):hover {background:var(--palette-table-hover-background)}
+
+/* css/67501.css */
+html.no-touch .list-row:not(.list-row-head):not(.list-row_failed):hover .list-row__template-name__table-add_tag {background:var(--palette-table-hover-background)}
+
+/* css/67501.css */
+html.no-touch .list-row:not(.list-row-head):not(.list-row_failed):hover .list-row__cell_filtered {background:var(--palette-table-hover-background)}
+
+/* css/67501.css */
+.list-leads-unsorted .list-row .content-table__item__inner:after,.list-leads-unsorted .list-row:not(.list-row-head) .list-row__cell-template-smart_date .content-table__item__inner__value {color:#cdcfd3;float:right;font-size:13px;line-height:20px;margin-right:5px}
+
+/* css/67501.css */
+.unsorted__list__body__holder .list-row-head:first-child>.cell-head:nth-child(2) {display:table-cell;width:24.7%;z-index:20}
+
+/* css/67501.css */
+.unsorted__list__body__holder .list-row-head>.cell-head.list-row__cell-template-id {width:32px}
+
+/* css/67501.css */
+.list-row-head+.list-row .button-input.list-row__template-name__right-button_collapsible {padding:1px 4px}
+
+/* css/67501.css */
+.list-row-head+.list-row .button-input.list-row__template-name__right-button_collapsible .svg-icon {margin-right:3px}
+
+/* css/67501.css */
+.list-row-head+.list-row .button-input.list-row__template-name__right-button_collapsible .button-input-inner__text {display:block}
+
+/* css/67501.css */
+.list-row:not(.list-row-head)+.list-row .list-row__cell-template-file .drive-field__download-btn .button-input-inner__text {display:none}
+
+/* css/67501.css */
+.list-row:not(.list-row-head)+.list-row .list-row__cell-template-file .drive-field__download-btn .svg-icon {margin-right:0}
+
+/* css/chunks/27873.3fccd430697d3d66.css */
+.a17d8df0c .list-row-head+.list-row .list-row__cell:first-child {border-top-left-radius:var(--border-radius-default)}
+
+/* css/chunks/27873.3fccd430697d3d66.css */
+.a17d8df0c .list-row-head+.list-row .list-row__cell:last-child {border-top-right-radius:var(--border-radius-default)}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-template-invoice_cell {padding:10px 10px 10px 0}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-template-invoice_cell:first-child {padding-left:20px}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-template-invoice_cell .text-input {height:30px;width:100%}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-description {padding-right:0}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-description .control--suggest--loader,.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-sku .control--suggest--loader {height:10px;width:10px}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-discount-inner {align-items:baseline;background:var(--palette-background-primary);border:1px solid var(--palette-border-primary);border-radius:var(--border-radius-default);box-sizing:border-box;color:var(--palette-text-primary);display:flex;font-size:15px;height:30px;padding:0 0 0 9px}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-discount-input {background:none;text-align:right;width:100%}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-discount .control--select {height:30px}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-discount .control--select--button {cursor:pointer;padding:0 9px 0 2px}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-discount .control--select--button:after {display:none}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-discount .control--select--list-opened {bottom:-2px;left:-20px;text-align:left;top:auto;width:40px}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-discount,.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-quantity,.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-unit_price,.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-vat {padding-left:10px;padding-right:0}
+
+/* css/chunks/70139.7c8d336c646e4a80.css */
+.eeeb3eb8 .list-row-head {display:none}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.calls_analytics__list_wrapper .list .list-row:not(.list-row-head) .content-table__item__inner {height:auto;max-height:36px;position:relative}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile__item_list .list__table .list-row:not(.list-row-head):not(.list-row_failed):hover {background:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile__item_list .list__table .list-row-head+.list-row .list-row__cell {border-color:transparent}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.users_rights_content .list-row[data-free-user=Y],.users_rights_content .list-row[data-free-user=Y]:not(.list-row-head):hover,.users_rights_content .list-row__group-free {background:#ebebeb}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.users_rights_content .list-row[data-free-user=Y] .list-row__cell,.users_rights_content .list-row[data-free-user=Y]:not(.list-row-head):hover .list-row__cell,.users_rights_content .list-row__group-free .list-row__cell {border-top:1px solid #e1e1e1}

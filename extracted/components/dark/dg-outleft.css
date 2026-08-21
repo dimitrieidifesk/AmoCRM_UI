@@ -1,0 +1,5 @@
+@media (min-width:100px) {
+  .integrations-slider .dg-container_com .dg-wrapper a.dg-left:after,.integrations-slider .dg-container_com .dg-wrapper a.dg-outleft:after {
+  background:var(--palette-overlay-background-primary-600);
+  }
+}

@@ -1,0 +1,6 @@
+.unsorted_analytics .incoming .progress-bar {
+  background:linear-gradient(90deg,#b8d0e5,#cadceb);
+}
+.unsorted_analytics .incoming .progress-bar:before {
+  border-top:32px solid #b8d0e5;
+}

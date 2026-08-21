@@ -1,0 +1,8 @@
+/* css/67501.css */
+.card-widgets-on-off,.card-widgets-on-off-top {cursor:pointer;position:absolute;right:0;text-align:center;width:65px}
+
+/* css/67501.css */
+.card-widgets-on-off-top {height:65px}
+
+/* css/67501.css */
+html.h-widgets-maximized .card-widgets__top .card-widgets-on-off-top,html.h-widgets-maximized .card-widgets__top .card-widgets__top__icon {display:none}

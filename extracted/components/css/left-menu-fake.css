@@ -1,0 +1,14 @@
+/* css/67501.css */
+.left-menu,.left-menu-fake {-webkit-backface-visibility:hidden;background:var(--palette-left-menu-background-primary);bottom:0;left:0;position:fixed;top:0;transform:translateZ(0);transition:width var(--left-menu-transition);-webkit-user-select:none;user-select:none;width:var(--left-menu-width);z-index:110}
+
+/* css/67501.css */
+.left-menu-fake.h-elevated,.left-menu.h-elevated {z-index:1005}
+
+/* css/67501.css */
+.left-menu-fake,.virtual-keyboard .left-menu {position:absolute}
+
+/* css/67501.css */
+.left-menu-fake {z-index:1}
+
+/* css/67501.css */
+html.no-touch .left-menu-fake {display:none}

@@ -1,0 +1,9 @@
+.l-analytics__pie .big__circle .big {
+  color:var(--palette-text-primary);
+}
+.l-analytics__pie .small__circle .big {
+  color:var(--palette-text-primary);
+}
+.lt-analytics__purchases .l-lift .title.big {
+  color:var(--palette-text-primary);
+}

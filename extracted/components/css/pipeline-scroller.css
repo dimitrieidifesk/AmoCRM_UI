@@ -1,0 +1,47 @@
+/* css/67501.css */
+html.firefox .list-todo-line .pipeline-scroller {margin-bottom:-25px!important}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.list-customers .list__body .list__body__holder .pipeline-scroller {display:flex;flex:1 0 auto;overflow:visible;position:relative;width:100%}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.list-customers .list__body .list__body__holder .pipeline-scroller .pipeline__body {display:flex;flex:1 0 auto;height:auto;min-height:100%;width:auto}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.list-customers .list__body .list__body__holder .pipeline-scroller .pipeline__body .pipeline_row {min-height:100%}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.list-customers .list__body .list__body__holder .pipeline-scroller .pipeline__body .pipeline_row .pipeline_cell {display:flex;flex-direction:column;height:auto;min-height:100%}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.list-customers .list__body .list__body__holder .pipeline-scroller .pipeline__body .pipeline_row .pipeline_cell .pipeline_items__list {height:auto}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.list-customers .pipeline-scroller,.list-pipeline .pipeline-scroller {margin-bottom:-17px;overflow-x:scroll!important;padding:0 0 51px 30px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.list-customers .pipeline-scroller:after,.list-pipeline .pipeline-scroller:after {display:none}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+html.scrollbar-width-0 .list-customers .pipeline-scroller,html.scrollbar-width-0 .list-pipeline .pipeline-scroller {margin-bottom:-17px!important}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-scroller {overflow-x:scroll!important;overflow-y:hidden;-webkit-overflow-scrolling:touch;padding:0 30px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+html.no-touch .pipeline-scroller.js-hs-scroller:after {background:var(--palette-background-default);bottom:0;content:"";left:0;position:absolute;right:0}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-scroller .pipeline_cell-unsorted+.pipeline_cell .pipeline_items__list {padding-left:0}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-scroller .email-detail {position:absolute}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-scroller .unsorted__external-pointer {border:8px solid transparent;border-left:none;border-right-color:#d2d3d5;position:absolute;right:100%;top:50%}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-scroller .unsorted__internal-pointer {border:7px solid transparent;border-left:none;border-right-color:#fff;position:absolute;right:-9px;top:-7px}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .pipeline-scroller.js-hs-scroller:after {height:17px}

@@ -1,0 +1,83 @@
+/* css/67501.css */
+.responsive_toggler {font-size:0;position:relative;vertical-align:top;z-index:10}
+
+/* css/67501.css */
+.responsive_toggler,.responsive_toggler .button-input-wrapper,.responsive_toggler .control-toggler {display:inline-block}
+
+/* css/67501.css */
+.responsive_toggler .button-input-wrapper {max-height:31px;position:relative;vertical-align:top;z-index:1000}
+
+/* css/67501.css */
+.responsive-toggler-container_leads-statuses-container .responsive_toggler .control-toggler__item {font-size:15px;padding:6px 14px}
+
+/* css/67501.css */
+.responsive_toggler .control-toggler__item-selected {color:var(--palette-text-primary);cursor:default}
+
+/* css/67501.css */
+.responsive_toggler.crop .control-toggler__item:last-child:before {border-bottom-right-radius:0;border-top-right-radius:0}
+
+/* css/67501.css */
+.responsive-toggler-container_leads-statuses-container .responsive_toggler .control-toggler__item:before {background:none}
+
+/* css/67501.css */
+.responsive_toggler .button-input {background:var(--palette-background-default);border-bottom-left-radius:0;border-bottom-right-radius:var(--border-radius-default);border-bottom-width:1px;border-left-width:0;border-top-left-radius:0;border-top-right-radius:var(--border-radius-default);max-height:31px}
+
+/* css/67501.css */
+.responsive-toggler-container .responsive_toggler .button-input {background:none}
+
+/* css/67501.css */
+.responsive_toggler .button-input-more-inner {padding:0 0 0 10px}
+
+/* css/67501.css */
+.responsive_toggler .button-input-more-icon {left:-3px;position:absolute;top:-8px}
+
+/* css/67501.css */
+.responsive_toggler:not(.list-toggler) .control-toggler__item {left:-9999px;opacity:.00001;position:absolute}
+
+/* css/67501.css */
+.responsive_toggler:not(.list-toggler) .control-toggler__item:first-child {left:0;opacity:1;position:relative}
+
+/* css/67501.css */
+.responsive_toggler .control-toggler__item:not(.control-toggler__item-selected):hover:before {background:#f8f8f8!important}
+
+/* css/67501.css */
+.responsive_toggler:not(.list-toggler) .control-toggler__item {vertical-align:top}
+
+/* css/67501.css */
+.responsive_toggler:not(.list-toggler) label.control-toggler__item.hidden-toggler-item:after {display:inline}
+
+/* css/67501.css */
+.responsive_toggler .control-toggler__item_icon-only {box-sizing:border-box;height:31px;padding:4px 0 0!important;width:38px}
+
+/* css/67501.css */
+.responsive_toggler .control-toggler__item_icon-only .icon.icon-heading {display:none;margin-left:0;vertical-align:middle}
+
+/* css/67501.css */
+.responsive_toggler .control-toggler__item_icon-only:not(.control-toggler__item-selected):not(:hover) .icon-heading:not(.icon-heading-hover) {display:inline-block}
+
+/* css/67501.css */
+.responsive_toggler .control-toggler__item_icon-only.control-toggler__item-selected .icon-heading-hover,.responsive_toggler .control-toggler__item_icon-only:hover .icon-heading-hover {display:inline-block}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__amo .goals-o-meter__current-goal,.dashboard-skin__amo .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected {color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__amo .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected:before {border-color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__black .goals-o-meter__current-goal,.dashboard-skin__black .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected {color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__black .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected:before {border-color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .goals-o-meter__current-goal,.dashboard-skin__white .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected {color:#173041}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected:before {border-color:#173041}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__violet .goals-o-meter__current-goal,.dashboard-skin__violet .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected {color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__violet .goals-o-meter__switcher .responsive_toggler .control-toggler__item-selected:before {border-color:#fff}

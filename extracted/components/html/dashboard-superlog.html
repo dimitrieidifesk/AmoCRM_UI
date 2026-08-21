@@ -1,0 +1,425 @@
+<!-- dashboard-superlog — пример 1, страница: dashboard -->
+<div class="dashboard-superlog">
+    <div class="dashboard-superlog__slide-block" id="list__body-right">
+      <div class="dashboard-superlog__header">
+        <button class="dashboard-superlog__header-close js-dashboard-search-events-close">
+          <svg class="svg-icon svg-cards--close-dims">
+            <use xlink:href="#cards--close"></use>
+          </svg>
+        </button>
+
+          
+
+<div class="list-top-search list-top-search-no-filter list-top-search-responsive " id="search_input_wrapper">
+  
+  <div class="list-top-search__input-wrapper">
+    <div class="list-top-search__apply-block h-hidden">
+      <button class="list-top-search__apply-button js-filter-apply">
+        <span></span>
+      </button>
+    </div>
+    <div class="list-top-search__input-block">
+              <span class="list-top-search__input list-top-search__input-placeholder">Фильтр</span>
+            
+        <span class="list-top-search__summary">
+    <span class="list-top-search__summary-text"></span>
+  </span>
+
+      <div class="list-top-search__info h-hidden" id="search_clear_button">
+        <span class="list-top-search__actions-icon list-top-search__actions-icon_cancel js-search-cancel"></span>
+        <span class="list-top-search__actions-icon list-top-search__actions-icon_hide js-search-hide"></span>
+      </div>
+      <div class="list-top-search__info h-hidden" id="search_loader">
+        <span class="spinner-icon "></span>
+      </div>
+    </div>
+  </div>
+  <label for=""><svg class="list-top-search__icon svg-icon svg-common--filter-search-dims"><use xlink:href="#common--filter-search"></use></svg></label>
+
+        </div>
+      </div>
+
+      <div class="dashboard-superlog__wrapper">
+        
+
+<div class="list__table__holder js-hs-scroller custom-scroll dashboard-superlog__list " id="dashboard-superlog-table-holder">
+  
+  <div class="js-scroll-container list__table  " id="list_table">
+
+          <div class="js-list-columns-group list__col-group" id="list_col_group">	
+		
+					<div class="js-list-column-code-date_create js-list-column list__col-group__column" style="width:18.0000%; " data-field-template="date" data-field-code="date_create"></div>
+					<div class="js-list-column-code-author js-list-column list__col-group__column" style="width:17.0000%; " data-field-template="text" data-field-code="author"></div>
+					<div class="js-list-column-code-object js-list-column list__col-group__column" style="width:17.0000%; " data-field-template="event_object" data-field-code="object"></div>
+					<div class="js-list-column-code-name js-list-column list__col-group__column" style="width:17.0000%; " data-field-template="text" data-field-code="name"></div>
+					<div class="js-list-column-code-event js-list-column list__col-group__column" style="width:21.0000%; " data-field-template="text" data-field-code="event"></div>
+					<div class="js-list-column-code-value_before js-list-column list__col-group__column" style="width:20.0000%; " data-field-template="event" data-field-code="value_before"></div>
+					<div class="js-list-column-code-value_after js-list-column list__col-group__column" style="width:20.0000%; " data-field-template="event" data-field-code="value_after"></div>
+	</div>
+
+      <div class="list-row list-row-head js-list-row js-list-row-head " id="list_head">
+  
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-date list-row__cell-date_create " data-field-template="date" data-field-name="" data-field-code="date_create" style="">
+  <div class="cell-head__inner"></div>
+
+  </div>
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-text list-row__cell-author " data-field-template="text" data-field-name="filter[main_user][]" data-field-code="author" style="">
+  <div class="cell-head__inner"></div>
+
+  </div>
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-event_object list-row__cell-object " data-field-template="event_object" data-field-name="filter[entity][]" data-field-code="object" style="">
+  <div class="cell-head__inner"></div>
+
+  </div>
+      
+
+
+
+  
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head  list-row__cell-template-text list-row__cell-name " data-field-template="text" data-field-name="" data-field-code="name" style="">
+  <div class="cell-head__inner"></div>
+
+  </div>
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-text list-row__cell-event " data-field-template="text" data-field-name="filter[event_type][]" data-field-code="event" style="">
+  <div class="cell-head__inner"></div>
+
+  </div>
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-event list-row__cell-value_before " data-field-template="event" data-field-name="filter[value_before]" data-field-code="value_before" style="">
+  <div class="cell-head__inner"></div>
+
+  </div>
+      
+
+
+
+      
+    
+      
+<div class="list-row__cell js-hs-prevent js-resizable-cell list-row__cell-head cell-head js-cell-head js-cell-head_sortable list-row__cell-template-event list-row__cell-value_after " data-field-template="event" data-field-name="filter[value_after]" data-field-code="value_after" style="">
+  <div class="cell-head__inner"></div>
+
+  </div>
+  </div>
+
+        
+
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-author">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event_object list-row__cell-object">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-name">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-event">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_before">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_after">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+      </div>
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-author">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event_object list-row__cell-object">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-name">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-event">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_before">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_after">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+      </div>
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-author">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event_object list-row__cell-object">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-name">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-event">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_before">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_after">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+      </div>
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-author">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event_object list-row__cell-object">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-name">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-event">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_before">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_after">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+      </div>
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-author">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event_object list-row__cell-object">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-name">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-event">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_before">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_after">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+      </div>
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-author">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event_object list-row__cell-object">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-name">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-event">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_before">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_after">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+      </div>
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-author">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event_object list-row__cell-object">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-name">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-event">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_before">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_after">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+      </div>
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-author">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event_object list-row__cell-object">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-name">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-event">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_before">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_after">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+      </div>
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-author">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event_object list-row__cell-object">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-name">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-text list-row__cell-event">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_before">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-event list-row__cell-value_after">
+	        
+<div class="content-table__item__inner  item__no-after "></div>
+</div>
+      </div>
+  <div class="list-row js-list-row list-row-plug">
+    
+          <div class="list-row__cell list-row__cell-plug js-list-row__cell list-row__cell-template-date list-row__cell-date_create">
+	        
+<div class="content-table__ite
+<!-- … обрезано -->

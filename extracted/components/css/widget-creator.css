@@ -1,0 +1,11 @@
+/* css/67501.css */
+.widget-creator {align-items:center;color:var(--palette-text-secondary-light);display:flex;flex-shrink:0;font-size:15px;line-height:1em}
+
+/* css/67501.css */
+.widget-creator:empty {display:none}
+
+/* css/67501.css */
+.widget-creator--hover {color:var(--palette-text-primary)}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper--global .inbox-messaging__widget-creator:not(.widget-creator--hover) {color:var(--palette-text-secondary-light)}

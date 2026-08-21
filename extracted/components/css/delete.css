@@ -1,0 +1,17 @@
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.modal-wp-amoforms .amoforms__delete-form .delete_form__button {background:transparent;border:none;color:var(--palette-text-secondary-light);cursor:pointer;display:inline-block;font-size:14px;font-weight:700;line-height:14px;outline:none;padding:0 6px;text-align:center;vertical-align:middle;white-space:nowrap}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__context__item.delete svg {fill:#f86161}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.b-user .delete_role_button,.b-user .save_role_button {align-items:center;display:flex}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.b-user .delete_role_button {color:#9c9c9c;cursor:pointer;font-size:15px;font-weight:700}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.b-user .delete_role_button .svg-common--trash-dims {height:12px;width:12px}
+
+/* css/chunks/todos.21b94e9e98a1fcee.css */
+.list-todo-line .footer__todo-line .pipeline_manage__item.delete {color:#f37575}

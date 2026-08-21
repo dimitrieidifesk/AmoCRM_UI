@@ -1,0 +1,3 @@
+html.no-touch .pagination-pages:hover .pagination-link__wrapper.pagination-link__wrapper-active {
+  border-bottom:none;
+}

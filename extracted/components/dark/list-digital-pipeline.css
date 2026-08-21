@@ -1,0 +1,3 @@
+.list-digital-pipeline .checkboxes_dropdown__title_wrapper,.list-digital-pipeline .control--select--button,.segment-page-modal-trigger .checkboxes_dropdown__title_wrapper,.segment-page-modal-trigger .control--select--button {
+  background:var(--palette-background-primary);
+}

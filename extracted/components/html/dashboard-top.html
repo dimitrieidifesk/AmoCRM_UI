@@ -1,0 +1,130 @@
+<!-- dashboard-top — пример 1, страница: dashboard -->
+<div class="dashboard-top ">
+                <div class="dashboard-search">
+                      <div class="dashboard-search__logo  "></div>
+          
+                  <div class="list__top__inner list__body-right__top list__body-right__top--dashboard">
+              
+  
+<div class="list-top-search list-top-search-no-filter" id="search_input_wrapper">
+  
+  <div class="list-top-search__input-wrapper">
+    <div class="list-top-search__apply-block h-hidden">
+      <button class="list-top-search__apply-button js-filter-apply">
+        <span></span>
+      </button>
+    </div>
+    <div class="list-top-search__input-block">
+              <input type="text" class="list-top-search__input" id="search_input" placeholder="Поиск" spellcheck="false" autocomplete="off">
+            
+                    
+      <div class="list-top-search__info h-hidden" id="search_clear_button">
+        <span class="list-top-search__actions-icon list-top-search__actions-icon_cancel js-search-cancel"></span>
+        <span class="list-top-search__actions-icon list-top-search__actions-icon_hide js-search-hide"></span>
+      </div>
+      <div class="list-top-search__info h-hidden" id="search_loader">
+        <span class="spinner-icon spinner-icon-white"></span>
+      </div>
+    </div>
+  </div>
+  <label for=""><svg class="list-top-search__icon svg-icon svg-common--filter-search-dims"><use xlink:href="#common--filter-search"></use></svg></label>
+
+    <div class="js-filter-sidebar filter-search hidden" id="sidebar">
+    <div class="filter-search__wrapper hidden"></div>
+
+        <div id="search-suggest-drop-down-menu" class="search-results custom-scroll">
+      <div id="search-suggest-drop-down-menu_container">
+
+
+    
+    
+    
+  
+  
+  
+  
+  
+  
+              
+                  
+                  
+                      
+                    
+                    
+                    
+                    
+  
+
+</div>
+    </div>
+  </div>
+</div>
+          </div>
+        
+               <button type="button" class="button-input    dashboard-search__events js-dashboard-search-events" tabindex="">
+              <span class="button-input-inner  ">          
+          <svg class="svg-icon svg-dashboard--events-dims"><use xlink:href="#dashboard--events"></use></svg>
+          
+                      <span class="button-input-inner__text">
+                              События
+                                        </span>
+          
+                  </span>          </button>
+
+        </div>
+
+        <div class="dashboard-top-block">
+                    <div class="dashboard__title ">dimitrieidifesk10</div>
+
+          
+                    <div class="dashboard__togglers">
+            <div id="dashborad_date_toggler" class="dashboard__togglers-toggler js-dashboard-toggler">
+              <button class="dashboard__togglers-toggler-item js-dashboard-period-filter active" data-filter="period" data-period="day" title="Сегодня">Сегодня</button>
+              <button class="dashboard__togglers-toggler-item js-dashboard-period-filter " data-filter="period" data-period="yesterday" title="Вчера">Вчера</button>
+              <button class="dashboard__togglers-toggler-item js-dashboard-period-filter " data-filter="period" data-period="week" title="Неделя">Неделя</button>
+              <button class="dashboard__togglers-toggler-item js-dashboard-period-filter " data-filter="period" data-period="month" title="Месяц">Месяц</button>
+                            <button class="dashboard__togglers-toggler-item dashboard__togglers-toggler-item_date js-dashboard-period-filter " data-filter="period" data-period="custom" title="Период">
+                <span class="date_field_wrapper js-control-date-dashboard-period " data-kalendae-classname="">
+
+                        <input type="hidden" class="date_field__range_0" name="date_from" value="">
+    <input type="hidden" class="date_field__range_1" name="date_to" value="">
+  
+  
+  <input class="date_field empty range" id="dashboard_filter_period_range" type="text" value="" placeholder="">
+
+        <div class="date_field_wrapper--calendar">
+      <svg class="svg-card-calendar-dims"><use xlink:href="#card-calendar"></use></svg>
+    </div>
+  </span>
+              </button>
+            </div>
+
+                          <div id="dashboard_manager_toggler" class="dashboard__togglers-toggler js-dashboard-toggler">
+                <button class="dashboard__togglers-toggler-item js-dashboard-manager-filter active" data-filter="manager" data-manager="all" title="Все">Все</button>
+
+                
+<div id="managers-selector" class="dashboard__togglers-toggler-item-user-select">
+    
+  <button class="dashboard__togglers-toggler-item dashboard__togglers-toggler-item_custom js-dashboard-manager-filter " data-filter="manager" data-manager="my" title="Мои">
+    <span class="dashboard__togglers-toggler-item-user-select-title">
+      Мои
+    </span>
+
+    <a href="" class="dashboard__togglers-toggler-item-user-select-handler js-dashboard-user-select">
+      <svg class="svg-icon svg-common--arrow-down-dims">
+        <use xlink:href="#common--arrow-down"></use>
+      </svg>
+    </a>
+  </button>
+</div>
+              </div>
+            
+                          <div id="setup_tiles" class="dashboard__togglers-toggler js-dashboard-toggler">
+                <span class="dashboard__togglers-setup">
+                  <svg class="svg-icon svg-common--gear-dims"><use xlink:href="#common--gear"></use></svg>
+                  <span>Настроить</span>
+                </span>
+              </div>
+                      </div>
+        </div>
+      </div>

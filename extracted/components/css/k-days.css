@@ -1,0 +1,59 @@
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days,.kalendae .k-header {display:block;overflow:hidden}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span,.kalendae .k-header span {float:left;padding:4px 3px 0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span {height:25px;line-height:22px;text-align:center;width:25px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span.k-out-of-month {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span.k-disabled {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span.k-active {cursor:pointer}
+
+/* css/chunks/common.098ba4c762cde533.css */
+html.no-touch .kalendae .k-days span.k-active:hover {background:var(--palette-kalendae-hover-background);border-radius:20px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6),.kalendae .k-days span.k-selected.k-active {background:var(--palette-kalendae-active-element);border-radius:20px;font-weight:700;position:relative}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days .k-range {background:var(--palette-kalendae-range-element);border-radius:20px;position:relative}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae .k-days span.k-selected.k-active:before,.dashboard__togglers-kalendae.kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6):before,.dashboard__togglers-kalendae.kalendae .k-range.k-today.k-active:before {border:1px solid;border-radius:30px;bottom:0;content:"";left:0;pointer-events:none;position:absolute;right:0;top:0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae .k-days .k-range.k-active,.dashboard__togglers-kalendae.kalendae .k-range-start.k-active:not(:nth-child(7n))+.k-range.k-active:before,.dashboard__togglers-kalendae.kalendae .k-range.k-active:not(:nth-child(7n)):not(.k-range-end):after {font-weight:700}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae .k-days span:not(.k-active) {background:transparent;color:var(--palette-text-secondary-light)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+html.no-touch .dashboard-skin__amo .dashboard__togglers-kalendae .k-days span.k-active:hover {background:#9da8af!important;color:#192e3f!important}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+html.no-touch .dashboard-skin__black .dashboard__togglers-kalendae .k-days span.k-active:hover {background:#baabab!important;color:#192e3f!important}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+html.no-touch .dashboard-skin__white .dashboard__togglers-kalendae .k-days span.k-active:hover {background:#f1f2f4!important;color:#192e3f!important}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+html.no-touch .dashboard-skin__violet .dashboard__togglers-kalendae .k-days span.k-active:hover {background:#cfd0d8!important;color:#192e3f!important}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active:hover {background-color:var(--palette-background-default)}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active.calendar-nav-date__day_week-hover {background-color:var(--palette-background-default);border-radius:0}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active.calendar-nav-date__day_week-hover:nth-child(7n+1) {border-radius:20px 0 0 20px}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active.calendar-nav-date__day_week-hover:nth-child(7n) {border-radius:0 20px 20px 0}

@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Строка задачи — amoCRM</title>
+<link rel="stylesheet" href="task-row.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Строка задачи</b>
+  <span>tasks · .todo-line__item · вариантов: 6</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol viewBox="0 0 16 14" id="tasks--types-icons--6" xmlns="http://www.w3.org/2000/svg"><path d="M7.394 11.777v-.25h-.25c-2.59 0-4.65-2.035-4.65-4.489a4.57 4.57 0 014.573-4.565c2.268 0 4.193 1.603 4.607 3.78H9.792l.255.387 2.41 3.67.213.322.208-.326 2.333-3.669.244-.384h-2.021C13.008 3.102 10.303.75 7.067.75 3.584.75.75 3.614.75 7.038c0 3.433 2.92 6.212 6.394 6.212h.25v-1.473z"></path></symbol><symbol viewBox="0 0 10 11" id="tasks--types-icons--71" xmlns="http://www.w3.org/2000/svg"><path d="M2.014 4.764c.8 1.73 2.086 3.144 3.661 4.024L6.897 7.44a.522.522 0 01.564-.15 5.802 5.802 0 001.983.349c.309 0 .556.272.556.611v2.139c0 .34-.247.611-.556.611C4.228 11 0 6.35 0 .611 0 .271.25 0 .556 0H2.5c.308 0 .556.272.556.611 0 .76.11 1.497.316 2.182a.657.657 0 01-.136.62l-1.222 1.35z"></path></symbol></svg>
+<!-- Строка задачи — вариант 1 (tasks, .todo-line__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended todo-line_content demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-expire pipeline_cell-group-expire todo-line_content demo-wrap"><div class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable demo-wrap"><div class="todo-line__item todo-line__item_expired   js-hs-prevent js-pipeline-sortable ui-sortable-handle" id="id_6343693" data-id="6343693">
+    
+
+
+      
+
+
+
+
+
+
+                                                                                                                                                                                      
+    
+    
+          <div class="todo-line__item-lead-wrapper">
+                <a class="js-navigate-link todo-line__item-lead" title="79309163063" href="/leads/detail/13583073">
+            
+  79309163063
+        </a>
+                                          </div>
+    
+          <div class="todo-line__item-data">
+        <div class="todo-line__item-data-wrapper">
+                  <div class="todo-line__item-data-time  todo-line__item-data-time_expired">
+              
+  20.02.2025, 22:30,&nbsp;          </div>
+        
+                  <div class="todo-line__item-members">
+              
+  от NCC&nbsp;  для Denis
+          </div>
+                </div>
+              </div>
+    
+          <div class="todo-line__item-body">
+        <div class="todo-line__item-body-low-block">
+                      <div class="todo-line__item-body-type">
+                
+  <div class="todo-line__item-icon-wrapper">
+          <span class="todo-line__item-icon-inner"><svg class="svg-icon svg-tasks--types-icons--6-dims modal-body__inner__todo-types__item__iconpick__icon todo-line__item-icon todo-line__item-icon-follow-up"><use xlink:href="#tasks--types-icons--6"></use></svg></span>
+        <p class="todo-line__item_paragraph">Связаться</p>
+  </div>:&nbsp;
+            </div>
+          
+                      <p>
+                
+    
+  
+  
+        
+  </p><p class=" todo-line__item-break-word todo-line__item_paragraph"></p><p>отложка 2</p><p></p>
+            <p></p>
+                  </div>
+              </div>
+    
+    
+        <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="79309163063" id="lead_id_6343693" value="id_6343693" data-value="id_6343693">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div></div></div></div></div></div></div>
+
+<!-- Строка задачи — вариант 2 (tasks, .todo-line__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended todo-line_content demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-tomorrow pipeline_cell-group-tomorrow todo-line_content demo-wrap"><div class="pipeline_items__list js-pipeline-row ui-sortable demo-wrap"><div class="todo-line__item  todo-line__item_transparent  js-hs-prevent js-pipeline-sortable ui-sortable-handle" id="id_19842505" data-id="19842505">
+    
+
+
+      
+
+
+
+
+
+
+                                                                                                                                                                                      
+    
+          <div class="todo-line__item-contacts">
+        <div class="todo-line__item-contacts-wrapper">
+                      <div class="todo-line__item-contacts-contact todo-line__item-contacts-contact-inner">
+                
+  Кл
+            </div>
+
+                                        </div>
+
+                      </div>
+    
+          <div class="todo-line__item-lead-wrapper">
+                <a class="js-navigate-link todo-line__item-lead" title="Повторный заказ" href="/leads/detail/26563989">
+            
+  Повторный заказ
+        </a>
+              </div>
+    
+          <div class="todo-line__item-data">
+        <div class="todo-line__item-data-wrapper">
+                  <div class="todo-line__item-data-time  ">
+              
+  Завтра, 15:00,&nbsp;          </div>
+        
+                  <div class="todo-line__item-members">
+              
+  от NCC&nbsp;  для Denis
+          </div>
+                </div>
+              </div>
+    
+          <div class="todo-line__item-body">
+        <div class="todo-line__item-body-low-block">
+                      <div class="todo-line__item-body-type">
+                
+  <div class="todo-line__item-icon-wrapper">
+          <span class="todo-line__item-icon-inner"><svg class="svg-icon svg-tasks--types-icons--71-dims modal-body__inner__todo-types__item__iconpick__icon todo-line__item-icon" style="fill: #568FFA!important;"><use xlink:href="#tasks--types-icons--71"></use></svg></span>
+        <p class="todo-line__item_paragraph">Связаться [NCC]</p>
+  </div>:&nbsp;
+            </div>
+          
+                      <p>
+                
+    
+  
+  
+        
+  </p><p class=" todo-line__item-break-word todo-line__item_paragraph"></p><p>перезвонить</p><p></p>
+            <p></p>
+                  </div>
+              </div>
+    
+    
+        <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="Повторный заказ" id="lead_id_19842505" value="id_19842505" data-value="id_19842505">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div></div></div></div></div></div></div>
+
+<!-- Строка задачи — вариант 3 (tasks, .todo-line__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended todo-line_content demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-expire pipeline_cell-group-expire todo-line_content demo-wrap"><div class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable demo-wrap"><div class="todo-line__item todo-line__item_expired   js-hs-prevent js-pipeline-sortable ui-sortable-handle" id="id_7296937" data-id="7296937">
+    
+
+
+      
+
+
+
+
+
+
+                                                                                                                                                                                      
+    
+    
+          <div class="todo-line__item-lead-wrapper">
+                <a class="js-navigate-link todo-line__item-lead" title="79682665241" href="/leads/detail/14795679">
+            
+  79682665241
+        </a>
+                                          </div>
+    
+          <div class="todo-line__item-data">
+        <div class="todo-line__item-data-wrapper">
+                  <div class="todo-line__item-data-time  todo-line__item-data-time_expired">
+              
+  15.03.2025, 09:25,&nbsp;          </div>
+        
+                  <div class="todo-line__item-members">
+              
+  от NCC&nbsp;  для Denis
+          </div>
+                </div>
+              </div>
+    
+          <div class="todo-line__item-body">
+        <div class="todo-line__item-body-low-block">
+                      <div class="todo-line__item-body-type">
+                
+  <div class="todo-line__item-icon-wrapper">
+          <span class="todo-line__item-icon-inner"><svg class="svg-icon svg-tasks--types-icons--6-dims modal-body__inner__todo-types__item__iconpick__icon todo-line__item-icon todo-line__item-icon-follow-up"><use xlink:href="#tasks--types-icons--6"></use></svg></span>
+        <p class="todo-line__item_paragraph">Связаться</p>
+  </div>:&nbsp;
+            </div>
+          
+                      <p>
+                
+    
+  
+  
+        
+  </p><p class=" todo-line__item-break-word todo-line__item_paragraph"></p><p>Перезвонить по пропущенному</p><p></p>
+            <p></p>
+                  </div>
+              </div>
+    
+    
+        <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="79682665241" id="lead_id_7296937" value="id_7296937" data-value="id_7296937">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div></div></div></div></div></div></div>
+
+<!-- Строка задачи — вариант 4 (tasks, .todo-line__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended todo-line_content demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-expire pipeline_cell-group-expire todo-line_content demo-wrap"><div class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable demo-wrap"><div class="todo-line__item todo-line__item_expired   js-hs-prevent js-pipeline-sortable ui-sortable-handle" id="id_8533182" data-id="8533182">
+    
+
+
+      
+
+
+
+
+
+
+                                                                                                                                                                                      
+    
+    
+          <div class="todo-line__item-lead-wrapper">
+                <a class="js-navigate-link todo-line__item-lead" title="79366226687" href="/leads/detail/16199456">
+            
+  79366226687
+        </a>
+                                          </div>
+    
+          <div class="todo-line__item-data">
+        <div class="todo-line__item-data-wrapper">
+                  <div class="todo-line__item-data-time  todo-line__item-data-time_expired">
+              
+  12.04.2025, 15:40,&nbsp;          </div>
+        
+                  <div class="todo-line__item-members">
+              
+  от NCC&nbsp;  для Denis
+          </div>
+                </div>
+              </div>
+    
+          <div class="todo-line__item-body">
+        <div class="todo-line__item-body-low-block">
+                      <div class="todo-line__item-body-type">
+                
+  <div class="todo-line__item-icon-wrapper">
+          <span class="todo-line__item-icon-inner"><svg class="svg-icon svg-tasks--types-icons--6-dims modal-body__inner__todo-types__item__iconpick__icon todo-line__item-icon todo-line__item-icon-follow-up"><use xlink:href="#tasks--types-icons--6"></use></svg></span>
+        <p class="todo-line__item_paragraph">Связаться</p>
+  </div>:&nbsp;
+            </div>
+          
+                      <p>
+                
+    
+  
+  
+        
+  </p><p class=" todo-line__item-break-word todo-line__item_paragraph"></p><p>Перезвонить по пропущенному</p><p></p>
+            <p></p>
+                  </div>
+              </div>
+    
+    
+        <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="79366226687" id="lead_id_8533182" value="id_8533182" data-value="id_8533182">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div></div></div></div></div></div></div>
+
+<!-- Строка задачи — вариант 5 (tasks, .todo-line__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended todo-line_content demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-expire pipeline_cell-group-expire todo-line_content demo-wrap"><div class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable demo-wrap"><div class="todo-line__item todo-line__item_expired   js-hs-prevent js-pipeline-sortable ui-sortable-handle" id="id_8652258" data-id="8652258">
+    
+
+
+      
+
+
+
+
+
+
+                                                                                                                                                                                      
+    
+    
+          <div class="todo-line__item-lead-wrapper">
+                <a class="js-navigate-link todo-line__item-lead" title="Сделка #14613923" href="/leads/detail/14613923">
+            
+  Сделка #14613923
+        </a>
+                                          </div>
+    
+          <div class="todo-line__item-data">
+        <div class="todo-line__item-data-wrapper">
+                  <div class="todo-line__item-data-time  todo-line__item-data-time_expired">
+              
+  15.04.2025, 15:16,&nbsp;          </div>
+        
+                  <div class="todo-line__item-members">
+              
+  от NCC&nbsp;  для Denis
+          </div>
+                </div>
+              </div>
+    
+          <div class="todo-line__item-body">
+        <div class="todo-line__item-body-low-block">
+                      <div class="todo-line__item-body-type">
+                
+  <div class="todo-line__item-icon-wrapper">
+          <span class="todo-line__item-icon-inner"><svg class="svg-icon svg-tasks--types-icons--71-dims modal-body__inner__todo-types__item__iconpick__icon todo-line__item-icon" style="fill: #568FFA!important;"><use xlink:href="#tasks--types-icons--71"></use></svg></span>
+        <p class="todo-line__item_paragraph">Связаться [NCC]</p>
+  </div>:&nbsp;
+            </div>
+          
+                      <p>
+                
+    
+  
+  
+        
+  </p><p class=" todo-line__item-break-word todo-line__item_paragraph"></p><p>Отложенный вызов</p><p></p>
+            <p></p>
+                  </div>
+              </div>
+    
+    
+        <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="Сделка #14613923" id="lead_id_8652258" value="id_8652258" data-value="id_8652258">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div></div></div></div></div></div></div>
+
+<!-- Строка задачи — вариант 6 (tasks, .todo-line__item) -->
+<div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended todo-line_content demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell pipeline_cell-expire pipeline_cell-group-expire todo-line_content demo-wrap"><div class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable demo-wrap"><div class="todo-line__item todo-line__item_expired   js-hs-prevent js-pipeline-sortable ui-sortable-handle" id="id_8667370" data-id="8667370">
+    
+
+
+      
+
+
+
+
+
+
+                                                                                                                                                                                      
+    
+    
+          <div class="todo-line__item-lead-wrapper">
+                <a class="js-navigate-link todo-line__item-lead" title="Сделка #14613923" href="/leads/detail/14613923">
+            
+  Сделка #14613923
+        </a>
+                                          </div>
+    
+          <div class="todo-line__item-data">
+        <div class="todo-line__item-data-wrapper">
+                  <div class="todo-line__item-data-time  todo-line__item-data-time_expired">
+              
+  15.04.2025, 20:07,&nbsp;          </div>
+        
+                  <div class="todo-line__item-members">
+              
+  от NCC&nbsp;  для Denis
+          </div>
+                </div>
+              </div>
+    
+          <div class="todo-line__item-body">
+        <div class="todo-line__item-body-low-block">
+                      <div class="todo-line__item-body-type">
+                
+  <div class="todo-line__item-icon-wrapper">
+          <span class="todo-line__item-icon-inner"><svg class="svg-icon svg-tasks--types-icons--71-dims modal-body__inner__todo-types__item__iconpick__icon todo-line__item-icon" style="fill: #568FFA!important;"><use xlink:href="#tasks--types-icons--71"></use></svg></span>
+        <p class="todo-line__item_paragraph">Связаться [NCC]</p>
+  </div>:&nbsp;
+            </div>
+          
+                      <p>
+                
+    
+  
+  
+        
+  </p><p class=" todo-line__item-break-word todo-line__item_paragraph"></p><p>Отложенный вызов</p><p></p>
+            <p></p>
+                  </div>
+              </div>
+    
+    
+        <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="Сделка #14613923" id="lead_id_8667370" value="id_8667370" data-value="id_8667370">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

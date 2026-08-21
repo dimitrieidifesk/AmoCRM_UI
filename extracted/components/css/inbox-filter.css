@@ -1,0 +1,85 @@
+/* css/67501.css */
+.inbox-filter_open .aside-inbox {width:450px}
+
+/* css/67501.css */
+.inbox-filter_open .aside-inbox .search-container {width:calc(100% + 7px)}
+
+/* css/67501.css */
+.inbox-filter_open .aside-inbox .search-options-wrapper {max-width:unset}
+
+/* css/67501.css */
+.desktop .inbox-filter__container .inbox-filter.visible,.inbox-holder .inbox-filter__container .inbox-filter.visible {border:none;border-top:1px solid var(--palette-border-primary);left:0;padding:0;right:0;top:100%;z-index:10}
+
+/* css/67501.css */
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  .desktop .inbox-filter__container .inbox-filter.visible,.inbox-holder .inbox-filter__container .inbox-filter.visible {max-width:none;right:-7px}
+}
+
+/* css/67501.css */
+.desktop .inbox-filter .date_filter__param,.inbox-holder .inbox-filter .date_filter__param {display:none}
+
+/* css/67501.css */
+.desktop .inbox-filter .filter-search,.inbox-holder .inbox-filter .filter-search {border:none}
+
+/* css/67501.css */
+.desktop .inbox-filter .filter__params_manage,.inbox-holder .inbox-filter .filter__params_manage {left:200px}
+
+/* css/67501.css */
+.desktop .inbox-filter .checkboxes_dropdown__list,.inbox-holder .inbox-filter .checkboxes_dropdown__list {margin-bottom:0;max-height:260px}
+
+/* css/67501.css */
+.desktop .inbox-filter:before,.inbox-holder .inbox-filter:before {display:none}
+
+/* css/67501.css */
+.desktop .inbox-filter .filter-search__inner,.inbox-holder .inbox-filter .filter-search__inner {border-radius:0;border-right:none;height:394px}
+
+/* css/67501.css */
+.desktop .inbox-filter .filter-search__left,.inbox-holder .inbox-filter .filter-search__left {border-color:var(--palette-border-primary);flex:0 1 200px;max-width:200px;padding:0 13px;width:200px}
+
+/* css/67501.css */
+.desktop .inbox-filter .filter-search__wrapper,.inbox-holder .inbox-filter .filter-search__wrapper {min-height:inherit}
+
+/* css/67501.css */
+.desktop .inbox-filter .filter__list__item,.inbox-holder .inbox-filter .filter__list__item {border-color:var(--palette-border-primary)}
+
+/* css/67501.css */
+.desktop .inbox-filter .filter-search__right,.inbox-holder .inbox-filter .filter-search__right {max-width:inherit;padding:16px 21px 20px 20px;width:237px}
+
+/* css/67501.css */
+.desktop .inbox-filter .filter-search__entity-wrapper,.inbox-holder .inbox-filter .filter-search__entity-wrapper {max-width:261px}
+
+/* css/67501.css */
+.desktop .inbox-filter .checkboxes_dropdown__title,.inbox-holder .inbox-filter .checkboxes_dropdown__title {width:100%}
+
+/* css/67501.css */
+.desktop .inbox-filter .checkboxes_dropdown__title-item,.inbox-holder .inbox-filter .checkboxes_dropdown__title-item {overflow:hidden;text-overflow:ellipsis}
+
+/* css/67501.css */
+.desktop .inbox-filter .control-checkbox__text,.inbox-holder .inbox-filter .control-checkbox__text {display:block;overflow:hidden;text-overflow:ellipsis}
+
+/* css/67501.css */
+.desktop .inbox-filter .inbox-wrapper,.inbox-holder .inbox-filter .inbox-wrapper {transition:min-width .1s}
+
+/* css/67501.css */
+.desktop .inbox-filter .aside-inbox,.desktop .inbox-filter .inbox-list,.inbox-holder .inbox-filter .aside-inbox,.inbox-holder .inbox-filter .inbox-list {transition:width .1s}
+
+/* css/67501.css */
+.desktop.inbox-filter_open .inbox-wrapper,.inbox-holder.inbox-filter_open .inbox-wrapper {min-width:450px;width:450px}
+
+/* css/67501.css */
+.desktop.inbox-filter_open .aside-inbox,.desktop.inbox-filter_open .inbox-list,.inbox-holder.inbox-filter_open .aside-inbox,.inbox-holder.inbox-filter_open .inbox-list {width:450px}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper:not(.inbox-messaging__wrapper--global).inbox-filter_open .inbox-messaging-search {position:relative}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper:not(.inbox-messaging__wrapper--global).inbox-filter_open .inbox-messaging-search:after {background:rgba(0,0,0,.3);bottom:0;content:"";left:0;position:absolute;right:0;top:0;z-index:106}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper.inbox-filter_open {z-index:102}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper.inbox-filter_open .counter-container,.inbox-messaging__wrapper.inbox-filter_open .inbox-messaging__widget-creator {display:none}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging__wrapper.inbox-filter_open .inbox-list {pointer-events:none}

@@ -1,0 +1,13 @@
+/* css/67501.css */
+.hs-scroll-map {background:var(--palette-background-primary);border:1px solid var(--palette-border-default);border-radius:var(--border-radius-default);box-shadow:0 4px 8px rgba(0,0,0,.2);box-sizing:border-box;cursor:default;max-width:calc(100% - 117px);opacity:.3;padding:3px;pointer-events:auto;position:fixed;transition:opacity 1s,right var(--aside-transition);z-index:1}
+
+/* css/67501.css */
+.hs-scroll-map_active,.hs-scroll-map_loading {opacity:1;transition:opacity .3s,right var(--aside-transition)}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .card-fields__button-block,.card-fields__top-back,.card-holder.card-holder_fake.card-holder_animate,.card-tabs__item[data-id=settings],.card-task__actions,.card-task__result-wrapper,.card-widgets,.control-emoji-buble-wrapper,.element_detail_wrapper-search,.feed-first-task-lite,.feed-note__actions,.feed-note__expand-header,.feed-note__talk-outgoing-wrapper,.feed-notes-visibility-filter-wrapper,.hs-scroll-map,.inbox-holder,.js-grouped-expand,.js-linked-show-all-fields,.js-master-checkbox-wrapper,.linked-form__field-add-multiple,.linked-forms__item_is-add,.linked-forms__statistic__tracking-data__info__hide,.note-expander,.notes-wrapper__chat-users-wrapper,.notes-wrapper__compose-bottom,.notes-wrapper__filter-and-chat-users,.page_holder,.pipeline-select,.pipeline-select-view__icon,.pipeline-select__dropdown,.pipeline_leads__quick_add_button,.unsorted-actions-card,[class$=-tail],[data-id=add_tag] {display:none!important}
+}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+.hs-scroll-map.todo-calendar-scroll-map {max-width:92px}

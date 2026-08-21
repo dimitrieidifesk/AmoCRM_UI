@@ -1,0 +1,20 @@
+.cell-edit-address .linked-form__field-focused .text-input-textarea,.cell-edit-textarea .linked-form__field-focused .text-input-textarea {
+  border-bottom-color:transparent!important;
+}
+.card-merge__pane .card-merge__pane-field_name.selected .text-input-textarea {
+  color:var(--palette-text-primary)!important;
+}
+.pipeline-item__quick-add-field textarea.text-input-textarea {
+  background-color:transparent;
+  border:none;
+}
+@media print {
+  .card-fields__top-name-input.text-input.text-input-textarea {
+  color:#000!important;
+  }
+}
+@media print {
+  .text-input.text-input-textarea.card-fields__top-name-input.js-textarea-autosize {
+  color:#000!important;
+  }
+}

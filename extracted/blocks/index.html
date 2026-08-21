@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>Блоки интерфейса amoCRM</title>
+<style>
+ body { font:14px/1.6 -apple-system,Segoe UI,Roboto,sans-serif; background:#f2f4f7; color:#1a1d24; margin:0; padding:24px; }
+ h1 { font-size:19px; margin:0 0 4px; }
+ p.sub { color:#6b7280; margin:0 0 20px; }
+ .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px; }
+ a.card { display:block; background:#fff; border:1px solid #e2e6ee; border-radius:10px; padding:14px; text-decoration:none; color:inherit; }
+ a.card:hover { border-color:#2b7fff; }
+ a.card b { display:block; font-size:14px; margin-bottom:4px; }
+ a.card span { color:#6b7280; font-size:12px; }
+ code { font-family:ui-monospace,Consolas,monospace; font-size:11px; color:#2b7fff; }
+</style></head><body>
+<h1>Блоки интерфейса amoCRM</h1>
+<p class="sub">Крупные куски экранов с полной разметкой и собранным под них CSS. В каждом — переключатель светлой и тёмной темы.</p>
+<div class="grid">
+<a class="card" href="fields.html" style="border-color:#2b7fff"><b>Поля карточки — справочник</b><span>все типы полей с рабочим редактированием: клик, Enter, Esc, список, календарь</span></a>
+<a class="card" href="left-menu.html"><b>Левое меню</b><span><code>.left-menu</code><br>вариантов: 1 · разметки 7 KB · CSS 298 KB (886 правил)</span></a>
+<a class="card" href="kanban-column.html"><b>Колонка воронки</b><span><code>.pipeline_status</code><br>вариантов: 2 · разметки 97 KB · CSS 199 KB (535 правил)</span></a>
+<a class="card" href="kanban-lead-card.html"><b>Карточка сделки на канбане</b><span><code>.pipeline_leads__item</code><br>вариантов: 5 · разметки 15 KB · CSS 187 KB (440 правил)</span></a>
+<a class="card" href="lead-card.html"><b>Карточка сделки целиком</b><span><code>.card-holder</code><br>вариантов: 1 · разметки 128 KB · CSS 644 KB (2838 правил)</span></a>
+<a class="card" href="lead-card-fields.html"><b>Панель полей карточки сделки</b><span><code>.card-holder__fields</code><br>вариантов: 1 · разметки 100 KB · CSS 433 KB (1797 правил)</span></a>
+<a class="card" href="lead-field.html"><b>Поле ввода в карточке</b><span><code>.linked-form__field</code><br>вариантов: 14 · разметки 46 KB · CSS 329 KB (1000 правил)</span></a>
+<a class="card" href="lead-feed.html"><b>Лента событий карточки</b><span><code>.card-holder__feed</code><br>вариантов: 1 · разметки 28 KB · CSS 453 KB (1731 правил)</span></a>
+<a class="card" href="card-widgets.html"><b>Правая колонка виджетов</b><span><code>.card-widgets</code><br>вариантов: 1 · разметки 2 KB · CSS 161 KB (242 правил)</span></a>
+<a class="card" href="feed-note.html"><b>Событие в ленте</b><span><code>.feed-note-wrapper</code><br>вариантов: 8 · разметки 10 KB · CSS 331 KB (916 правил)</span></a>
+<a class="card" href="feed-note-call.html"><b>Звонок в ленте</b><span><code>.feed-note-wrapper-call_in_out</code><br>вариантов: 2 · разметки 8 KB · CSS 351 KB (1068 правил)</span></a>
+<a class="card" href="feed-note-task.html"><b>Задача в ленте</b><span><code>.feed-note-wrapper-task</code><br>вариантов: 1 · разметки 2 KB · CSS 347 KB (1039 правил)</span></a>
+<a class="card" href="task-row.html"><b>Строка задачи</b><span><code>.todo-line__item</code><br>вариантов: 6 · разметки 17 KB · CSS 192 KB (468 правил)</span></a>
+<a class="card" href="list-row.html"><b>Строка таблицы сделок</b><span><code>.list-row</code><br>вариантов: 5 · разметки 22 KB · CSS 235 KB (906 правил)</span></a>
+<a class="card" href="list-top.html"><b>Верхняя панель списка</b><span><code>.list__body-right__top</code><br>вариантов: 1 · разметки 1015 KB · CSS 480 KB (2152 правил)</span></a>
+<a class="card" href="filter-panel.html"><b>Панель фильтров (открытая)</b><span><code>.filter-search</code><br>вариантов: 1 · разметки 1007 KB · CSS 447 KB (1896 правил)</span></a>
+<a class="card" href="filter-presets.html"><b>Пресеты фильтра</b><span><code>.filter-search__left</code><br>вариантов: 1 · разметки 8 KB · CSS 197 KB (606 правил)</span></a>
+<a class="card" href="filter-fields.html"><b>Поля фильтра и теги</b><span><code>.filter-search__right</code><br>вариантов: 1 · разметки 999 KB · CSS 369 KB (1316 правил)</span></a>
+<a class="card" href="filter-actions.html"><b>Кнопки фильтра</b><span><code>.filter__params_manage</code><br>вариантов: 1 · разметки 1 KB · CSS 215 KB (518 правил)</span></a>
+<a class="card" href="filter-date.html"><b>Фильтр по периоду</b><span><code>.date_filter</code><br>вариантов: 3 · разметки 20 KB · CSS 188 KB (393 правил)</span></a>
+<a class="card" href="list-mass-actions.html"><b>Массовые действия над списком</b><span><code>.list-multiple-actions</code><br>вариантов: 1 · разметки 4 KB · CSS 210 KB (725 правил)</span></a>
+<a class="card" href="list-header.html"><b>Шапка таблицы</b><span><code>.list-row-head</code><br>вариантов: 1 · разметки 6 KB · CSS 223 KB (813 правил)</span></a>
+<a class="card" href="list-top-search.html"><b>Строка поиска над списком</b><span><code>.list-top-search</code><br>вариантов: 1 · разметки 1009 KB · CSS 463 KB (2029 правил)</span></a>
+<a class="card" href="pagination.html"><b>Постраничная навигация</b><span><code>.pagination-buttons</code><br>вариантов: 1 · разметки 1 KB · CSS 226 KB (732 правил)</span></a>
+<a class="card" href="dp-sources.html"><b>Источники сделок (digital pipeline)</b><span><code>.dp-sources</code><br>вариантов: 1 · разметки 2 KB · CSS 193 KB (420 правил)</span></a>
+<a class="card" href="switcher-dp.html"><b>Тумблер</b><span><code>.switcher_wrapper</code><br>вариантов: 4 · разметки 3 KB · CSS 196 KB (431 правил)</span></a>
+<a class="card" href="imbox-shell.html"><b>imBox: каркас экрана</b><span><code>.inbox-messaging__wrapper</code><br>вариантов: 1 · разметки 57 KB · CSS 367 KB (1634 правил)</span></a>
+<a class="card" href="imbox-aside.html"><b>imBox: список бесед</b><span><code>.aside-inbox</code><br>вариантов: 1 · разметки 8 KB · CSS 260 KB (956 правил)</span></a>
+<a class="card" href="imbox-filter.html"><b>imBox: строка фильтра</b><span><code>.search-container-wrapper</code><br>вариантов: 1 · разметки 5 KB · CSS 252 KB (891 правил)</span></a>
+<a class="card" href="lead-add-form.html"><b>Форма создания сделки</b><span><code>.card-holder</code><br>вариантов: 1 · разметки 107 KB · CSS 619 KB (2707 правил)</span></a>
+<a class="card" href="contact-card.html"><b>Карточка контакта</b><span><code>.card-holder</code><br>вариантов: 1 · разметки 85 KB · CSS 665 KB (2935 правил)</span></a>
+<a class="card" href="notification-item.html"><b>Уведомление</b><span><code>.notification__item</code><br>вариантов: 3 · разметки 2 KB · CSS 184 KB (365 правил)</span></a>
+<a class="card" href="dashboard-tile.html"><b>Плитка рабочего стола</b><span><code>.dashboard-tile__item</code><br>вариантов: 6 · разметки 22 KB · CSS 222 KB (686 правил)</span></a>
+<a class="card" href="pipeline-status-setup.html"><b>Редактор этапа воронки</b><span><code>.pipeline_cell-head</code><br>вариантов: 3 · разметки 4 KB · CSS 241 KB (465 правил)</span></a>
+<a class="card" href="dp-loss-reasons.html"><b>Причины отказа (digital pipeline)</b><span><code>.dp-leads-loss-reasons</code><br>вариантов: 1 · разметки 4 KB · CSS 241 KB (853 правил)</span></a>
+<a class="card" href="inbox-list.html"><b>Список диалогов</b><span><code>.inbox-list</code><br>вариантов: 1 · разметки 3 KB · CSS 179 KB (354 правил)</span></a>
+<a class="card" href="control-select.html"><b>Селект</b><span><code>.control--select</code><br>вариантов: 6 · разметки 18 KB · CSS 202 KB (411 правил)</span></a>
+<a class="card" href="switcher.html"><b>Переключатель</b><span><code>.switcher</code><br>вариантов: 4 · разметки 2 KB · CSS 198 KB (460 правил)</span></a>
+<a class="card" href="tag.html"><b>Тег</b><span><code>.tag</code><br>вариантов: 2 · разметки 1 KB · CSS 174 KB (262 правил)</span></a>
+<a class="card" href="card-fields-buttons.html"><b>Кнопки под полями карточки</b><span><code>.card-fields__button-block</code><br>вариантов: 1 · разметки 1 KB · CSS 296 KB (719 правил)</span></a>
+<a class="card" href="checkbox.html"><b>Чекбокс</b><span><code>.control-checkbox</code><br>вариантов: 4 · разметки 4 KB · CSS 206 KB (464 правил)</span></a>
+<a class="card" href="text-input.html"><b>Текстовое поле</b><span><code>.text-input</code><br>вариантов: 6 · разметки 4 KB · CSS 176 KB (305 правил)</span></a>
+<a class="card" href="button.html"><b>Кнопки</b><span><code>.button-input</code><br>вариантов: 8 · разметки 6 KB · CSS 255 KB (812 правил)</span></a>
+</div>
+</body></html>

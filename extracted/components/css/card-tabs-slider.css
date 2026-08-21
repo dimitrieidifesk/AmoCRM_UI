@@ -1,0 +1,8 @@
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .card-tabs-slider,.element_detail_wrapper .card-tabs__item_preload:after {background:#62757d}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-tabs.dots-active .card-tabs-slider,.card-tabs.dots-active .card-tabs__item_preload:after {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-tabs-slider {background:var(--palette-background-primary);bottom:0;content:"";height:3px;left:0;position:absolute;transition:left .2s ease,width .1s;z-index:4}

@@ -1,0 +1,15 @@
+.b-table__2 .l-content .total {
+  color:var(--palette-text-primary);
+}
+.l-analytics__pie .big__circle .total {
+  color:var(--palette-text-primary);
+}
+.l-analytics__pie .small__circle .total {
+  color:var(--palette-text-primary);
+}
+.analytics__pipeline .l-analytics__pipeline__pie .big__circle .total {
+  color:var(--palette-text-secondary-light);
+}
+.total_goals .goals_settings__group__user__right {
+  color:var(--palette-text-secondary-light);
+}

@@ -1,0 +1,25 @@
+.content__operday.work-area .operday-analytic__table {
+  background:var(--palette-background-primary);
+}
+.content__operday.work-area .operday-analytic__list-cell__weekday {
+  color:var(--palette-text-secondary-dark);
+}
+.content__operday.work-area .operday-analytic__list-cell__weekday--clickable {
+  color:var(--palette-action-droppable);
+}
+.content__operday.work-area .operday-analytic__list-cell__weekday--expired {
+  color:#e4b248;
+}
+.content__operday.work-area .operday-analytic__list-cell__weekday--fresh {
+  color:#0b7e00;
+}
+.content__operday.work-area .operday-analytic__date-filter {
+  background:var(--palette-background-primary);
+  border-bottom:1px solid var(--palette-border-primary);
+}
+.content__operday.work-area .grey_line {
+  background:var(--palette-background-default);
+}
+.work-area.content__settings-widgets.aside-toggleable {
+  background:var(--palette-background-default);
+}

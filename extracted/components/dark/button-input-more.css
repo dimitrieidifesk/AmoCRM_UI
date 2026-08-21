@@ -1,0 +1,33 @@
+.card-tabs__dots .button-input-more .button-input,.list__top__actions:not(.list__top__actions_plain) .button-input-more .button-input {
+  background:none;
+  border:none;
+}
+.card-tabs__dots .button-input-more svg {
+  color:var(--palette-text-secondary-dark-green);
+}
+.card-tabs__dots.selected,.card-tabs__dots.selected .button-input-more svg {
+  color:var(--color-white);
+}
+.card-holder__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu,.segments-page-item__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu {
+  background:transparent;
+  border:none;
+}
+.card-holder__fields .card-fields__top-name-more .button-input-more,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more,.segments-page-item__fields .card-fields__top-name-more .button-input-more {
+  background:none;
+}
+.card-holder__fields .card-fields__top-name-more .button-input-more button,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more button,.segments-page-item__fields .card-fields__top-name-more .button-input-more button {
+  background:none;
+  border:none;
+}
+.card-holder__fields .card-fields__top-name-more .button-input-more button:hover,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more button:hover,.segments-page-item__fields .card-fields__top-name-more .button-input-more button:hover {
+  background:none;
+  box-shadow:none;
+}
+.card-holder__fields .card-fields__top-name-more .button-input-more button.button-input-pressed,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more button.button-input-pressed,.segments-page-item__fields .card-fields__top-name-more .button-input-more button.button-input-pressed {
+  box-shadow:none;
+}
+.feed-note-file .button-input-more .button-input-with-menu {
+  background:none;
+  border:none;
+  box-shadow:none!important;
+}

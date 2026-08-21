@@ -1,0 +1,20 @@
+/* css/67501.css */
+.add-button-control {align-items:center;background:transparent;border:1px solid;border-radius:var(--border-radius-default);cursor:pointer;display:flex;font-weight:400;height:36px;padding:0 11px}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_common {border-color:var(--palette-border-primary)}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_common .add-button-control__plus:after,.add-button-control.add-button-control-style_common .add-button-control__plus:before {background-color:var(--palette-text-secondary-dark)}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_common .add-button-control__text {color:var(--palette-text-secondary-light)}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_contrast {border-color:#dbdedf}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_contrast .add-button-control__plus:after,.add-button-control.add-button-control-style_contrast .add-button-control__plus:before {background-color:var(--palette-text-primary)}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_contrast .add-button-control__text {color:var(--palette-text-primary)}

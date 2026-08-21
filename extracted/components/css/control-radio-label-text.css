@@ -1,0 +1,65 @@
+/* css/67501.css */
+.control-radio-label-text {display:inline-block}
+
+/* css/chunks/23916.250c0660393cef2c.css */
+.broadcasting-wizard__body-radio .control-radio-label-text {margin-top:2px}
+
+/* css/chunks/5940.9f8dc9b21249e13e.css */
+.amo-market-developer-profile__radio .control-radio-label-text {margin-left:4px;margin-top:2px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+body:not(.widget-settings-kommo) .widget-settings__choose-subscription .control-radio.icon-radio-checked+.control-radio-label-text {color:#4077d6}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__create-form .control-radio-label-text {line-height:18px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value .control-radio-label-text,.inbox-messaging-card-header .linked-form__field__value .control-radio-label-text,.segments-page-item__fields .linked-form__field__value .control-radio-label-text {margin-top:0;max-width:199px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.wrap-loss-reason-select .loss-reason__item-label .control-radio-label-text {max-width:none;overflow:hidden;text-overflow:ellipsis}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .control-radio-label-text,.segments-page-item__fields .control-radio-label-text {position:relative;top:-1px;white-space:normal}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.modal-loss-reason__items .loss-reason__item-block .control-radio-label-text {margin-left:2px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.merge-form__table-cell .cell__body_chained_list .control-checkbox:not(:first-child) .control-checkbox__body,.merge-form__table-cell .cell__body_chained_list .control-radio-label-text {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.merge-form__form .control-checkbox__label,.merge-form__form .control-radio-label-text,.super-cell .control-checkbox__label,.super-cell .control-radio-label-text {padding-right:30px;white-space:normal}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.merge-form__form .control-checkbox__text,.merge-form__form .control-radio-label-text,.super-cell .control-checkbox__text,.super-cell .control-radio-label-text {line-height:1.4}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.merge-form__form .merge-form__table-row:first-child .control-radio-label-text,.super-cell.first-row__cell .control-radio-label-text {margin-top:-1px;vertical-align:top}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.merge-form__form .control-radio-label-text,.super-cell .control-radio-label-text {margin-top:-1px;vertical-align:top}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.tags-lib__tags-logic-holder.card-holder__fields .control-radio-label-text {margin-top:1px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-filter__header .control-radio-label-text {margin-top:1px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-filter-in-tips .control-radio-label-text {margin-top:0}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.scoring_settings__variant_switch_descr .control-radio-label-text {margin-left:4px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__item .digital-pipeline__item_win-customer .control-radio-label-text {position:relative;top:1px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.duplication-control__settings-controls-conflict-radio .control-radio-label-text {margin-top:1px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#statuses_form_wrapper .control-radio-label-text {margin-top:1px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.buy_users__content__subscription_cart__periods span .control-radio-label-text {left:4px;position:relative;top:-7px}

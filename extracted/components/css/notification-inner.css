@@ -1,0 +1,65 @@
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner {box-sizing:border-box;min-height:64px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner:hover .notification-inner__controllers>* {display:block}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner.notification__item__unread:not(.notification-inner_selected) {background:var(--palette-notification-unread-background)}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner.notification__item__unread:not(.notification-inner_selected) .notification-inner__button_show-more-container {background:var(--palette-notification-unread-background)}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner.notification__item__unread:not(.notification-inner_selected) .notification-message__icon {background:var(--palette-notification-unread-background)}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner.notification__item__unread:not(.notification-inner_selected) .notification-chat__container-icon,.notification-inner.notification__item__unread:not(.notification-inner_selected) .notification-message__icon {background:var(--palette-notification-unread-background)}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner.notification__item__unread:not(.notification-inner_selected) .notification-message__icon {box-shadow:0 0 0 1.3px #ebf2ff}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner.notification__item__unread:not(.notification-inner_selected) .notification-inner__from__message_height-h3 {color:var(--palette-text-secondary-dark)}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked),.inbox-messaging-search .notification-inner_selected {background:var(--palette-active-element-900)}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__button_show-more,.inbox-messaging-search .notification-inner_selected .notification-inner__button_show-more {border-color:#fff}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__button_show-more,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__data_message,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__from__message,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__from__message__name,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__title_message,.inbox-messaging-search .notification-inner_selected .notification-inner__button_show-more,.inbox-messaging-search .notification-inner_selected .notification-inner__data_message,.inbox-messaging-search .notification-inner_selected .notification-inner__from__message,.inbox-messaging-search .notification-inner_selected .notification-inner__from__message__name,.inbox-messaging-search .notification-inner_selected .notification-inner__title_message {color:#fff}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-chat__container-icon,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__button_show-more,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__button_show-more-container,.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-message__icon,.inbox-messaging-search .notification-inner_selected .notification-chat__container-icon,.inbox-messaging-search .notification-inner_selected .notification-inner__button_show-more,.inbox-messaging-search .notification-inner_selected .notification-inner__button_show-more-container,.inbox-messaging-search .notification-inner_selected .notification-message__icon {background:var(--palette-active-element-900);fill:#fff}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__quick-action,.inbox-messaging-search .notification-inner_selected .notification-inner__quick-action {fill:#fff}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-message__icon,.inbox-messaging-search .notification-inner_selected .notification-message__icon {box-shadow:0 0 0 1.3px #437edd}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.aside__inner:not(.inbox-multiaction_select-all) .notification-inner_selected:not(.notification_checked) .notification-inner__lock svg,.inbox-messaging-search .notification-inner_selected .notification-inner__lock svg {filter:brightness(0) invert(1)}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner_preselected,.notification-inner_preselected .notification-chat__container-icon,.notification-inner_preselected .notification-inner__button_show-more,.notification-inner_preselected .notification-inner__button_show-more-container,.notification-inner_preselected .notification-message__icon {background:#f8faff}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner_preselected .notification-message__icon {box-shadow:0 0 0 1.3px #f8faff}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner.notification__item_favirites:not(.notification-inner_selected):not(.notification-inner_preselected):not(.notification__item__unread) {background:var(--palette-notification-favorite-background)}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.notification-inner.notification__item_favirites:not(.notification-inner_selected):not(.notification-inner_preselected):not(.notification__item__unread) .notification-chat__container-icon,.notification-inner.notification__item_favirites:not(.notification-inner_selected):not(.notification-inner_preselected):not(.notification__item__unread) .notification-inner__button_show-more-container {background:var(--palette-notification-favorite-background)}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-holder .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)),.inbox-messaging__wrapper .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) {background:var(--palette-notification-banner-info)!important}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-holder .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .notification-chat__container-icon,.inbox-holder .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .notification-inner__button_show-more-container,.inbox-messaging__wrapper .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .notification-chat__container-icon,.inbox-messaging__wrapper .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .notification-inner__button_show-more-container {background:var(--palette-notification-banner-info)!important}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.inbox-holder .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .control-checkbox__helper,.inbox-messaging__wrapper .inbox-multiaction_select-all .notification-inner:not(.notification__item_not-multiaction):not(:has(.js-item-checkbox:disabled)) .control-checkbox__helper {background:#f1f1f1 url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbDpzcGFjZT0icHJlc2VydmUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMSIgdmlld0JveD0iMCAwIDEyIDExIj48cGF0aCBmaWxsPSIjMmUzNjQwIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMS40NzYuMTUxYy0uMzc3LS4yOTYtLjk5Ny0uMTM5LTEuMzU5LjMyNEw1LjE1MyA2LjUzYy0uMDc2LjA5NC0uMjY5LjEyNy0uMzY4LjA2NUwxLjcyMyA0LjY4OEMxLjI0IDQuMzQyLjYyNCA0LjM2Ni4zNDkgNC43NTNjLS4yNjguMzc4LS4xOC45OTQuMjA5IDEuNDY0bDMuNTA5IDQuMjM0Yy4yOTQuMzU0LjY3NS41NDkgMS4wNzMuNTQ5LjQ2NSAwIC44OTUtLjI2NiAxLjE3Ny0uNzI4bDUuMjY0LTguNjE1Yy4zMzUtLjU0OC4yOS0xLjE5NS0uMTA1LTEuNTA2IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4=) no-repeat 4px 3px;background-position:50%;background-size:70%}

@@ -1,0 +1,14 @@
+/* css/67501.css */
+.pagination-link {color:var(--palette-text-primary);padding:10px 5px;-webkit-text-decoration:none;text-decoration:none}
+
+/* css/67501.css */
+#list_pagination .pagination-link__wrapper-active .pagination-link {color:var(--palette-text-primary)}
+
+/* css/67501.css */
+#list_pagination .pagination-link {color:#c6cace;padding:10px;transition:color .2s ease}
+
+/* css/67501.css */
+#list_pagination .pagination-link:active {color:var(--palette-text-primary)}
+
+/* css/67501.css */
+#list_pagination .pagination-link:hover {color:var(--palette-text-primary)}

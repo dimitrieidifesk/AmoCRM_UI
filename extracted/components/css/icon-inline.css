@@ -1,0 +1,14 @@
+/* css/67501.css */
+.icon.icon-inline {display:inline-block}
+
+/* css/67501.css */
+.list-row__template-name__name .icon-inline {position:relative;top:2px}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.demo_icons.icon-inline {display:inline-block}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__list__item__link .icon-inline {position:relative;top:2px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.communications__conversation .button-input,.communications__conversation .deadline_select__header:after,.communications__conversation .deadline_select__input:first-of-type,.communications__conversation .icon-inline,.communications__conversation .tasks-date__caption__text {display:none!important}

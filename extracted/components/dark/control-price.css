@@ -1,0 +1,6 @@
+.transaction .linked-form__field-numeric .control-price .linked-form__cf:focus::placeholder {
+  color:transparent;
+}
+.digital-pipeline__row_header .control-price+span,.digital-pipeline__row_header .digital-pipeline__condition_control-span_gray,.keyactions-item .control-price+span,.keyactions-item .digital-pipeline__condition_control-span_gray,.segments-page-item .control-price+span,.segments-page-item .digital-pipeline__condition_control-span_gray {
+  color:var(--palette-text-secondary-light);
+}

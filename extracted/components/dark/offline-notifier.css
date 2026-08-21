@@ -1,0 +1,4 @@
+.offline-notifier {
+  background:var(--palette-background-primary);
+  box-shadow:0 -3px 25px 0 var(--palette-box-shadow-primary);
+}

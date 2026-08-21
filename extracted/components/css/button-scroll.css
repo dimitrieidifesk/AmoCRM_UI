@@ -1,0 +1,14 @@
+/* css/chunks/inbox.8db30144122652b6.css */
+.button-scroll {background:var(--palette-background-primary);border-radius:50%;bottom:14px;display:none;height:36px;position:absolute;right:22px;width:36px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.button-scroll:before {background:url(/frontend/images/interface/svg/inbox/button-scroll-to-top.svg?b78f7716241f1e5c314e58bc39f5af8cbf80d5daff54c858a84a4e5f21e898cd) 0 0/100% 100% no-repeat;border-radius:50%;content:"";display:block;height:100%;opacity:.7;width:100%}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.button-scroll:hover {background:#f7f7f7}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.button-scroll:hover:before {opacity:1}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.button-scroll_to-bottom:before {background-image:url(/frontend/images/interface/svg/inbox/button-scroll-to-bottom.svg?1f3629b0e8fc51e11185f6cdb08b3891818ed8c9e201a656bad3df43883fef3f)}

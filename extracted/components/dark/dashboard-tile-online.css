@@ -1,0 +1,18 @@
+.dashboard-tile-online.dashboard-tile__item_disabled .dashboard-tile__item-chart-item:after {
+  background:#ffd66d;
+}
+.dashboard-tile-online .dashboard-tile__item-chart-period {
+  color:hsla(0,0%,100%,.7);
+}
+.dashboard-tile-online .dashboard-tile__item-chart-period_empty {
+  background:rgba(15,15,15,0.5);
+}
+.dashboard-tile-online .dashboard-tile-online__item-wrapper .dashboard-tile__item-chart-item_empty {
+  background:rgba(15,15,15,0.5);
+}
+.dashboard-tile-online .dashboard-tile-online__item-wrapper .dashboard-tile__item-chart-item-left_green {
+  color:#00d669;
+}
+.dashboard-tile-online .dashboard-tile-online__item-wrapper .dashboard-tile__item-chart-item-left_red {
+  color:#ff5468;
+}

@@ -1,0 +1,76 @@
+/* css/67501.css */
+.card-widgets {background:var(--palette-background-secondary-800);bottom:0;flex-direction:column;overflow:auto;position:fixed;right:var(--aside-width);top:0;transition:right var(--aside-transition),width var(--aside-transition);width:65px;z-index:100}
+
+/* css/67501.css */
+.js-widgets-hidden+.card-widgets {display:none!important}
+
+/* css/67501.css */
+.card-widgets.with_overlay {z-index:106}
+
+/* css/67501.css */
+#page.minimized .card-widgets {overflow:hidden;pointer-events:none;width:0}
+
+/* css/67501.css */
+.old_browser .card-widgets {top:61px}
+
+/* css/67501.css */
+.card-widgets._with-scroll .in_list .card-widgets__elements {overflow-y:auto}
+
+/* css/67501.css */
+.content__card-holder .card-widgets__cap,.in_list .card-widgets.js-widgets-active .card-widgets__cap {display:none}
+
+/* css/67501.css */
+.card-widgets.js-widgets-active .card-widgets__cap {display:block}
+
+/* css/67501.css */
+.card-widgets .card-widgets__cap {display:none;margin-bottom:30px}
+
+/* css/67501.css */
+.card-widgets.js-widgets-active {width:265px}
+
+/* css/67501.css */
+.card-widgets .card-widgets__top__caption {opacity:0}
+
+/* css/67501.css */
+.card-widgets.js-widgets-active .card-widgets__top__caption {opacity:1}
+
+/* css/67501.css */
+html.h-widgets-closed .card-widgets-sidebar.card-widgets {width:265px}
+
+/* css/67501.css */
+html.h-widgets-maximized .card-widgets {width:265px}
+
+/* css/67501.css */
+html.h-widgets-maximized .card-widgets .card-widgets__top__caption {opacity:1}
+
+/* css/67501.css */
+html.h-widgets-maximized .card-widgets .card-widgets__cap {display:block}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.card-widgets.js-widgets-active .operday-timer {padding-left:20px}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.card-widgets.js-widgets-active .operday-timer__control-element,.card-widgets.js-widgets-active .operday-timer__seconds-wrapper.operday-timer__show,.card-widgets.js-widgets-active .operday-timer__text {display:inline}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.card-widgets.js-widgets-active .operday-timer__suggest:after {display:none}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.card-widgets.js-widgets-active .operday-timer__plug {width:100px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-widgets.js-widgets-active+.card-cf-wrapper {margin-right:265px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.js-widgets-hidden+.card-widgets+.card-cf-wrapper {margin-right:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-widgets.js-widgets-active+.card-cf-wrapper:after {margin-right:-265px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.js-widgets-hidden+.card-widgets+.card-cf-wrapper:after {margin-right:0}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .card-fields__button-block,.card-fields__top-back,.card-holder.card-holder_fake.card-holder_animate,.card-tabs__item[data-id=settings],.card-task__actions,.card-task__result-wrapper,.card-widgets,.control-emoji-buble-wrapper,.element_detail_wrapper-search,.feed-first-task-lite,.feed-note__actions,.feed-note__expand-header,.feed-note__talk-outgoing-wrapper,.feed-notes-visibility-filter-wrapper,.hs-scroll-map,.inbox-holder,.js-grouped-expand,.js-linked-show-all-fields,.js-master-checkbox-wrapper,.linked-form__field-add-multiple,.linked-forms__item_is-add,.linked-forms__statistic__tracking-data__info__hide,.note-expander,.notes-wrapper__chat-users-wrapper,.notes-wrapper__compose-bottom,.notes-wrapper__filter-and-chat-users,.page_holder,.pipeline-select,.pipeline-select-view__icon,.pipeline-select__dropdown,.pipeline_leads__quick_add_button,.unsorted-actions-card,[class$=-tail],[data-id=add_tag] {display:none!important}
+}

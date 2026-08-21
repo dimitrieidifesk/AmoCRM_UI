@@ -1,0 +1,17 @@
+/* css/chunks/inbox.8db30144122652b6.css */
+.offline-notifier {align-items:center;background:var(--palette-background-primary);box-shadow:0 -3px 25px 0 var(--palette-box-shadow-primary);box-sizing:border-box;display:flex;height:64px;justify-content:center;padding:0 10px;width:363px}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.offline-notifier:empty {display:none}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.offline-notifier .offline_notifications {position:relative;width:100%}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.offline-notifier .offline_notifications,.offline-notifier .reconnected_container {align-items:center;display:flex;justify-content:center}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.offline-notifier .connected_container {align-items:center;display:none;justify-content:center}
+
+/* css/chunks/inbox.8db30144122652b6.css */
+.offline-notifier .connected_container svg {margin-right:4px}

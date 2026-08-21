@@ -1,0 +1,15 @@
+.modal-wp-amoforms .amoforms__delete-form .delete_form__button {
+  background:transparent;
+  border:none;
+  color:var(--palette-text-secondary-light);
+  outline:none;
+}
+.feed-note__context__item.delete svg {
+  fill:#f86161;
+}
+.b-user .delete_role_button {
+  color:#9c9c9c;
+}
+.list-todo-line .footer__todo-line .pipeline_manage__item.delete {
+  color:#f37575;
+}

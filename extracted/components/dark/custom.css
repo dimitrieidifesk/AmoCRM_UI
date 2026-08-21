@@ -1,0 +1,29 @@
+.custom_input__wrapper {
+  background:var(--palette-background-default);
+}
+.custom_input {
+  background:none;
+  border:none;
+  color:#22252c;
+}
+.custom_input:-ms-input-placeholder {
+  color:#bbb;
+}
+.custom_input:-moz-placeholder {
+  color:#bbb;
+}
+.custom_input::-moz-placeholder {
+  color:#bbb;
+}
+.custom_input::-webkit-input-placeholder {
+  color:#bbb;
+}
+.note__item.custom_task .note__item__icon_wrapper {
+  background:#158fd2;
+}
+.date_select_task__time .custom_select__selected_wrapper {
+  background:var(--palette-background-default);
+}
+.user_profile__photo_file .custom_input_file__fake__label {
+  color:var(--palette-text-primary);
+}

@@ -1,0 +1,11 @@
+/* css/67501.css */
+.cell-edit_multiple .card-holder__fields .linked-form__field__value .control-phone,.cell-edit_multiple .segments-page-item__fields .linked-form__field__value .control-phone {width:100%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.control-phone .control--suggest--loader {top:-26px}
+
+/* css/chunks/qualification.b804ba06a3243647.css */
+.control-phone {display:flex;flex-direction:row-reverse}
+
+/* css/chunks/qualification.b804ba06a3243647.css */
+.control-phone input {border:none;flex-grow:1;margin:0 0 0 5px;z-index:1}

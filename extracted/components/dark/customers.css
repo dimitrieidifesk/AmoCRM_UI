@@ -1,0 +1,13 @@
+.customers .digital-pipeline__row_handler-row__single .digital-pipeline__item_recently,.segments-page .digital-pipeline__row_handler-row__single .digital-pipeline__item_recently {
+  border-left:1px solid var(--palette-border-primary);
+}
+.customers .button-settings_dm,.segments-page .button-settings_dm {
+  background:var(--palette-customers-switch-button-background);
+  border:1px solid var(--palette-customers-switch-button-background);
+}
+.customers .button-settings_dm .button-input-inner__text,.segments-page .button-settings_dm .button-input-inner__text {
+  color:var(--palette-text-secondary-dark);
+}
+.customers .button-settings_dm .button-input-inner__text b,.segments-page .button-settings_dm .button-input-inner__text b {
+  color:var(--palette-text-secondary-dark);
+}

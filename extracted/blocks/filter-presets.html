@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Пресеты фильтра — amoCRM</title>
+<link rel="stylesheet" href="filter-presets.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Пресеты фильтра</b>
+  <span>leads-filter-open · .filter-search__left · вариантов: 1</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<!-- Пресеты фильтра — вариант 1 (leads-filter-open, .filter-search__left) -->
+<div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body-right__top demo-wrap"><div class="list-top-search list-top-search-responsive demo-wrap"><div class="js-filter-sidebar filter-search filter-search-multifilter filter-search_two-pane visible demo-wrap"><div class="filter-search__wrapper custom-scroll demo-wrap"><div class="filter-search__inner demo-wrap"><div class="filter-search__left">
+        <ul class="filter-search__list js-filter-list" id="filter_list">
+                          
+
+                          <li class="filter__list__item filter__list__item-system-preset filter__list__item-system-can-edit filter__list__item-default  js-filter__common_settings__item-sortable js-filter-preset-link filter__list__item-selected" title="Открытые сделки" data-id="120994554" data-sort="1" data-preset-key="all">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?skip_filter=Y" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Открытые сделки</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: block;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Только мои сделки" data-id="120994558" data-sort="2" data-preset-key="my">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[main_user][]=11594366&amp;filter[!status_id][]=142&amp;filter[!status_id][]=143&amp;useFilter=y&amp;sel=my" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Только мои сделки</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Успешно завершенные" data-id="120994562" data-sort="3" data-preset-key="complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[status_id][]=142&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Успешно завершенные</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Нереализованные сделки" data-id="120994566" data-sort="4" data-preset-key="bad_complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[status_id][]=143&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=bad_complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Нереализованные сделки</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки без задач" data-id="120994570" data-sort="5" data-preset-key="leads_without_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[tasks][]=no_tasks&amp;useFilter=y&amp;sel=leads_without_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-yellow filter__list__item__icon" title="Сделки без задач"></span><span class="filter__list__item__inner">Сделки без задач</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки c просроченными задачами" data-id="120994574" data-sort="6" data-preset-key="leads_with_failed_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[tasks][]=failed_tasks&amp;useFilter=y&amp;sel=leads_with_failed_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-red filter__list__item__icon" title="Сделки c просроченными задачами"></span><span class="filter__list__item__inner">Сделки c просроченными задачами</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                          <li class="filter__list__item    filter__common_settings__item-trash js-filter__common_settings__item-sortable js-filter-preset-link " title="Удаленные" data-id="" data-sort="1006" data-preset-key="recycle_bin">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/trash/" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Удаленные</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+            
+  <li class="filter__list__item filter__list__item-save js-filter-save hidden" title="Сохранить">
+    <a href="#" class="js-navigate-link filter__list__item__link">
+      <span class="filter__list__item__inner">Сохранить</span>
+    </a>
+  </li>
+                </ul>
+      </div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

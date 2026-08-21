@@ -1,0 +1,23 @@
+/* css/67501.css */
+.notice {cursor:pointer;display:none;position:fixed;z-index:1000}
+
+/* css/67501.css */
+.notice--big .notice__hover-wrapper {box-sizing:border-box;display:flex;padding:7px 8px 10px;width:302px}
+
+/* css/67501.css */
+html.mac .notice--big .notice__hover-wrapper {padding:8px 8px 9px}
+
+/* css/67501.css */
+.notice--big .notice__hover-wrapper:before {left:35px}
+
+/* css/67501.css */
+.notice--big .notice__hover-wrapper:after {left:36px}
+
+/* css/67501.css */
+.notice--big .notice__text {line-height:15px;padding:0;text-decoration:unset;white-space:unset}
+
+/* css/67501.css */
+.notice--absolute {position:absolute}
+
+/* css/67501.css */
+.notice_shifted .notice__hover-wrapper:after,.notice_shifted .notice__hover-wrapper:before,.notice_without_arrow .notice__hover-wrapper:after,.notice_without_arrow .notice__hover-wrapper:before {display:none}

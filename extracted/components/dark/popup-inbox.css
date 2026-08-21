@@ -1,0 +1,13 @@
+.popup-inbox {
+  box-shadow:0 -3px 25px 0 var(--palette-box-shadow-primary);
+}
+.popup-inbox .notification__item {
+  background:var(--palette-background-primary)!important;
+  border-bottom:none;
+}
+.popup-inbox .notification__item .notification-inner__from__message_height-h3 {
+  color:var(--palette-text-secondary-dark)!important;
+}
+.popup-inbox .notification-chat__container-icon {
+  background:var(--palette-background-primary)!important;
+}

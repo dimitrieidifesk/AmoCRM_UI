@@ -1,0 +1,14 @@
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-goals {cursor:default;height:100%;overflow:hidden}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-goals.dashboard-tile__item_disabled .dashboard-tile__item-title {margin-bottom:50px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-goals.dashboard-tile__item_disabled .goals-o-meter__last {display:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-goals.dashboard-tile__item_disabled .goals-o-meter__inner {height:180px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-goals .dashboard-tile__wrapper {align-items:center;display:flex;flex-grow:1;justify-content:center;min-height:0}

@@ -1,0 +1,22 @@
+/* css/67501.css */
+.analytics__pipeline__circle .funnel__plug .l-content .l-inner {padding:35px 24px 35px 14px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row .l-half .l-inner {margin-top:-2px;padding-left:23px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:portrait) {
+  .analytics__pipeline .analytics__pipeline__circle .l-left .l-inner {zoom:.65;padding-left:0}
+}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .analytics__pipeline__circle .l-right .l-inner .subcaption {color:var(--palette-text-primary);font-size:14px;font-weight:700;left:14px;margin-bottom:20px;position:absolute;text-transform:uppercase;top:10px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .analytics__pipeline__circle .l-left .l-inner .l-analytics__pipeline__pie {height:240px;position:relative;width:240px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .analytics__pipeline__circle .l-left .l-inner {padding:22px 20px 18px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .analytics__pipeline__circle .l-right .l-inner {padding:24px}

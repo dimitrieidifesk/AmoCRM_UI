@@ -1,0 +1,20 @@
+.user_goals .goals_report__statistics__goal_sum,.user_goals .goals_report__statistics__goal_text {
+  color:var(--palette-text-secondary-light);
+}
+.user_item_manage {
+  background:var(--palette-background-default);
+  box-shadow:-4px 0 0 rgba(255,255,255,0.05);
+}
+.user_item_manage.scrolled .user__form_buttons {
+  background:var(--palette-overlay-background-default-600);
+  border-bottom:1px solid var(--palette-border-primary);
+}
+.b-user .error_message .user_in_another_account {
+  color:var(--palette-text-primary);
+}
+.user_profile__photo_loader {
+  background:rgba(15,15,15,0.6);
+}
+.user_profile__photo_file .custom_input_file__fake__label {
+  color:var(--palette-text-primary);
+}

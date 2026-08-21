@@ -1,0 +1,3 @@
+.analytics__pipeline .calculation__rows .list__row .item__row .l-half:first-child {
+  border-bottom:1px dotted var(--palette-border-primary);
+}

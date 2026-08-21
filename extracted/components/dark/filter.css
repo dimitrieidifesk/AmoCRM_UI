@@ -1,0 +1,16 @@
+.filter__list__item .filter_items__user_value_placeholder,.filter__list__item a {
+  color:var(--palette-text-secondary-light);
+}
+.filter__holder:not(.filter-add-mode-active) .filter__list__item-filter.showed .caption,.filter__list__item-selected .filter_items__user_value_placeholder,.filter__list__item-selected a {
+  color:#1b94d7;
+}
+.filter__common_settings__item_selected .filter_items__user_value,.filter__common_settings__item_selected .filter_items__user_value_placeholder,.filter__common_settings__item_selected a {
+  color:var(--palette-text-primary);
+}
+.filter_items__edit__btn .icon-pencil {
+  background:var(--icon-pencil);
+}
+.filter_items__user_value {
+  background:transparent;
+  color:var(--palette-text-secondary-light);
+}

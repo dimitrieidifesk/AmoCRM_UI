@@ -1,0 +1,44 @@
+.kalendae .k-days span.k-out-of-month {
+  color:var(--palette-text-secondary-light);
+}
+.kalendae .k-days span.k-disabled {
+  color:var(--palette-text-secondary-light);
+}
+html.no-touch .kalendae .k-days span.k-active:hover {
+  background:var(--palette-kalendae-hover-background);
+}
+.k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6),.kalendae .k-days span.k-selected.k-active {
+  background:var(--palette-kalendae-active-element);
+}
+.kalendae .k-days .k-range {
+  background:var(--palette-kalendae-range-element);
+}
+.dashboard__togglers-kalendae.kalendae .k-days span.k-selected.k-active:before,.dashboard__togglers-kalendae.kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6):before,.dashboard__togglers-kalendae.kalendae .k-range.k-today.k-active:before {
+  border:1px solid;
+}
+.dashboard__togglers-kalendae.kalendae .k-days span:not(.k-active) {
+  background:transparent;
+  color:var(--palette-text-secondary-light);
+}
+html.no-touch .dashboard-skin__amo .dashboard__togglers-kalendae .k-days span.k-active:hover {
+  background:#9da8af!important;
+  color:#192e3f!important;
+}
+html.no-touch .dashboard-skin__black .dashboard__togglers-kalendae .k-days span.k-active:hover {
+  background:#baabab!important;
+  color:#192e3f!important;
+}
+html.no-touch .dashboard-skin__white .dashboard__togglers-kalendae .k-days span.k-active:hover {
+  background:#f1f2f4!important;
+  color:#192e3f!important;
+}
+html.no-touch .dashboard-skin__violet .dashboard__togglers-kalendae .k-days span.k-active:hover {
+  background:#cfd0d8!important;
+  color:#192e3f!important;
+}
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active:hover {
+  background-color:var(--palette-background-default);
+}
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active.calendar-nav-date__day_week-hover {
+  background-color:var(--palette-background-default);
+}

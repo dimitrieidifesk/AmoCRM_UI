@@ -1,0 +1,67 @@
+/* css/67501.css */
+.button-input-inner .button-input-more-inner,.button-input-more .button-input-more-inner {padding-left:25px}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-inner {padding:0}
+}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-inner .icon:not(.icon-right) {margin-right:0}
+}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-inner .button-input-inner__text {display:none}
+}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-inner.filter-sidebar {border:0;width:17px}
+}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-inner.filter-sidebar .icon.filter-icon {left:-3px;top:-10px}
+}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-inner.filter-sidebar .icon-right {height:17px;width:17px}
+}
+
+/* css/67501.css */
+@media (max-width:835px) {
+  .button-input-more-inner.filter-sidebar .icon-arrow.icon-right {display:none}
+}
+
+/* css/67501.css */
+.responsive_toggler .button-input-more-inner {padding:0 0 0 10px}
+
+/* css/chunks/33311.beffd879f1ac28c3.css */
+.context-button-react-container .context-button .button-input-more-inner {display:block;padding-left:0}
+
+/* css/chunks/33311.beffd879f1ac28c3.css */
+.context-button-react-container .context-button .button-input-more-inner .svg-icon {margin-left:10px;margin-right:0;fill:inherit}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.content__top__actions .button-input-more-inner {padding-right:10px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner,.segments-page-item__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner {padding:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner .button-input-more-icon,.segments-page-item__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner .button-input-more-icon {position:relative;top:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__top-name-more .button-input-more-inner,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more-inner,.segments-page-item__fields .card-fields__top-name-more .button-input-more-inner {padding:0}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__button-more .button-input-more-inner {padding:0}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.keyactions-item__button-more .button-input-more-inner {padding:0}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail_thread__create-more .button-input-with-menu .button-input-more-inner {display:flex;padding-left:0}

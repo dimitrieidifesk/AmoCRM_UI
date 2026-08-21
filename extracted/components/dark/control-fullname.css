@@ -1,0 +1,3 @@
+.control-fullname_placeholdered .control-fullname__single::placeholder {
+  color:transparent!important;
+}

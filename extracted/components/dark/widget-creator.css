@@ -1,0 +1,9 @@
+.widget-creator {
+  color:var(--palette-text-secondary-light);
+}
+.widget-creator--hover {
+  color:var(--palette-text-primary);
+}
+.inbox-messaging__wrapper--global .inbox-messaging__widget-creator:not(.widget-creator--hover) {
+  color:var(--palette-text-secondary-light);
+}

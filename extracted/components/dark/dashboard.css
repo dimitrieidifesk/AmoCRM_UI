@@ -1,0 +1,22 @@
+.dashboard_wrapper__intro .dashboard__title {
+  text-shadow:0 2px 3px rgba(255,255,255,0.25);
+}
+.dashboard_contacts_plug__fade {
+  background:rgba(15,15,15,0.6);
+}
+.dashboard_contacts_plug__item__line {
+  background:var(--palette-background-default);
+}
+.dashboard_contacts_plug__item__line.blue_line {
+  background:#a0c8e0;
+}
+.dashboard-tile__item_list .dashboard_contacts_plug__fade {
+  background:none;
+}
+.dashboard-theme__amo_analytics .conversion-chart__stats,.dashboard-theme__amo_analytics .conversion-chart__stats-percent a,.dashboard-theme__amo_analytics .conversion-chart__stats-summary>a,.dashboard-theme__amo_analytics .conversion-chart__status-leads-count+div>a,.dashboard-theme__amo_analytics .conversion-chart__status-leads-count>a,.dashboard-theme__amo_analytics .conversion-chart__status-title,.dashboard-theme__amo_analytics .cubestats-toggler__item.active,.dashboard-theme__amo_analytics .cubestats-toggler__item:not(.active):hover,.dashboard-theme__amo_analytics .dashboard_wrapper__intro .dashboard__title,.dashboard-theme__amo_analytics .pie-chart__budget-title,.dashboard-theme__amo_analytics .pie-chart__column-title,.dashboard-theme__amo_analytics .pie-chart__leads-title,.dashboard-theme__amo_analytics .pie-chart__summary a,.dashboard-theme__amo_analytics .pie-chart__summary span,.dashboard-theme__amo_analytics .row-summary-data__first-line,.dashboard-theme__amo_analytics .row-summary-data__second-line,.dashboard-theme__amo_analytics .row-summary-data__second-line>a,.dashboard-theme__amo_analytics .row__percent>a,.dashboard-theme__amo_analytics .row__percent>span,.dashboard-theme__amo_analytics .status-lost-leads__text {
+  color:var(--palette-text-primary);
+  text-shadow:none;
+}
+.dashboard-theme__amo_analytics .dashboard_wrapper__events__toggler {
+  border-color:#36455a;
+}

@@ -1,0 +1,9 @@
+.card-holder__fields .linked-forms-holder.no-items+.linked-form-holder,.segments-page-item__fields .linked-forms-holder.no-items+.linked-form-holder {
+  border-top:none;
+}
+.card-holder__fields .linked-forms-holder:last-child,.card-holder__fields .linked-forms-holder:last-child .linked-forms__item:last-child,.segments-page-item__fields .linked-forms-holder:last-child,.segments-page-item__fields .linked-forms-holder:last-child .linked-forms__item:last-child {
+  border-bottom:none;
+}
+.card-holder__fields .linked-forms-holder #companies_list .linked-forms__item:last-child,.segments-page-item__fields .linked-forms-holder #companies_list .linked-forms__item:last-child {
+  border-bottom:none;
+}

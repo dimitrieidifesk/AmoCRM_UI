@@ -1,0 +1,14 @@
+/* css/chunks/12941.f99a295824334993.css */
+.pipeline-select-wrapper.filter-pipelines-multiselect .filter-pipelines-multiselect__inner.a3824b5f0 .pipeline-select__button-create-new-field {border-color:var(--color-begonia)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-pipelines-multiselect {min-height:30px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-pipelines-multiselect:not(.folded)+.js-filter-field-clear {display:none!important}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-pipelines-multiselect .pipeline-select-wrapper__inner-multiple .pipeline-select__caption .control-checkbox__helper.icon-check-minus {border-width:1px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-pipelines-multiselect.pipeline-select-wrapper.folded .pipeline-select-wrapper__inner-multiple .pipeline-select__caption__inner {margin-top:0}

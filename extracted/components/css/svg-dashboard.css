@@ -1,0 +1,29 @@
+/* css/67501.css */
+.svg-dashboard--events-dims {height:12px;width:16px}
+
+/* css/67501.css */
+.svg-dashboard--notice-dims {height:12px;width:14px}
+
+/* css/67501.css */
+.svg-dashboard--open-pipeline-dims {height:10px;width:10px}
+
+/* css/67501.css */
+.svg-dashboard--refresh-dims {height:12px;width:12px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.grid-item__plug-text .svg-dashboard--notice-dims {left:0;position:absolute;top:2px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.grid-item__plug-text .svg-dashboard--open-pipeline-dims {margin:0 5px -1px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__amo .grid-item__plug-text .svg-dashboard--notice-dims,.dashboard-skin__amo .grid-item__plug-text .svg-dashboard--open-pipeline-dims {fill:#ffd66d}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__black .grid-item__plug-text .svg-dashboard--notice-dims,.dashboard-skin__black .grid-item__plug-text .svg-dashboard--open-pipeline-dims {fill:#ffd66d}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .grid-item__plug-text .svg-dashboard--notice-dims,.dashboard-skin__white .grid-item__plug-text .svg-dashboard--open-pipeline-dims {fill:#b47b3a}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__violet .grid-item__plug-text .svg-dashboard--notice-dims,.dashboard-skin__violet .grid-item__plug-text .svg-dashboard--open-pipeline-dims {fill:#ffd66d}

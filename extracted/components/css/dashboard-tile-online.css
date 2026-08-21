@@ -1,0 +1,41 @@
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online {overflow:hidden}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online.dashboard-tile__item_disabled .dashboard-tile__item-title {margin-bottom:25px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online.dashboard-tile__item_disabled .dashboard-tile__item-chart-item:after {background:#ffd66d}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile__item-chart-period {color:hsla(0,0%,100%,.7);font-size:13px;margin-right:5px;text-align:right}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile__item-chart-period_empty {background:hsla(0,0%,100%,.5);height:4px;margin-left:auto;margin-right:0;width:25%}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile-online__content {display:flex;flex-direction:column;flex-grow:1;margin-top:10px;min-height:0;overflow:hidden}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile-online__item-wrapper {align-items:center;display:flex;margin-bottom:15px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile-online__item-wrapper:last-child {margin-bottom:0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile-online__item-wrapper .dashboard-tile__item-chart-item {align-items:baseline;flex-grow:1;padding-top:3px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile-online__item-wrapper .dashboard-tile__item-chart-item_empty {background:hsla(0,0%,100%,.5);height:4px;width:15%}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile-online__item-wrapper .dashboard-tile__item-chart-item-left {font-weight:400;margin-left:auto}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile-online__item-wrapper .dashboard-tile__item-chart-item-left_green {color:#00d669}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile-online__item-wrapper .dashboard-tile__item-chart-item-left_red {color:#ff5468}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-tile-online .dashboard-tile-online__avatar {background-size:cover;border-radius:50%;display:inline-block;flex-basis:35px;flex-shrink:0;height:35px;margin-right:10px;min-width:35px;overflow:hidden;width:35px}

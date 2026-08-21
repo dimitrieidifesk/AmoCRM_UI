@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Левое меню — amoCRM</title>
+<link rel="stylesheet" href="left-menu.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Левое меню</b>
+  <span>lead-detail · .left-menu · вариантов: 1</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol fill="none" viewBox="0 0 37 32" id="common--profile" xmlns="http://www.w3.org/2000/svg"><path d="M36.072 31.153c-.668-3.256-4.822-3.88-4.822-3.88-1.073-.127-5.45-2.196-5.45-2.196-.247-.676-1.61-1.14-1.61-1.14-.577-1.265-.822-.127-.946-.803-.123-.675-.248-3.124-.248-3.124l.74-1.9c.33-.59 0-2.191.413-2.068.414.123 1.321-2.491 1.321-2.491.33-1.985-.65-1.605-.65-1.605l-.01-2.956c.124-2.364-.826-4.476-.826-4.476-1.156-2.576-4.376-2.745-4.376-2.745-3.922-1.73-8.505 0-8.505 0 .867.212.785.845.785.845-.867.042-.909.549-.909.549a2.04 2.04 0 011.25.338c-1.102.297-1.291 1.265-1.291 1.265h.619l-.04.718c-.868 1.435-.703 2.744-.703 2.744l.62 4.004-.33.007c-.703-.126-.413 1.394-.413 1.394-.207 1.647.7 2.53.7 2.53.497 1.014.742-.204.786.464.044.67.197 1.325.454 1.942l1.197 1.648s.124 2.238 0 2.913c-.124.676-.372-.464-.946.802 0 0-1.362.465-1.61 1.14 0 0-4.376 2.07-5.45 2.196 0 0-4.154.624-4.822 3.88" stroke="#AAB0B6"></path></symbol><symbol viewBox="0 0 23 27" id="common--copy" xmlns="http://www.w3.org/2000/svg"><defs><style>.afkcls-1{fill-rule:evenodd;fill:currentColor}</style></defs><path d="M16.95 0H2.42A2.441 2.441 0 000 2.45v17.19h2.42V2.45h14.53V0zm3.63 4.91H7.26a2.441 2.441 0 00-2.42 2.45v17.19a2.45 2.45 0 002.42 2.46h13.32A2.45 2.45 0 0023 24.55V7.36a2.441 2.441 0 00-2.42-2.45zm0 19.64H7.26V7.36h13.32v17.19z" class="afkcls-1"></path></symbol></svg>
+<!-- Левое меню — вариант 1 (lead-detail, .left-menu) -->
+<div class="left-menu" id="left_menu"><div class="nav__top__wrapper"><div class="project_info"><div class="project_info-body"><span class="project_info-body-logo"></span><span class="project_info-body-copyright">©  2026  Все права защищены | <a href="https://www.amocrm.ru/oferta/" target="_blank">Условия использования</a></span><span class="project_info-body-support"><a href="/settings/support/" class="js-support"><button type="button" class="button-input    plug-users_groups-body-button" tabindex=""><span class="button-input-inner  "><span class="button-input-inner__text">Обратиться за поддержкой</span></span></button></a></span></div></div></div><div class="left-menu__themes-switcher js-themes-switcher" id="themes-switcher"></div><div class="default-overlay left-menu-overlay" id="left-menu-overlay"></div><div class="nav__top"><div class="nav__top__userpic__holder"><div class="js-avatar-wrapper nav__top__userpic__wrapper"><div class="js-left-avatar-overlay n-avatar__overlay "><svg class="svg-icon svg-common--profile-dims"><use xlink:href="#common--profile"></use></svg><span>Account</span></div><div class="js-avatar-snv-tooltip"></div><div class="n-avatar js-left-avatar" id="11594366" style="background-image: url('/frontend/images/interface/avatars/7.jpeg'), url('/frontend/images/interface/avatars/7.jpeg')"></div></div></div><div class="nav__top__userbar"><div class="nav__top__userbar__userinfo js-manage-profile"><div class="nav__top__userbar__userinfo__username">Denis</div><span class="nav__top__userbar__profile__text nav__top__userbar__grey-link" style="display: flex;">Ваш номер клиента&nbsp;<span class="nav__top__userbar__profile__account-id js-account-id">31984586<span class="nav__top__userbar__profile__account-id-copy js-copy-account-id" data-copied="Скопировано" data-clipboard-text="31984586"><svg class="svg-icon svg-common--copy-dims"><use xlink:href="#common--copy"></use></svg></span></span></span></div><a class="nav__top__userbar__profile js-manage-profile" href="/settings/profile/"><span class="nav__top__userbar-icon"><span class="icon icon-pencil2 h-abs-position-center"></span></span><span class="nav__top__userbar__profile__text nav__top__userbar__grey-link">профиль</span></a><div class="nav__top__userbar__logout js-logout"><span class="nav__top__userbar-icon"><span class="icon icon-off h-abs-position-center"></span></span><a href="/?logout=yes" class="nav__top__userbar__logout__text nav__top__userbar__grey-link js-system-link">выйти</a></div></div></div><div class="nav__menu-scroller" data-entity="selected" id="nav_menu_up"></div><div class="nav__menu-scroll-hide"><div class="nav__menu-wrapper"><div class="nav__menu" id="nav_menu"><div class="nav__menu__item  nav__menu__item-ru-dashboard" data-entity="dashboard"><a class="nav__menu__item__link" href="/dashboard/"><div class="nav__menu__item__icon  icon-dash "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">Рабочий стол</div></a></div><div class="nav__menu__item  nav__menu__item-selected  " data-entity="leads"><a class="nav__menu__item__link" href="/leads/"><div class="nav__menu__item__icon  icon-leads "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span><div class="nav__top__userpic__loader stopped" id="page_change_progress"><span class="spinner-icon"></span></div></div><div class="nav__menu__item__title">Сделки</div></a></div><div class="nav__menu__item  " data-entity="chats"><a class="nav__menu__item__link" href="/imbox/"><div class="nav__menu__item__icon  icon-notifications "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">imBox</div></a></div><div class="nav__menu__item  hidden" data-entity="customers"><a class="nav__menu__item__link" href="/customers/"><div class="nav__menu__item__icon  icon-customers "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">Покупатели</div></a></div><div class="nav__menu__item  " data-entity="todo"><a class="nav__menu__item__link" href="/todo/"><div class="nav__menu__item__icon  icon-calendar2 "><span class="js-notifications_counter nav__notifications__counter" style="">41</span></div><div class="nav__menu__item__title">Задачи</div></a></div><div class="nav__menu__item  " data-entity="agents-and-bots"><a class="nav__menu__item__link" href="/agents-and-bots/"><div class="nav__menu__item__icon  icon-agents-and-bots "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">AI-агенты
+и боты</div></a></div><div class="nav__menu__item  " data-entity="catalogs"><a class="nav__menu__item__link" href="/contacts/"><div class="nav__menu__item__icon  icon-catalogs "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">Списки</div></a></div><div class="nav__menu__item  " data-entity="mail"><a class="nav__menu__item__link" href="/mail/inbox/"><div class="nav__menu__item__icon  icon-mail3 "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">Почта</div></a></div><div class="nav__menu__item  nav__menu__item__icon-integration" data-widget-code="amo_whatbot" data-widget-item="amo_whatbot.amo_whatbot" data-entity="widget-page"><a class="nav__menu__item__link" href="/widget_page/amo_whatbot/amo_whatbot"><div class="nav__menu__item__icon "><img class="nav__menu__item__icon-integration__img js-theme-supported-icon" src="/widgets/amo_whatbot/41/images/left.svg" data-icon-light="/widgets/amo_whatbot/41/images/left.svg" data-icon-dark="/widgets/amo_whatbot/41/images/left.svg" alt="Wahelp"><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">Wahelp</div></a></div><div class="nav__menu__item  " data-entity="stats"><a class="nav__menu__item__link" href="/stats/"><div class="nav__menu__item__icon  icon-stats "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">Аналитика</div></a></div><div class="nav__menu__item  " data-entity="amo-market"><a class="nav__menu__item__link" href="/amo-market/"><div class="nav__menu__item__icon  icon-amo-market "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">amoМаркет</div></a></div><div class="nav__menu__item  " data-entity="settings"><a class="nav__menu__item__link" href="/settings/new_version/"><div class="nav__menu__item__icon  icon-settings "><span class="js-notifications_counter nav__notifications__counter" style="display: none"></span></div><div class="nav__menu__item__title">Настройки</div></a></div></div></div></div><div class="nav__menu-scroller nav__menu-scroller-down" data-entity="selected" id="nav_menu_down"></div><div class="nav__notifications"><span class="nav__notifications__icon icon-notifications-bell"><div class="nav__notifications__flashlight"><div></div><div></div></div><span class="inbox-counter">29</span></span></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

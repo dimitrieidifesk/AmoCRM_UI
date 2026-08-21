@@ -1,0 +1,152 @@
+/* css/67501.css */
+.tasks-date__calendar .kalendae {border:none;border-radius:0;box-shadow:none;position:absolute}
+
+/* css/67501.css */
+.tasks-date__calendar .kalendae .k-before-today {color:#e8e8e8!important}
+
+/* css/67501.css */
+.kalendae-at-sidebar.kalendae.k-floating:before {border-bottom:0;border-top:8px solid #e9e9e9;bottom:-8px;left:251px;top:auto}
+
+/* css/67501.css */
+.kalendae-at-sidebar.kalendae.k-floating:after {border-bottom:0;border-top:6px solid #fff;bottom:-6px;left:253px;top:auto}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae {background:var(--palette-background-primary);border:1px solid var(--palette-border-primary);border-radius:var(--border-radius-default);box-shadow:0 28px 48px 0 rgba(0,0,0,.07);box-sizing:border-box;color:var(--palette-text-primary);cursor:default;display:inline-block;font-size:13px;padding:10px;position:relative}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae.k-floating {left:0;margin:34px 0 0;position:absolute;top:0;z-index:10000}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-btn-close,.kalendae .k-btn-next-year,.kalendae .k-btn-previous-year {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-calendar {display:inline-block;vertical-align:top;width:217px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-first-month {padding:0 10px 0 0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-last-month {padding:0 0 0 10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-separator {background:#eaeaea;bottom:20px;left:50%;position:absolute;top:20px;width:1px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-title {height:18px;position:relative;text-align:center;white-space:nowrap}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-first-month .k-title {padding:0 10px 0 0;text-align:right}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-last-month .k-title {padding:0 0 0 10px;text-align:left}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-caption {font-size:15px;left:-1px;position:relative;top:-1px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-btn-next-month,.kalendae .k-btn-previous-month {border-right:1.3px solid;border-top:1.3px solid;cursor:pointer;height:7px;margin:12px 10px 10px;position:absolute;top:-8px;width:7px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-btn-previous-month {left:-2px;transform:rotate(-135deg)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-btn-next-month {right:0;transform:rotate(45deg)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-first-month .k-btn-next-month,.kalendae .k-first-month .k-btn-next-year,.kalendae .k-last-month .k-btn-previous-month,.kalendae .k-last-month .k-btn-previous-year,.kalendae .k-middle-month .k-btn-next-month,.kalendae .k-middle-month .k-btn-next-year,.kalendae .k-middle-month .k-btn-previous-month,.kalendae .k-middle-month .k-btn-previous-year,.kalendae .k-title.k-disable-year-nav .k-btn-next-year,.kalendae .k-title.k-disable-year-nav .k-btn-previous-year {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-title.k-disable-year-nav .k-btn-next-month {right:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-title.k-disable-year-nav .k-btn-previous-month {left:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days,.kalendae .k-header {display:block;overflow:hidden}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-header {margin:4px 0 5px -1px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae.k-disable-next-month-btn .k-btn-next-month,.kalendae.k-disable-next-year-btn .k-btn-next-year,.kalendae.k-disable-previous-month-btn .k-btn-previous-month,.kalendae.k-disable-previous-year-btn .k-btn-previous-year {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span,.kalendae .k-header span {float:left;padding:4px 3px 0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-header span {font-size:8px;text-align:center;width:25px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span {height:25px;line-height:22px;text-align:center;width:25px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-today {color:#508ef4!important;font-weight:700;position:relative}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-today:not(.k-range):not(.k-active):before {border:1px solid #e5e8e9;border-radius:30px;bottom:0;content:"";left:0;position:absolute;right:0;top:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span.k-out-of-month {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span.k-disabled {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days span.k-active {cursor:pointer}
+
+/* css/chunks/common.098ba4c762cde533.css */
+html.no-touch .kalendae .k-days span.k-active:hover {background:var(--palette-kalendae-hover-background);border-radius:20px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6),.kalendae .k-days span.k-selected.k-active {background:var(--palette-kalendae-active-element);border-radius:20px;font-weight:700;position:relative}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-days .k-range {background:var(--palette-kalendae-range-element);border-radius:20px;position:relative}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.customers-date__list .kalendae {border:0;box-shadow:none;padding:0 0 9px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.customers-date__list .kalendae .k-title {display:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae {border:1px solid #d6d9da;box-shadow:0 4px 5px rgba(0,0,0,.05);margin-left:-20px;margin-top:30px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae .k-days span.k-selected.k-active:before,.dashboard__togglers-kalendae.kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6):before,.dashboard__togglers-kalendae.kalendae .k-range.k-today.k-active:before {border:1px solid;border-radius:30px;bottom:0;content:"";left:0;pointer-events:none;position:absolute;right:0;top:0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae .k-days .k-range.k-active,.dashboard__togglers-kalendae.kalendae .k-range-start.k-active:not(:nth-child(7n))+.k-range.k-active:before,.dashboard__togglers-kalendae.kalendae .k-range.k-active:not(:nth-child(7n)):not(.k-range-end):after {font-weight:700}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae .date_filter__done-btn {border:1px solid}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae .k-range.k-today:after,.dashboard__togglers-kalendae.kalendae .k-range.k-today:before {display:none!important}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae .k-days span:not(.k-active) {background:transparent;color:var(--palette-text-secondary-light)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard__togglers-kalendae.kalendae span.k-range:not(.k-active) {background:transparent;font-weight:400}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+.kalendae.calendar-nav-date-popup {margin-top:28px}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active:hover {background-color:var(--palette-background-default)}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active.calendar-nav-date__day_week-hover {background-color:var(--palette-background-default);border-radius:0}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active.calendar-nav-date__day_week-hover:nth-child(7n+1) {border-radius:20px 0 0 20px}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+html.no-touch .kalendae.calendar-nav-date-popup .k-days span.k-active.calendar-nav-date__day_week-hover:nth-child(7n) {border-radius:0 20px 20px 0}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+.kalendae.calendar-nav-date-popup .calendar-nav-date__today {display:block}
+
+/* css/chunks/todos_kommo.6b33cb40985b95cf.css */
+.kalendae.calendar-nav-date-popup .calendar-nav-date__today_hidden {display:none}

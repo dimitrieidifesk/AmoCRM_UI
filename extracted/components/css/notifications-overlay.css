@@ -1,0 +1,5 @@
+/* css/67501.css */
+.notifications-overlay {background:var(--palette-overlay-background-primary);bottom:0;left:0;opacity:0;position:fixed;right:0;top:0;transition-duration:.4s;visibility:hidden;z-index:106}
+
+/* css/67501.css */
+.old_browser .notifications-overlay {top:61px}

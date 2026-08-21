@@ -1,0 +1,14 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper_system .feed-note__header.expandable {cursor:pointer}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper_system .feed-note__header.expandable.expanded .feed-note__expand-header:before {top:8px;transform:rotate(-135deg)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper_system .feed-note__header.expandable .feed-note__expand-header {background:var(--palette-background-default);bottom:0;display:block;position:absolute;right:0;top:0;width:13px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper_system .feed-note__header.expandable .feed-note__expand-header:before {border-bottom:1px solid;border-right:1px solid;content:"";height:5px;position:absolute;right:1px;top:5px;transform:rotate(45deg);width:5px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.modal_catalogs .modal-body__file .feed-note-wrapper.feed-note-wrapper_system .feed-note__header.expandable .feed-note__expand-header {display:none}

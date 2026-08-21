@@ -1,0 +1,19 @@
+.sidebar.aside-toggleable_v2.sidebar-expanded {
+  border-left:none;
+}
+.sidebar {
+  background:#3d454e;
+}
+.sidebar,.sidebar-white {
+  border-left:5px solid #e4e4e4;
+}
+.sidebar.sidebar-white .sidebar__head {
+  background:var(--palette-background-default);
+  border-bottom:1px solid var(--palette-border-default);
+  color:var(--palette-text-primary);
+}
+.sidebar .sidebar__head {
+  background:#3d454e;
+  border-bottom:2px solid #495057;
+  color:#fff;
+}

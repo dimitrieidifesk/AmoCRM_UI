@@ -1,0 +1,23 @@
+.unsorted_analytics li .progress-bar {
+  background:#cadceb;
+  color:#fff;
+}
+.unsorted_analytics .incoming .progress-bar {
+  background:linear-gradient(90deg,#b8d0e5,#cadceb);
+}
+.unsorted_analytics .moved_to_lead .progress-bar {
+  background:linear-gradient(90deg,#87c3fd,#afd7fd);
+}
+.unsorted_analytics li .progress-bar:before {
+  border-left:10px solid transparent;
+}
+.unsorted_analytics .moved_to_lead .progress-bar:before {
+  border-top:32px solid #87c3fd;
+}
+.unsorted_analytics .incoming .progress-bar:before {
+  border-top:32px solid #b8d0e5;
+}
+.unsorted_analytics li .progress-bar:nth-child(n+2):after {
+  border-bottom:32px solid #cadceb;
+  border-right:10px solid transparent;
+}

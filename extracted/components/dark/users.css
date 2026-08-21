@@ -1,0 +1,112 @@
+.users_list__groups-popup {
+  background:#fde5e5;
+  border:1px solid #f57d7d;
+}
+.users_list__groups-popup-link {
+  color:#1b94d7;
+}
+.users_list__groups-popup_container:after,.users_list__groups-popup_container:before {
+  border:solid transparent;
+}
+.users_list__groups-popup_container:before {
+  border-right-color:#f57d7d;
+}
+.users_list__groups-popup_container:after {
+  border-right-color:#fde5e5;
+}
+.users_list__user-popup {
+  background:#fde5e5;
+  border:1px solid #f57d7d;
+}
+.users_list__user-popup-link {
+  color:#1b94d7;
+}
+.users_list__user-popup_container:after,.users_list__user-popup_container:before {
+  border:solid transparent;
+}
+.users_list__user-popup_container:before {
+  border-top-color:#f57d7d;
+}
+.users_list__user-popup_container:after {
+  border-top-color:#fde5e5;
+}
+.users_rights_content .list-row_add-free-user,.users_rights_content .list-row_add-group {
+  background:var(--palette-background-default);
+}
+.users_rights_content .list-row_add-free-user:hover,.users_rights_content .list-row_add-group:hover {
+  background:var(--palette-background-default)!important;
+}
+.users_rights_content .list-row_add-free-user .list-row__cell,.users_rights_content .list-row_add-group .list-row__cell {
+  border-bottom:1px solid #e1e1e1;
+  border-top:1px solid #e1e1e1;
+}
+.users_rights_content .list-row_add-free-user .list-row__cell:first-child,.users_rights_content .list-row_add-group .list-row__cell:first-child {
+  border-left:1px solid #e1e1e1;
+}
+.users_rights_content .list-row_add-free-user .list-row__cell:last-child,.users_rights_content .list-row_add-group .list-row__cell:last-child {
+  border-right:1px solid #e1e1e1;
+}
+.users_rights_content .list-row_add-free-user {
+  background:#ebebeb;
+}
+.users_rights_content .list-row_add-free-user:hover {
+  background:#ebebeb!important;
+}
+.users_rights_content .list-row_add-free-user .list-row__cell {
+  border-bottom:0;
+}
+.users_rights_content .list-row_add-free-user .content-table__item__inner {
+  color:#9fa8ab;
+}
+.users_rights_content .list-row__cell-id .settings-users-plus {
+  border:1.5px dashed #909b9e;
+  color:#909b9e;
+}
+.users_rights_content .list-row__inactive-group .list-row__cell {
+  color:var(--palette-text-secondary-light);
+}
+.users_rights_content .list-row__inactive-group .list-row__cell-name span:after {
+  border-bottom:1px solid #aeb7b9;
+  border-left:1px solid #aeb7b9;
+}
+.users_rights_content .list-row[data-free-user=Y],.users_rights_content .list-row[data-free-user=Y]:not(.list-row-head):hover,.users_rights_content .list-row__group-free {
+  background:#ebebeb;
+}
+.users_rights_content .list-row[data-free-user=Y] .list-row__cell,.users_rights_content .list-row[data-free-user=Y]:not(.list-row-head):hover .list-row__cell,.users_rights_content .list-row__group-free .list-row__cell {
+  border-top:1px solid #e1e1e1;
+}
+.users_rights_content .list-row[data-admin=Y] .list-row__cell[data-field-id="2"] {
+  color:var(--palette-text-secondary-light);
+}
+.users_rights_content .list-row[data-active=N] .content-table__item__inner .list-row__template-name__table-wrapper__name-text,.users_rights_content .list-row[data-active=N] .content-table__item__inner a {
+  color:var(--palette-text-secondary-light);
+}
+.users_rights_content .list-row[data-active=N] .content-table__item__inner li {
+  background:#bcbcbc;
+}
+.users_rights_content .list-row__template-user_email__mfa {
+  background-color:var(--palette-background-primary);
+}
+.users_rights_content .list-row:hover .list-row__template-user_email__mfa {
+  background-color:var(--palette-table-hover-background);
+}
+.users_rights_content .content-table__item__group-add-input {
+  background:transparent;
+  border:none;
+  border-bottom:1px solid #4c8bf7;
+}
+.users_rights_content .content-table__item__group-add-cancel svg {
+  fill:#586c7f;
+}
+.users_rights_content .content-table__item__group-title {
+  color:var(--palette-text-primary);
+}
+.users_rights_content .content-table__item__group-title .content-table__item__group-quantity {
+  color:var(--palette-text-secondary-light);
+}
+.users_rights_content .list-row__cell-inactive a,.users_rights_content .list-row__cell-inactive span {
+  color:#bcbcbc!important;
+}
+.users_rights_content .list-row__cell-inactive li {
+  background:#bcbcbc!important;
+}

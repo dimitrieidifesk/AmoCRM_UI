@@ -1,0 +1,11 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.subscribers-container {background:var(--palette-background-primary);border:1px solid var(--palette-border-default);border-radius:var(--border-radius-default);bottom:100%;color:var(--palette-text-primary);font-size:14px;line-height:13px;position:absolute;right:0;-webkit-text-decoration:none;text-decoration:none;transform:translateY(-9px);width:200px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.subscribers-container.subscribers-container--short {padding:13px 15px 20px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.subscribers-container a {color:var(--palette-text-secondary-light);-webkit-text-decoration:underline;text-decoration:underline}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.subscribers-container a.active {color:#4c8bf7}

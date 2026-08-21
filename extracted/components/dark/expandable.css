@@ -1,0 +1,7 @@
+.feed-note-wrapper.feed-note-wrapper_system .feed-note__header.expandable .feed-note__expand-header {
+  background:var(--palette-background-default);
+}
+.feed-note-wrapper.feed-note-wrapper_system .feed-note__header.expandable .feed-note__expand-header:before {
+  border-bottom:1px solid;
+  border-right:1px solid;
+}

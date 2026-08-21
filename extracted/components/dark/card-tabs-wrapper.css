@@ -1,0 +1,12 @@
+.element_detail_wrapper .card-tabs-wrapper {
+  background:var(--palette-background-default);
+}
+.card-tabs-wrapper {
+  background:var(--palette-card-top-background);
+}
+.card-merge__pane .card-tabs-wrapper {
+  border-bottom:1px solid var(--palette-border-default);
+}
+.card-merge__pane:not(:last-child) .card-entity-form__top,.card-merge__pane:not(:last-child) .card-tabs-wrapper {
+  background-color:var(--palette-card-top-background);
+}

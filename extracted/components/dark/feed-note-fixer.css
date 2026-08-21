@@ -1,0 +1,6 @@
+.feed-note-wrapper-ai_result .feed-note-fixer.outside .feed-note,.feed-note-wrapper-bill_paid .feed-note-fixer.outside .feed-note,.feed-note-wrapper-geolocation .feed-note-fixer.outside .feed-note,.feed-note-wrapper-note .feed-note-fixer.outside .feed-note,.feed-note-wrapper-payed_1c .feed-note-fixer.outside .feed-note,.feed-note-wrapper-payed_quickbooks .feed-note-fixer.outside .feed-note {
+  box-shadow:0 5px 10px 0 rgba(255,255,255,0.1);
+}
+.feed-note-wrapper.feed-note-wrapper-opened_talks .feed-note-fixer.outside-top .feed-note {
+  box-shadow:0 9px 10px 0 rgba(255,255,255,0.1);
+}

@@ -1,0 +1,9 @@
+.b-table__1 .l-lift .l-items_counter .title {
+  color:var(--palette-text-primary);
+}
+.b-table__1 .l-items_price .title {
+  color:#676e79;
+}
+.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_counter .title,.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_price .title {
+  color:var(--palette-text-primary);
+}

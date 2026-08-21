@@ -1,0 +1,38 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots,.thread-holder__feed .notes-wrapper .bots {margin-left:10px;position:relative}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots,.thread-holder__feed .notes-wrapper .bots .businessbots {bottom:26px;color:var(--palette-text-secondary-dark);font-size:13px;position:absolute;right:0;width:350px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-bot--cat,.thread-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-bot--cat {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__button-closed,.card-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__text,.thread-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__button-closed,.thread-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__text {display:inline-block}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__button-opened,.thread-holder__feed .notes-wrapper .bots .businessbots--collapsed .businessbots-expand__button-opened {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots-expand,.thread-holder__feed .notes-wrapper .bots .businessbots-expand {display:flex;justify-content:flex-end;margin-bottom:8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots-expand__text,.thread-holder__feed .notes-wrapper .bots .businessbots-expand__text {cursor:pointer;display:none;-webkit-text-decoration:underline;text-decoration:underline}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots-container__item,.thread-holder__feed .notes-wrapper .bots .businessbots-container__item {display:flex;justify-content:flex-end}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots-container__item:not(:last-child),.thread-holder__feed .notes-wrapper .bots .businessbots-container__item:not(:last-child) {margin-bottom:8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots-bot__name,.thread-holder__feed .notes-wrapper .bots .businessbots-bot__name {letter-spacing:-.01em}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots-bot__status,.thread-holder__feed .notes-wrapper .bots .businessbots-bot__status {border-radius:var(--border-radius-default);height:18px;margin:0 4px;padding:0 4px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots-bot__number,.thread-holder__feed .notes-wrapper .bots .businessbots-bot__number {margin-left:4px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__feed .notes-wrapper .bots .businessbots-bot a,.thread-holder__feed .notes-wrapper .bots .businessbots-bot a {color:var(--palette-text-secondary-dark)}

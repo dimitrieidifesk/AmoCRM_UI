@@ -1,0 +1,118 @@
+.button-input.button-input-disabled {
+  color:var(--palette-text-primary);
+}
+.button-input_blue:not(.button-input-disabled) {
+  background:var(--base_button_active);
+  border:1px solid var(--base_button_active_border);
+  color:#fff;
+}
+.button-input_blue:not(.button-input-disabled):active {
+  background:#4d85e6;
+}
+.button-input_blue:not(.button-input-disabled):hover {
+  background:#4d85e6;
+}
+.button-input_blue:not(.button-input-disabled) .spinner-icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.button-input.outlined.button-input_blue.button-input-disabled {
+  color:#2f80ed;
+}
+.list__top__actions:not(.list__top__actions_plain) .button-input.button-input-disabled:not(does-not-exist):active {
+  background:var(--base_icon_active)!important;
+  border:1px solid var(--palette-border-primary)!important;
+  color:#f5f5f5!important;
+}
+.list__top__actions:not(.list__top__actions_plain) input.button-input.button-input-disabled:active {
+  background:var(--base_icon_active)!important;
+  border:1px solid var(--palette-border-primary)!important;
+  color:#f5f5f5!important;
+}
+.list__top__actions:not(.list__top__actions_plain) button.button-input.button-input-disabled:active {
+  background:var(--base_icon_active)!important;
+  border:1px solid var(--palette-border-primary)!important;
+  color:#f5f5f5!important;
+}
+.card-tabs__dots .button-input.button-input-disabled:not(does-not-exist):active {
+  background:var(--base_icon_active)!important;
+  border:1px solid var(--palette-border-primary)!important;
+  color:#f5f5f5!important;
+}
+.card-tabs__dots input.button-input.button-input-disabled:active {
+  background:var(--base_icon_active)!important;
+  border:1px solid var(--palette-border-primary)!important;
+  color:#f5f5f5!important;
+}
+.card-tabs__dots button.button-input.button-input-disabled:active {
+  background:var(--base_icon_active)!important;
+  border:1px solid var(--palette-border-primary)!important;
+  color:#f5f5f5!important;
+}
+.card-tabs__dots .button-input.button-input-disabled:not(does-not-exist),.card-tabs__dots .button-input.button-input-disabled:not(does-not-exist):hover,.card-tabs__dots button.button-input.button-input-disabled,.card-tabs__dots button.button-input.button-input-disabled:hover,.card-tabs__dots input.button-input.button-input-disabled,.card-tabs__dots input.button-input.button-input-disabled:hover,.list__top__actions:not(.list__top__actions_plain) .button-input.button-input-disabled:not(does-not-exist),.list__top__actions:not(.list__top__actions_plain) .button-input.button-input-disabled:not(does-not-exist):hover,.list__top__actions:not(.list__top__actions_plain) button.button-input.button-input-disabled,.list__top__actions:not(.list__top__actions_plain) button.button-input.button-input-disabled:hover,.list__top__actions:not(.list__top__actions_plain) input.button-input.button-input-disabled,.list__top__actions:not(.list__top__actions_plain) input.button-input.button-input-disabled:hover {
+  background:var(--base_icon_active)!important;
+  border:1px solid var(--palette-border-primary)!important;
+  color:#f5f5f5!important;
+}
+.button-input_blue_outline:not(.button-input-disabled) {
+  background-color:var(--palette-background-primary);
+  border:1px solid #4077d6;
+  color:#4077d6;
+}
+.button-input_blue_outline:not(.button-input-disabled):active {
+  background-color:var(--palette-active-element-900);
+  border:1px solid #4077d6;
+  color:#fff;
+}
+.button-input_blue_outline:not(.button-input-disabled):hover {
+  background-color:var(--palette-active-element-900);
+  border:1px solid #4077d6;
+  color:#fff;
+}
+.button-input_blue_outline:not(.button-input-disabled):active .spinner-icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.button-input_blue_outline:not(.button-input-disabled):hover .spinner-icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.button-input_blue_outline:not(.button-input-disabled).button-input-loading {
+  background-color:var(--palette-active-element-900);
+}
+.widget-settings-kommo .widget-settings__base-space .install-widget__button.button-input-disabled svg {
+  fill:#2e3640;
+}
+.widget-settings__modal_old .widget_settings_block__user_btn.button-input-disabled {
+  background-color:#8591a5!important;
+}
+.feed-note__button.button-input.button-input-disabled:active {
+  background:#8591a5!important;
+  border:0;
+  color:#fff!important;
+}
+.feed-note__button.button-input,.feed-note__button.button-input.button-input-disabled,.feed-note__button.button-input.button-input-disabled:hover,.feed-note__button.button-input:hover {
+  background:#8591a5!important;
+  border:0;
+  color:#fff!important;
+}
+.feed-note__button.button-input.button-input-disabled:active .button-input__spinner__icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.feed-note__button.button-input .button-input__spinner__icon,.feed-note__button.button-input.button-input-disabled .button-input__spinner__icon,.feed-note__button.button-input.button-input-disabled:hover .button-input__spinner__icon,.feed-note__button.button-input:hover .button-input__spinner__icon {
+  border-left-color:#fff;
+  border-top-color:#fff;
+}
+.card-task button.card-task__button.button-input.button-input-disabled,.card-task button.card-task__button.button-input.button-input-disabled:hover {
+  background-color:#b3b6bd;
+  border-color:#b3b6bd;
+  color:#fff;
+}
+.segments-page__button-apply.button-input_blue.button-input-disabled {
+  background:var(--palette-active-element-900);
+  border:1px solid #4077d6;
+}
+.button-input.status-descriptions-modal__controls-item.button-input-disabled {
+  color:var(--palette-text-primary);
+}

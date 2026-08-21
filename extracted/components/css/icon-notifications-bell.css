@@ -1,0 +1,8 @@
+/* css/67501.css */
+.nav__notifications-call-list .nav__notifications__icon.icon-notifications-bell {background-size:contain;height:30px;transform:translate(-10px,-11px);width:28px}
+
+/* css/67501.css */
+.nav__notifications-call-list:not(.calls-list-active) .nav__notifications__icon.icon-notifications-bell .inbox-counter {left:-17px}
+
+/* css/67501.css */
+.nav__notifications__icon.icon-notifications-bell {background-image:var(--icon-nav-notifications-bell);background-position:50%;background-repeat:no-repeat;height:35px;width:34px}

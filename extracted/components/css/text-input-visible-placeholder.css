@@ -1,0 +1,2 @@
+/* css/67501.css */
+.text-input:not(.text-input-visible-placeholder):focus::placeholder {color:transparent}

@@ -1,0 +1,11 @@
+.subscribers-container {
+  background:var(--palette-background-primary);
+  border:1px solid var(--palette-border-default);
+  color:var(--palette-text-primary);
+}
+.subscribers-container a {
+  color:var(--palette-text-secondary-light);
+}
+.subscribers-container a.active {
+  color:#4c8bf7;
+}

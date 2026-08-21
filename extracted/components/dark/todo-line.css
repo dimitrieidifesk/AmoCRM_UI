@@ -1,0 +1,3 @@
+.list-todo-line .todo-line_content .pipeline_status__head .block-counter {
+  color:var(--palette-text-primary);
+}

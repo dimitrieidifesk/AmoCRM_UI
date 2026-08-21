@@ -1,0 +1,11 @@
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row .l-half .l-inner {margin-top:-2px;padding-left:23px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row .l-half:first-child {border-bottom:1px dotted var(--palette-border-primary);height:36px;position:relative;text-align:right}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row .l-half:not(.graph) {top:4px;width:39%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .calculation__rows .list__row .item__row .l-half {position:relative;width:61%}

@@ -1,0 +1,79 @@
+/* css/67501.css */
+.custom-scroll {-webkit-overflow-scrolling:touch}
+
+/* css/67501.css */
+.custom-scroll::-webkit-scrollbar {height:0;width:7px}
+
+/* css/67501.css */
+.custom-scroll::-webkit-scrollbar-track {background:var(--palette-scrollbar-track-background)}
+
+/* css/67501.css */
+.custom-scroll::-webkit-scrollbar-thumb {background:var(--palette-scrollbar-thumb-background);border-radius:var(--border-radius-default)}
+
+/* css/67501.css */
+.suggest__items-suggest.custom-scroll {overflow-y:auto}
+
+/* css/67501.css */
+#list_pagination .pagination__rows .custom-scroll {bottom:0;margin-bottom:0;top:auto}
+
+/* css/chunks/52069.df135ec0e1e57c1e.css */
+.a527d0108 .custom-scroll::-webkit-scrollbar-track {background:transparent}
+
+/* css/chunks/52069.df135ec0e1e57c1e.css */
+.a527d0108 .custom-scroll::-webkit-scrollbar-thumb {background:hsla(0,0%,100%,.22)}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__source-card-add-tip .custom-scroll {max-height:152px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-compose_sms-phones-list__tip .custom-scroll {max-height:250px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item_suggest-manager .custom-scroll {max-height:200px;overflow:auto;width:calc(100% + 17px)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart__pipelines.custom-scroll::-webkit-scrollbar-thumb {border-radius:var(--border-radius-default) 0 0 var(--border-radius-default)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.top-chart__pipelines.custom-scroll::-webkit-scrollbar-track {background-color:transparent}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__white .dashboard-settings__color-theme-switcher .switcher:before,.dashboard-color-scheme__white .dashboard-settings__themes-gallery-wrapper .hs__pane>.hs__bar,.dashboard-color-scheme__white .sausage-chart__item-body-count_minus:before,.dashboard-color-scheme__white .sausage-chart__item-body-count_plus:after,.dashboard-color-scheme__white .sausage-chart__item-body-count_plus:before,.dashboard-color-scheme__white .top-chart .custom-scroll::-webkit-scrollbar-thumb,.dashboard-color-scheme__white .top-chart__wrapper .hs__pane>.hs__bar {background:var(--first-clr)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-color-scheme__black .dashboard-settings__color-theme-switcher .switcher:before,.dashboard-color-scheme__black .dashboard-settings__themes-gallery-wrapper .hs__pane>.hs__bar,.dashboard-color-scheme__black .sausage-chart__item-body-count_minus:before,.dashboard-color-scheme__black .sausage-chart__item-body-count_plus:after,.dashboard-color-scheme__black .sausage-chart__item-body-count_plus:before,.dashboard-color-scheme__black .top-chart .custom-scroll::-webkit-scrollbar-thumb,.dashboard-color-scheme__black .top-chart__wrapper .hs__pane>.hs__bar {background:var(--first-clr)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__amo .dashboard__users-select-list .multisuggest__suggest.custom-scroll::-webkit-scrollbar-thumb {background:#213543}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__amo .dashboard__users-select-list .multisuggest__suggest.custom-scroll.custom-scroll::-webkit-scrollbar-track {background:#d6d9da}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__black .dashboard__users-select-list .multisuggest__suggest.custom-scroll::-webkit-scrollbar-thumb {background:#213543}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__black .dashboard__users-select-list .multisuggest__suggest.custom-scroll.custom-scroll::-webkit-scrollbar-track {background:#d6d9da}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .dashboard__users-select-list .multisuggest__suggest.custom-scroll::-webkit-scrollbar-thumb {background:#213543}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .dashboard__users-select-list .multisuggest__suggest.custom-scroll.custom-scroll::-webkit-scrollbar-track {background:#d6d9da}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__violet .dashboard__users-select-list .multisuggest__suggest.custom-scroll::-webkit-scrollbar-thumb {background:#213543}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__violet .dashboard__users-select-list .multisuggest__suggest.custom-scroll.custom-scroll::-webkit-scrollbar-track {background:#d6d9da}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-bubble_mail .custom-scroll .custom-scroll--placeholder {color:rgba(49,57,66,.502)}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .card-holder__container,.js-card-feed,.scrolled-up .custom-scroll,html {overflow-x:hidden!important;overflow-y:visible!important}
+}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.modal-cleaning-rule .cleaning_rules__item__value-wrapper .cleaning_rules__custom_settings__item_suggest-manager .custom-scroll {max-height:200px;overflow:auto;width:calc(100% + 17px)}

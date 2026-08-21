@@ -1,0 +1,8 @@
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging-page {display:flex;height:100%;position:absolute;width:100%}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging-page .inbox-messaging__aside {animation-duration:0s}
+
+/* css/chunks/inbox_messaging.faf3c309221509a1.css */
+.inbox-messaging-page:has(.direct-chat__opened) .inbox-messaging__welcome {display:none}

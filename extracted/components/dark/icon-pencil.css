@@ -1,0 +1,6 @@
+.filter_items__edit__btn .icon-pencil {
+  background:var(--icon-pencil);
+}
+.amoforms__field__control .amoforms__field__action__edit .icon-pencil {
+  background:var(--icon-pencil);
+}

@@ -1,0 +1,12 @@
+html.no-touch .billing__form__header__bill_type_switcher .control-toggler .control-toggler__item:not(.control-toggler__item-selected):not(.has_overflow):hover:before {
+  background:rgba(18,18,18,0.3);
+}
+html.no-touch .billing__form__top__row .control-toggler .control-toggler__item.has_overflow:hover:before {
+  background:var(--palette-background-primary);
+}
+html.no-touch .billing__form__top__row .control-toggler .control-toggler__item.has_overflow:active {
+  box-shadow:none;
+}
+html.no-touch .billing__form__top__row .control-toggler .control-toggler__item:hover:before {
+  background:var(--palette-background-default);
+}

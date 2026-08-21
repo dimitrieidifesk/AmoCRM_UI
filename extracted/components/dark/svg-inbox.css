@@ -1,0 +1,21 @@
+.feed-note-wrapper-ai_result .feed-note .feed-note__joined-attach-item__error .svg-inbox--error-dims,.feed-note-wrapper-bill_paid .feed-note .feed-note__joined-attach-item__error .svg-inbox--error-dims,.feed-note-wrapper-geolocation .feed-note .feed-note__joined-attach-item__error .svg-inbox--error-dims,.feed-note-wrapper-note .feed-note .feed-note__joined-attach-item__error .svg-inbox--error-dims,.feed-note-wrapper-payed_1c .feed-note .feed-note__joined-attach-item__error .svg-inbox--error-dims,.feed-note-wrapper-payed_quickbooks .feed-note .feed-note__joined-attach-item__error .svg-inbox--error-dims {
+  fill:#f37575;
+}
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note .feed-note__delivery-status .svg-inbox--checkmark-dims,.feed-note-wrapper.feed-note-wrapper-amojo .feed-note .feed-note__delivery-status .svg-inbox--checkmark-single-dims,.feed-note-wrapper.feed-note-wrapper-mention .feed-note .feed-note__delivery-status .svg-inbox--checkmark-dims,.feed-note-wrapper.feed-note-wrapper-mention .feed-note .feed-note__delivery-status .svg-inbox--checkmark-single-dims {
+  fill:#b2daec;
+}
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note .feed-note__delivery-status .svg-inbox--checkmark-dims__internal,.feed-note-wrapper.feed-note-wrapper-amojo .feed-note .feed-note__delivery-status .svg-inbox--checkmark-single-dims__internal,.feed-note-wrapper.feed-note-wrapper-mention .feed-note .feed-note__delivery-status .svg-inbox--checkmark-dims__internal,.feed-note-wrapper.feed-note-wrapper-mention .feed-note .feed-note__delivery-status .svg-inbox--checkmark-single-dims__internal {
+  fill:#cfc6b2;
+}
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note .feed-note__delivery-status.feed-note__checkmark_send .svg-inbox--checkmark-dims,.feed-note-wrapper.feed-note-wrapper-mention .feed-note .feed-note__delivery-status.feed-note__checkmark_send .svg-inbox--checkmark-dims {
+  fill:#cce6f2;
+}
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note .feed-note__delivery-status.feed-note__checkmark_read .svg-inbox--checkmark-dims,.feed-note-wrapper.feed-note-wrapper-mention .feed-note .feed-note__delivery-status.feed-note__checkmark_read .svg-inbox--checkmark-dims {
+  fill:#f2f9fc;
+}
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note .feed-note__delivery-status.feed-note__checkmark_read .svg-inbox--checkmark-dims__internal,.feed-note-wrapper.feed-note-wrapper-mention .feed-note .feed-note__delivery-status.feed-note__checkmark_read .svg-inbox--checkmark-dims__internal {
+  fill:#54a0d7;
+}
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note .feed-note__delivery-status .svg-inbox--error-dims,.feed-note-wrapper.feed-note-wrapper-mention .feed-note .feed-note__delivery-status .svg-inbox--error-dims {
+  fill:#fff;
+}

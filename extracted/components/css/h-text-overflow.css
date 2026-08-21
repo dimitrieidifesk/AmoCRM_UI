@@ -1,0 +1,8 @@
+/* css/67501.css */
+.h-text-overflow {text-overflow:ellipsis}
+
+/* css/67501.css */
+.clip-text-overflow,.h-text-overflow {box-sizing:border-box;display:inline-block;max-width:100%;overflow:hidden;white-space:nowrap}
+
+/* css/67501.css */
+.widget-card .h-text-overflow {display:block}

@@ -1,0 +1,8 @@
+/* css/67501.css */
+.list-top-search-options-showed:not(.list-top-search-no-filter) {padding-left:20px}
+
+/* css/67501.css */
+.list-top-search-options-showed:not(.list-top-search-no-filter) .list-top-search__icon {display:none}
+
+/* css/67501.css */
+.list-top-search-no-filter.list-top-search-options-showed .list-top-search__icon {opacity:1;fill:#2276c5}

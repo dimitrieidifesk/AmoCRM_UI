@@ -1,0 +1,56 @@
+/* css/67501.css */
+.groups_pipeline,.list-user_rights #pipeline_holder {margin-bottom:-12px!important}
+
+/* css/67501.css */
+body:has(.left-menu--v2) .list-user_rights .list-top-search,body:has(.left-menu--v2) .list-widget .list-top-search {border:none;border-right:1px solid var(--palette-border-primary)}
+
+/* css/67501.css */
+.content__analytics .list__body-right__top,.content__communications .list__body-right__top,.content__settings .list__body-right__top,.list-authlog .list__body-right__top,.list-templates .list__body-right__top,.list-user_rights .list__body-right__top,.list-widget .list__body-right__top {padding:13px 0}
+
+/* css/67501.css */
+.list-templates.aside-toggleable .list__body-right__top,.list-user_rights.aside-toggleable .list__body-right__top {margin-left:265px}
+
+/* css/67501.css */
+@media (max-width:1279px) {
+  .aside-toggleable .list-widget .list__body-right__top,.aside-toggleable.list-user_rights .list__body-right__top {margin-left:0;padding-left:25px}
+}
+
+/* css/67501.css */
+@media (max-width:1279px) {
+  .aside-toggleable .list-widget .list-top-search,.aside-toggleable.list-user_rights .list-top-search {margin-left:24px}
+}
+
+/* css/67501.css */
+@media (max-width:1279px) {
+  .aside-toggleable .list-widget .content__top__sidebar__toggler,.aside-toggleable.list-user_rights .content__top__sidebar__toggler {margin-right:0!important}
+}
+
+/* css/67501.css */
+@media (max-width:calc(1279px + 320px)) {
+  :global(#page.minimized) .aside-toggleable.list-user_rights .list__body-right__top {margin-left:0;padding-left:25px}
+}
+
+/* css/67501.css */
+@media (max-width:calc(1279px + 320px)) {
+  #page.minimized .aside-toggleable .list-widget .list__body-right__top,#page.minimized .aside-toggleable.list-user_rights .list__body-right__top {margin-left:0;padding-left:25px}
+}
+
+/* css/67501.css */
+@media (max-width:calc(1279px + 320px)) {
+  :global(#page.minimized) .aside-toggleable.list-user_rights .list-top-search {margin-left:24px}
+}
+
+/* css/67501.css */
+@media (max-width:calc(1279px + 320px)) {
+  #page.minimized .aside-toggleable .list-widget .list-top-search,#page.minimized .aside-toggleable.list-user_rights .list-top-search {margin-left:24px}
+}
+
+/* css/67501.css */
+@media (max-width:calc(1279px + 320px)) {
+  :global(#page.minimized) .aside-toggleable.list-user_rights .content__top__sidebar__toggler {margin-right:0!important}
+}
+
+/* css/67501.css */
+@media (max-width:calc(1279px + 320px)) {
+  #page.minimized .aside-toggleable .list-widget .content__top__sidebar__toggler,#page.minimized .aside-toggleable.list-user_rights .content__top__sidebar__toggler {margin-right:0!important}
+}

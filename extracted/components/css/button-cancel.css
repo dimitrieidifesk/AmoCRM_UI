@@ -1,0 +1,95 @@
+/* css/67501.css */
+.button-input.button-cancel:active {background:none!important;border:none!important}
+
+/* css/67501.css */
+.button-input.button-cancel,.button-input.button-cancel:hover {background:none!important;border:none!important}
+
+/* css/67501.css */
+.button-input.button-cancel.button-input:active span {position:relative}
+
+/* css/67501.css */
+.button-input.button-cancel {background:none;color:var(--palette-text-secondary-light);cursor:pointer;display:inline-block;font-size:14px;font-weight:700;line-height:14px;outline:none;padding:8px;text-align:center;vertical-align:middle;white-space:nowrap}
+
+/* css/67501.css */
+.button-cancel.js-filter__params_manage__clear {display:none;margin:0 0 0 7px!important}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-tour__step__sidebar__back .button-cancel {padding-left:0;padding-right:0}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-tour-step-pipeline .footer__pipeline,.welcome-tour-step-pipeline .pipeline_leads__quick_add_form__field .button-cancel,.welcome-tour-step-statuses .welcome-tour__step__content__modal .button-cancel {display:none!important}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.note-edit__actions .button-cancel {margin-left:7px;padding:6px 8px}
+
+/* css/chunks/23916.250c0660393cef2c.css */
+.broadcasting-wizard__actions .button-cancel {margin-left:auto}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper.expanded .buttons .modal-body__actions .button-input.button-cancel {padding:8px 16px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget_settings_block__controls.widget_settings_block__controls_top .button-input.button-cancel {padding-left:8px;padding-right:8px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__command-plate-uninstall .button-cancel {padding-right:0}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__popular-chat-facebook .button-cancel,.widget-settings__popular-chat-instagram_business .button-cancel,.widget-settings__popular-chat-vk .button-cancel {display:none}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__popular-chat-google .button-cancel {display:none}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__modal_old .widget_settings_block__controls.widget_settings_block__controls_top .button-input.button-cancel {padding-left:8px;padding-right:8px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.modal-amoforms .card-top-name .card-top-name__right__more .button-cancel.button-input {background:none;border:none;padding-bottom:0;padding-top:2px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__button_cancel.button-cancel {border-color:transparent;font-size:13px;margin-left:7px;text-transform:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__button-block.js-highlighting .button-cancel,.inbox-messaging-card-header .card-fields__button-block.js-highlighting .button-cancel,.segments-page-item__fields .card-fields__button-block.js-highlighting .button-cancel {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-task__result-wrapper__result-editor__buttons .button-cancel {margin-bottom:2px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.modal-doubles-merge .modal-body_doubles-merge .modal-body__actions .button-cancel {padding-right:15px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.change-status-error-modal .button-cancel {display:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-theme__amo_analytics .conversion-chart__unsorted-info,.dashboard-theme__amo_analytics .dashboard-settings .button-input.button-cancel,.dashboard-theme__amo_analytics .theme__text,.dashboard-theme__amo_analytics .themes__title {color:#36455a;text-shadow:none}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__cancel-button.button-input.button-cancel {display:none}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.file_error_modal .button-cancel {display:none}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail-action__top-controls .button-cancel {height:36px}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.list-mail .digital-pipeline__cancel-button.button-input.button-cancel {display:unset}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add_hide-gear .button-cancel,.pipeline-item__quick-add_hide-gear .linked-form__quick-add-setup {display:none}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.modal-unsorted-fail .button-cancel {display:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.goals_settings__footer_buttons .js-settings-cancel.button-cancel {display:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#cf_form_wrapper .button-input.button-cancel,#settings_form .button-input.button-cancel,#statuses_form_wrapper .button-input.button-cancel {padding-left:10px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#statuses_form_wrapper .button-input.button-cancel:not(:last-child) {padding-right:10px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.view-integration-modal .button-cancel .svg-icon {margin-bottom:-1px;margin-right:10px;transform:scaleX(1.1) scaleY(1.15)}

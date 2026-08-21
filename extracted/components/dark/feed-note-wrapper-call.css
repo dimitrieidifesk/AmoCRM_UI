@@ -1,0 +1,20 @@
+.feed-note-wrapper-call_in_out .feed-note {
+  background:var(--palette-background-primary);
+}
+.feed-note-wrapper-call_in_out .feed-note__icon-inner {
+  border-color:var(--feed-external-icon);
+  fill:var(--feed-external-icon);
+}
+.feed-note-wrapper-call_in_out .feed-note__call-play {
+  border:1px solid #4c8bf7;
+}
+.feed-note-wrapper-call_in_out .feed-note__call-play_disabled {
+  border:1px solid #d6d6d6;
+  color:#d6d6d6;
+}
+.feed-note-wrapper-call_in_out .feed-note__call-download_disabled {
+  color:#d6d6d6;
+}
+.feed-note-wrapper-call_in_out .feed-note__call-player-icon_play {
+  border-color:transparent transparent transparent #4c8bf7;
+}

@@ -1,0 +1,1525 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Поля карточки amoCRM</title>
+<link rel="stylesheet" href="fields.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .fx-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .fx-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .fx-bar a { color:#9ec5ff; }
+  .fx-stage { display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start; padding:20px;
+    background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); min-height:70vh; }
+  .fx-panel { width:420px; flex:none; margin-left:56px; }
+  .fx-doc { font:13px/1.6 -apple-system,Segoe UI,Roboto,sans-serif; flex:1 1 380px; min-width:0; max-width:640px;
+    color:var(--palette-text-primary,#363b44); }
+  .fx-doc table { border-collapse:collapse; width:100%; }
+  .fx-doc td { border-top:1px solid var(--palette-border-primary,#e8eaeb); padding:6px 8px; vertical-align:top; }
+  .fx-doc code { font-family:ui-monospace,Consolas,monospace; font-size:11px; }
+  /* подпись типа рядом с каждым полем — своя, к разметке amoCRM отношения не имеет */
+  [data-fx-type] { position:relative; }
+  [data-fx-type]::after { content:attr(data-fx-title); position:absolute; right:100%; top:6px; margin-right:8px;
+    font:10px/1 ui-monospace,Consolas,monospace; color:#8b9199; white-space:nowrap; }
+  .fx-saved { animation:fx-flash 1s ease-out; }
+  @keyframes fx-flash { from { background:rgba(76,139,247,.25); } to { background:transparent; } }
+</style></head>
+<body class="">
+<div class="fx-bar">
+  <b>Поля карточки amoCRM</b>
+  <span>типов: 14</span>
+  <button id="fx-theme">тёмная тема</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="fx-stage">
+  <div class="fx-panel"><svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol viewBox="0 0 8 12" id="common--arrow-left" xmlns="http://www.w3.org/2000/svg"><path d="M1.545 4.606L6.5-.012l1.488 1.387-4.954 4.619 4.954 4.619L6.499 12 1.545 7.382l-.07.065-1.488-1.388.07-.065-.07-.065 1.488-1.388.07.065z" fill="currentColor" fill-rule="evenodd"></path></symbol><symbol viewBox="0 0 12 11" id="common--print" xmlns="http://www.w3.org/2000/svg"><defs><style>.aijcls-1{fill:currentColor;fill-rule:evenodd}</style></defs><path id="aijPrint-S" class="aijcls-1" d="M2138 482v2h-6v-2h-3v-7h3v-2h6v2h3v7h-3zm-1-8h-4v1h4v-1zm3 2h-10v5h3v2h4v-2h3v-5zm-8 3h6v1h-6v-1z" transform="translate(-2129 -473)"></path></symbol><symbol viewBox="0 0 15 14" id="common--tag" xmlns="http://www.w3.org/2000/svg"><defs><style>.ajvcls-1{fill:currentColor;fill-rule:evenodd}</style></defs><path class="ajvcls-1" d="M14.313 3.591h-2.787l.491-2.776A.665.665 0 0011.344 0a1.016 1.016 0 00-.962.815L9.89 3.591H6.315L6.807.815A.666.666 0 006.133 0a1.017 1.017 0 00-.962.815l-.492 2.776H1.892a1.018 1.018 0 00-.962.815.665.665 0 00.674.814h2.787L3.76 8.78H.973a1.018 1.018 0 00-.962.815.666.666 0 00.674.815h2.787l-.491 2.775a.665.665 0 00.673.815 1.016 1.016 0 00.962-.815l.492-2.776h3.575l-.492 2.776a.666.666 0 00.674.815 1.016 1.016 0 00.962-.815l.492-2.776h2.787a1.017 1.017 0 00.962-.815.666.666 0 00-.674-.815h-2.787l.63-3.56h2.788a1.018 1.018 0 00.962-.815.666.666 0 00-.674-.813zm-5.342 5.19H5.4l.631-3.56H9.6z"></path></symbol><symbol viewBox="0 0 15 15" id="common--export-excel" xmlns="http://www.w3.org/2000/svg"><g fill-rule="nonzero" fill="currentColor"><path d="M.012 1.574v11.85l8.576 1.549V.025L.012 1.574zm4.928 8.42l-.72-1.92-.706 1.82h-.983l1.15-2.54-1.067-2.488h1.011l.65 1.72.776-1.863.97-.05-1.212 2.66 1.26 2.747-1.129-.086zM14.672 1.56H8.878v.866h2.181v1.56H8.878v.47h2.181v1.56H8.878v.47h2.181v1.56H8.878v.47h2.181v1.56H8.878v.48h2.181v1.56H8.878v1.002h5.794c.164 0 .298-.14.298-.313V1.872a.306.306 0 00-.298-.312zm-.706 10.556h-2.458v-1.56h2.458v1.56zm0-2.04h-2.458v-1.56h2.458v1.56zm0-2.03h-2.458v-1.56h2.458v1.56zm0-2.03h-2.458v-1.56h2.458v1.56zm0-2.03h-2.458v-1.56h2.458v1.56z"></path></g></symbol><symbol fill="currentColor" viewBox="0 0 13 3" id="controls--button-more" xmlns="http://www.w3.org/2000/svg"><defs><style>.aldcls-1{fill-rule:evenodd}</style></defs><path id="aldmore" class="aldcls-1" d="M2134 268.5a1.5 1.5 0 11-1.5 1.5 1.5 1.5 0 011.5-1.5zm5 0a1.5 1.5 0 11-1.5 1.5 1.5 1.5 0 011.5-1.5zm5 0a1.5 1.5 0 11-1.5 1.5 1.5 1.5 0 011.5-1.5z" transform="translate(-2132.5 -268.5)"></path></symbol><symbol viewBox="0 0 15 15" id="common--settings" xmlns="http://www.w3.org/2000/svg"><defs><style>.aiwcls-1{fill-rule:evenodd}</style></defs><path fill="currentColor" id="aiwSettings" class="aiwcls-1" d="M2250 271v-1h2v1h-2zm-5.5 5a5.5 5.5 0 115.5-5.5 5.5 5.5 0 01-5.5 5.5zm0-10a4.5 4.5 0 104.5 4.5 4.5 4.5 0 00-4.5-4.5zm0 7a2.5 2.5 0 112.5-2.5 2.5 2.5 0 01-2.5 2.5zm0-4a1.5 1.5 0 101.5 1.5 1.5 1.5 0 00-1.5-1.5zm.5 9h-1v-2h1v2zm-8-7v-1h2v1h-2zm7-8h1v2h-1v-2zm5.01 4.317l1.74-1 .5.866-1.74 1zm-2.19-1.83l1-1.732.86.5-1 1.732zm-6.5-1.232l.86-.5 1 1.732-.86.5zm-2.57 2.928l.5-.866 1.74 1-.5.866zm2.24 6.5l-1.74 1-.5-.866 1.74-1zm2.19 1.83l-1 1.732-.86-.5 1-1.732zm6.5 1.232l-.86.5-1-1.732.86-.5zm2.57-2.928l-.5.866-1.74-1 .5-.866z" transform="translate(-2237 -263)"></path></symbol><symbol viewBox="-1 -1 13 13" id="card-calendar" xmlns="http://www.w3.org/2000/svg"><path class="abocls-1" d="M9 7H8V6h1v1zM7 9H6V8h1v1zM6 6h1v1H6V6zM5 9H4V8h1v1zM4 6h1v1H4V6zM3 9H2V8h1v1zM2 6h1v1H2V6zm7 5H2a2 2 0 01-2-2V5h1v5h9V5h1V4h-1V2H9v1H8V2H3v1H2V2H1v2H0V3a2 2 0 012-2V0h1v1h5V0h1v1a2 2 0 012 2v6a2 2 0 01-2 2z"></path></symbol><symbol viewBox="0 0 23 27" id="common--copy" xmlns="http://www.w3.org/2000/svg"><defs><style>.afkcls-1{fill-rule:evenodd;fill:currentColor}</style></defs><path d="M16.95 0H2.42A2.441 2.441 0 000 2.45v17.19h2.42V2.45h14.53V0zm3.63 4.91H7.26a2.441 2.441 0 00-2.42 2.45v17.19a2.45 2.45 0 002.42 2.46h13.32A2.45 2.45 0 0023 24.55V7.36a2.441 2.441 0 00-2.42-2.45zm0 19.64H7.26V7.36h13.32v17.19z" class="afkcls-1"></path></symbol><symbol fill="none" viewBox="0 0 18 15" id="common--in-new-window" xmlns="http://www.w3.org/2000/svg"><path stroke="currentColor" d="M0 .5h16M.5 0v13M5.35 5.8H15"></path><path stroke="currentColor" stroke-width="2" d="M2 3h16M3 2v13M3 14h15M17 3v12"></path></symbol><symbol viewBox="0 0 18 18" id="common--edit-pencil" xmlns="http://www.w3.org/2000/svg"><path d="M0 14.2V18h3.8l11-11.1L11 3.1 0 14.2zM17.7 4c.4-.4.4-1 0-1.4L15.4.3c-.4-.4-1-.4-1.4 0l-1.8 1.8L16 5.9 17.7 4z" fill="currentColor" fill-rule="evenodd"></path></symbol></svg><div class="js-card-fields card-holder__fields " id="card_fields" style="width: 30.0000%">
+  <div class="card-holder__container custom-scroll">
+    <div class="card-fields__fields-block">
+              <div class="js-back-button card-fields__top-back">
+          <svg class="svg-icon svg-common--arrow-left-dims">
+            <use xlink:href="#common--arrow-left"></use>
+          </svg>
+        </div>
+      
+        
+<form action="/ajax/leads/detail/" autocomplete="off" enctype="multipart/form-data" id="edit_card" class="card-entity-form " method="post">
+  
+  
+  
+  
+    
+  <div class="card-entity-form__fields ">
+      
+  
+  
+<div class="card-entity-form__top">
+    <div class="card-entity-form__top-cover"></div>
+
+<div class="card-fields__top-name-block">
+  <div class="card-fields__top-name" id="card_name_holder">
+    <div class="card-fields__top-name-wrapper">
+      <div class="card-fields__top-name-input-wrapper js-card-name ">
+                
+                                    
+                          
+        
+        
+                  <textarea id="person_n" class="text-input text-input-textarea card-fields__top-name-input js-textarea-autosize" tabindex="" name="lead[NAME]" placeholder="Сделка #23925527" style="overflow: hidden; overflow-wrap: break-word; height: 31px;"></textarea>
+<div class="js-text-input-textarea-value" style="display: none;"></div>
+              </div>
+
+              <div class="card-fields__top-name-more">
+            <div class="button-input-wrapper button-input-more">
+    <button type="button" class="button-input  button-input-with-menu  " tabindex="-1">
+              <span class="button-input-inner  button-input-more-inner">          <span class="icon icon-inline icon-dots-card icon-dots button-input-more-icon"></span>
+          
+          
+          
+                  </span>          </button>
+
+	    <ul class="button-input__context-menu ">
+      <li class="button-input__context-menu__item  element__save-and-create " id="save_and_create_contacts_link" style="display: none;">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+  <span class="button-input__context-menu__item__icon-container">
+          <span class="button-input__context-menu__item__icon icon icon-inline icon-save-and-create "></span>
+    
+    
+    
+      </span>
+
+
+<span class="button-input__context-menu__item__text ">
+      Сохранить и создать
+  </span>
+                  </div>
+          </li>
+      <li class="button-input__context-menu__item  element__ " id="card_print">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+  <span class="button-input__context-menu__item__icon-container">
+    
+    
+              
+          <svg class="button-input__context-menu__item__icon svg-icon svg-common--print-dims ">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--print"></use>
+      </svg>
+      </span>
+
+
+<span class="button-input__context-menu__item__text ">
+      Печать
+  </span>
+                  </div>
+          </li>
+      <li class="button-input__context-menu__item  element__ " id="tags-lib-manage">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+  <span class="button-input__context-menu__item__icon-container">
+    
+    
+              
+          <svg class="button-input__context-menu__item__icon svg-icon svg-common--tag-dims ">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--tag"></use>
+      </svg>
+      </span>
+
+
+<span class="button-input__context-menu__item__text ">
+      Управление тегами
+  </span>
+                  </div>
+          </li>
+      <li class="button-input__context-menu__item  element__ " id="export-excel">
+              <a href="/ajax/leads/export/?filter[ID][]=23925527&amp;export_type=excel" class=" button-input__context-menu__item__link button-input__context-menu__item__inner" target="_blank">
+          
+  <span class="button-input__context-menu__item__icon-container">
+    
+    
+              
+          <svg class="button-input__context-menu__item__icon svg-icon svg-common--export-excel-dims ">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--export-excel"></use>
+      </svg>
+      </span>
+
+
+<span class="button-input__context-menu__item__text ">
+      Экспорт в Excel
+  </span>
+        </a>
+          </li>
+      <li class="button-input__context-menu__item  element__delete-trash " id="card_delete" data-action="/private/deals/delete.php?ID=23925527&amp;type=2" data-params="ACTION=DELETE&amp;ID=" 23925527"="">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+  <span class="button-input__context-menu__item__icon-container">
+          <span class="button-input__context-menu__item__icon icon icon-inline icon-delete-trash "></span>
+    
+    
+    
+      </span>
+
+
+<span class="button-input__context-menu__item__text ">
+      Удалить сделку
+  </span>
+                  </div>
+          </li>
+  </ul>
+	</div>
+        </div>
+          </div>
+
+                  <div class="card-fields__tags-scoring-container">
+                      <div id="add_tags" class="card-fields__top-name-add-tags-label doubles_button">
+
+              
+
+<div class="multisuggest  js-multisuggest js-can-add " data-multisuggest-id="7698" data-new-item-msg="">
+  <ul class="multisuggest__list js-multisuggest-list" data-rest="3">
+    
+          
+  
+  
+
+          
+
+
+
+  
+  
+  <li class=" multisuggest__list-item js-multisuggest-item" data-id="103674">
+    
+          <span class="tag" title="ЧМ">ЧМ</span>
+      </li>
+          
+
+
+
+  
+  
+  <li class=" multisuggest__list-item js-multisuggest-item" data-id="106464">
+          <input type="text" class="js-focuser js-form-changes-skip" readonly="readonly" onkeydown="([13,8].indexOf(event.which)+1)&amp;&amp;this.parentNode.click()" onclick="return false">
+    
+          <span class="tag" title="lid_zvonok">lid_zvonok</span>
+      </li>
+    
+      </ul>
+
+    </div>
+            </div>
+                  </div>
+            </div>
+</div>
+
+    <div class="linked-form__field linked-form__field_status linked-form__field_status-lead" data-fx-type="status" data-fx-title="Этап сделки" data-fx-note="Скрытый input плюс отдельный виджет выбора этапа в шапке.">
+    <div class="linked-form__field__value js-cf-readonly">
+      <div class="pipeline-select-view card-cf-lead-status-select prevent-opening-to-top">
+        
+  
+        
+  
+  
+  
+
+                                        
+
+<div class="pipeline-select-wrapper pipeline-select-wrapper_plain folded  js-control-pipeline-select card-cf-lead-status-select prevent-opening-to-top form-top-card-pipeline-select" id="lead_status_input">
+  
+  <div class="pipeline-select-wrapper__inner pipeline-select-wrapper__inner_plain card-cf-lead-status-select__inner form-top-card-pipeline-select__inner  custom-scroll">
+    <div class="pipeline-select-wrapper__inner__holder">
+      <div class="pipeline-select-wrapper__inner__container">
+        
+                  <input class="pipeline-select__pipeline-selected" type="hidden" name="lead[PIPELINE_ID]" value="8702138">
+        
+                                                          
+          <input class="pipeline-select__pipeline-input js-form-changes-skip js-filter-clear-skip" type="radio" name="lead[PIPELINE_ID]" id="pipeline_8702138_1668994106" value="8702138" checked="checked" data-is-custom="n">
+          <div class="pipeline-select pipeline-select__button-create-new-field">
+            <label class="pipeline-select__caption" title="Воронка" for="pipeline_8702138_1668994106">
+              
+              <span class="pipeline-select__caption__inner">
+                <span class="pipeline-select__caption-text" data-folded-title="Воронка" title="Воронка"></span>
+              </span>
+            </label>
+
+                          <ul class="pipeline-select__dropdown">
+                
+                                                                        
+<li class="pipeline-select__dropdown__item" style="background-color: #99ccff;" for="pipeline_8702138_70493810_620707289">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8702138_70493810_620707289" value="70493810">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8702138_70493810_620707289">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Новая заявка</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ffce5a;" for="pipeline_8702138_70493814_2100575643">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8702138_70493814_2100575643" value="70493814">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8702138_70493814_2100575643">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">назначили время и мастера</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item pipeline-select__dropdown__item_selected" style="background-color: #87f2c0;" for="pipeline_8702138_70493818_216179899">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8702138_70493818_216179899" value="70493818" checked="checked">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8702138_70493818_216179899">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">заявка выполнена</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ff8f92;" for="pipeline_8702138_71214726_1857871148">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8702138_71214726_1857871148" value="71214726">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8702138_71214726_1857871148">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">не выполнено</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ccc8f9;" for="pipeline_8702138_71214738_255587378">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8702138_71214738_255587378" value="71214738">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8702138_71214738_255587378">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">связаться с клиентом</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #99ccff;" for="pipeline_8702138_80932006_919888161">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8702138_80932006_919888161" value="80932006">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8702138_80932006_919888161">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">кц</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #CCFF66;" for="pipeline_8702138_142_941683132">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8702138_142_941683132" value="142">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8702138_142_941683132">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Клиент оплатил</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #D5D8DB;" for="pipeline_8702138_143_454403336">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8702138_143_454403336" value="143">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8702138_143_454403336">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Закрыто и не реализовано</span>
+    </span>
+  </label>
+  </li>
+                                                </ul>
+                      </div>
+                                                          
+          <input class="pipeline-select__pipeline-input js-form-changes-skip js-filter-clear-skip" type="radio" name="lead[PIPELINE_ID]" id="pipeline_8834862_1813667707" value="8834862" data-is-custom="n">
+          <div class="pipeline-select pipeline-select__button-create-new-field">
+            <label class="pipeline-select__caption" title="Франчачи" for="pipeline_8834862_1813667707">
+              
+              <span class="pipeline-select__caption__inner">
+                <span class="pipeline-select__caption-text" data-folded-title="Франчачи" title="Франчачи"></span>
+              </span>
+            </label>
+
+                          <ul class="pipeline-select__dropdown">
+                
+                                                                        
+<li class="pipeline-select__dropdown__item" style="background-color: #99ccff;" for="pipeline_8834862_71396606_25013030">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834862_71396606_25013030" value="71396606">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834862_71396606_25013030">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Первичный контакт</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ffff99;" for="pipeline_8834862_71396610_758555384">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834862_71396610_758555384" value="71396610">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834862_71396610_758555384">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Переговоры</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ffcc66;" for="pipeline_8834862_71396614_1001292778">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834862_71396614_1001292778" value="71396614">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834862_71396614_1001292778">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Принимают решение</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #CCFF66;" for="pipeline_8834862_142_722295561">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834862_142_722295561" value="142">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834862_142_722295561">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Успешно реализовано</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #D5D8DB;" for="pipeline_8834862_143_2092297507">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834862_143_2092297507" value="143">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834862_143_2092297507">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Закрыто и не реализовано</span>
+    </span>
+  </label>
+  </li>
+                                                </ul>
+                      </div>
+                                                          
+          <input class="pipeline-select__pipeline-input js-form-changes-skip js-filter-clear-skip" type="radio" name="lead[PIPELINE_ID]" id="pipeline_8834866_1947533531" value="8834866" data-is-custom="n">
+          <div class="pipeline-select pipeline-select__button-create-new-field">
+            <label class="pipeline-select__caption" title="ЮРЛИЦА" for="pipeline_8834866_1947533531">
+              
+              <span class="pipeline-select__caption__inner">
+                <span class="pipeline-select__caption-text" data-folded-title="ЮРЛИЦА" title="ЮРЛИЦА"></span>
+              </span>
+            </label>
+
+                          <ul class="pipeline-select__dropdown">
+                
+                                                                        
+<li class="pipeline-select__dropdown__item" style="background-color: #99ccff;" for="pipeline_8834866_71396622_247019214">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834866_71396622_247019214" value="71396622">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834866_71396622_247019214">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Первичный контакт</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ffff99;" for="pipeline_8834866_71396626_493694187">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834866_71396626_493694187" value="71396626">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834866_71396626_493694187">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Переговоры</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ffcc66;" for="pipeline_8834866_71396630_15957713">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834866_71396630_15957713" value="71396630">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834866_71396630_15957713">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Принимают решение</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #CCFF66;" for="pipeline_8834866_142_291139962">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834866_142_291139962" value="142">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834866_142_291139962">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Успешно реализовано</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #D5D8DB;" for="pipeline_8834866_143_2025969305">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_8834866_143_2025969305" value="143">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_8834866_143_2025969305">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Закрыто и не реализовано</span>
+    </span>
+  </label>
+  </li>
+                                                </ul>
+                      </div>
+                                                          
+          <input class="pipeline-select__pipeline-input js-form-changes-skip js-filter-clear-skip" type="radio" name="lead[PIPELINE_ID]" id="pipeline_9934510_1785100466" value="9934510" data-is-custom="n">
+          <div class="pipeline-select pipeline-select__button-create-new-field">
+            <label class="pipeline-select__caption" title="Рекрутинг мастера" for="pipeline_9934510_1785100466">
+              
+              <span class="pipeline-select__caption__inner">
+                <span class="pipeline-select__caption-text" data-folded-title="Рекрутинг мастера" title="Рекрутинг мастера"></span>
+              </span>
+            </label>
+
+                          <ul class="pipeline-select__dropdown">
+                
+                                                                        
+<li class="pipeline-select__dropdown__item" style="background-color: #99ccff;" for="pipeline_9934510_79467130_315934175">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934510_79467130_315934175" value="79467130">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934510_79467130_315934175">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Новый отклик</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ffff99;" for="pipeline_9934510_78909406_1365288891">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934510_78909406_1365288891" value="78909406">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934510_78909406_1365288891">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Прошел опрос</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ffcc66;" for="pipeline_9934510_78909410_786770668">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934510_78909410_786770668" value="78909410">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934510_78909410_786770668">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Принят</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #CCFF66;" for="pipeline_9934510_142_844831276">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934510_142_844831276" value="142">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934510_142_844831276">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">ОТКАЗ</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #D5D8DB;" for="pipeline_9934510_143_1866097104">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934510_143_1866097104" value="143">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934510_143_1866097104">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Закрыто и не реализовано</span>
+    </span>
+  </label>
+  </li>
+                                                </ul>
+                      </div>
+                                                          
+          <input class="pipeline-select__pipeline-input js-form-changes-skip js-filter-clear-skip" type="radio" name="lead[PIPELINE_ID]" id="pipeline_9934514_435631715" value="9934514" data-is-custom="n">
+          <div class="pipeline-select pipeline-select__button-create-new-field">
+            <label class="pipeline-select__caption" title="Рекрутинг операторы" for="pipeline_9934514_435631715">
+              
+              <span class="pipeline-select__caption__inner">
+                <span class="pipeline-select__caption-text" data-folded-title="Рекрутинг операторы" title="Рекрутинг операторы"></span>
+              </span>
+            </label>
+
+                          <ul class="pipeline-select__dropdown">
+                
+                                                                        
+<li class="pipeline-select__dropdown__item" style="background-color: #99ccff;" for="pipeline_9934514_78909418_725287336">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934514_78909418_725287336" value="78909418">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934514_78909418_725287336">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Новый отклик</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ffff99;" for="pipeline_9934514_78909422_1797186997">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934514_78909422_1797186997" value="78909422">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934514_78909422_1797186997">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">прошел опрос</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #ffcc66;" for="pipeline_9934514_78909426_680003896">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934514_78909426_680003896" value="78909426">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934514_78909426_680003896">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">принят</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #CCFF66;" for="pipeline_9934514_142_1552154681">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934514_142_1552154681" value="142">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934514_142_1552154681">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Отказ</span>
+    </span>
+  </label>
+  </li>
+                                                                                          
+<li class="pipeline-select__dropdown__item" style="background-color: #D5D8DB;" for="pipeline_9934514_143_761618723">
+    <input class="pipeline-select__dropdown__item__input" type="radio" name="lead[STATUS]" id="pipeline_9934514_143_761618723" value="143">
+  <label class="pipeline-select__dropdown__item__label" for="pipeline_9934514_143_761618723">
+    <span class="pipeline-select__item-text-wrapper">
+      <span class="pipeline-select__item-text">Закрыто и не реализовано</span>
+    </span>
+  </label>
+  </li>
+                                                </ul>
+                      </div>
+              </div>
+    </div>
+  </div>
+</div>
+  
+      <div class="pipeline-select-view__inner" id="card_status_view_mode" data-pipeline-id="8702138" data-status-id="70493818">
+      
+
+  
+
+
+
+
+<div class="pipeline-select-view__pipeline">
+  Воронка
+</div>
+
+<div class="pipeline-select-view__status ">
+      
+    
+      
+  
+      <span>заявка выполнена</span>
+
+                  
+          <span class="pipeline-select-view__status-from">
+        &nbsp;(171 день)
+      </span>
+      </div>
+
+  <div class="pipeline-select-view__icon"></div>
+
+<div class="pipeline-select-view__colors">
+  
+                  
+            
+      <div class="pipeline-select-view__colors-block" data-status-id="70493810" style="background:#99ccff"></div>
+
+                      
+            
+      <div class="pipeline-select-view__colors-block" data-status-id="70493814" style="background:#ffce5a"></div>
+
+                      
+                          
+      <div class="pipeline-select-view__colors-block pipeline-select-view__colors-block_current" data-status-id="70493818" style="background:#87f2c0"></div>
+
+                                    
+            
+      <div class="pipeline-select-view__colors-block" data-status-id="71214726"></div>
+
+                      
+            
+      <div class="pipeline-select-view__colors-block" data-status-id="71214738"></div>
+
+                      
+            
+      <div class="pipeline-select-view__colors-block" data-status-id="80932006"></div>
+
+                      
+            
+      <div class="pipeline-select-view__colors-block" data-status-id="142"></div>
+
+            </div>
+    </div>
+  
+  </div>
+    </div>
+  </div>
+</div>
+
+<div class="card-tabs-wrapper">
+  <div class="card-tabs" id="card_tabs">
+        <div class="card-tabs-slider" style="width: 0px;"></div>
+    
+
+    <div class="card-tabs__dots js-linked-toggler"><div class="button-input-wrapper button-input-more"><button type="button" class="button-input  button-input-with-menu  " tabindex="-1"><span class="button-input-inner  button-input-more-inner"><svg class="svg-icon svg-controls--button-more-dims"><use xlink:href="#controls--button-more"></use></svg></span></button><ul class="button-input__context-menu "><li class="button-input__context-menu__item  element__ js-card-tab card-tabs__item_in-context" id="linked_context_settings"><div class="button-input__context-menu__item__inner"><span class="button-input__context-menu__item__icon-container"><svg class="button-input__context-menu__item__icon svg-icon svg-common--settings-dims "><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--settings"></use></svg></span><span class="button-input__context-menu__item__text h-text-overflow">Настроить</span></div></li></ul></div></div>
+      <div class="card-tabs__item js-card-tab selected card-tabs__item_preload" data-id="default"><span class="card-tabs__item-inner" title="Основное">Основное</span></div><div class="card-tabs__item js-card-tab" data-id="statistic"><span class="card-tabs__item-inner" title="Статистика" style="max-width: 103px;">Статистика</span></div><div class="card-tabs__item js-card-tab" data-id="files"><span class="card-tabs__item-inner" title="Файлы">Файлы</span></div></div>
+</div>
+
+  <div class="card-entity-form__main-fields js-card-main-fields"><div class="linked-form__field linked-form__field_reassign" data-fx-type="reassign" data-fx-title="Ответственный" data-fx-note="Подсказка по пользователям с аватаром."><div class="linked-form__field__label" title="Отв-ный"><label for="" class="card-cf-name-label__label"><span>Отв-ный</span></label></div><div class="linked-form__field__value"><div class="multisuggest users_select-select_one card-fields__fields-block__users-select js-multisuggest js-can-add " data-multisuggest-id="7436" id="lead_main_user-users_select_holder" data-new-item-msg=""><ul class="multisuggest__list js-multisuggest-list" data-rest="1"><li class="multisuggest__list-item js-multisuggest-item" data-title="Denis" data-group="" data-id="11594366"><input type="text" class="js-focuser" readonly="readonly" onkeydown="([13,8].indexOf(event.which)+1)&amp;&amp;this.parentNode.click()" onclick="return false"><span>Denis</span><input type="checkbox" checked="checked" class="hidden" name="lead[MAIN_USER]" id="cbx_drop_11594366" value="11594366"></li></ul></div></div></div><div class="linked-form__field linked-form__field_budget " data-id="budget" data-fx-type="budget" data-fx-title="Бюджет" data-fx-note="Число с разделителями разрядов и символом валюты справа."><div class="linked-form__field__label" title="Бюджет"><label for="" class="card-cf-name-label__label"><span>Бюджет</span></label></div><div class="linked-form__field__value card-budget linked-form__field-text "><div class="control-price card-budget__input control-price_autosized"><input name="" class="js-control-pretty-price js-form-changes-skip  text-input" id="lead_card_budget" type="text" value="" placeholder="0" maxlength="17" data-autosized="y" data-allow-zero="y" autocomplete="off" style="width: 13px;"><tester style="position: absolute; top: -9999px; left: -9999px; width: auto; font-size: 15px; font-family: &quot;PT Sans&quot;, Arial, sans-serif; font-weight: 400; font-style: normal; letter-spacing: 0px; text-transform: none; white-space: pre;">0</tester><span class="currency-symbol">
+    ₽
+  </span><input name="lead[PRICE]" class="js-control-raw-price  text-input" type="hidden" value="" placeholder="" autocomplete="off"></div></div></div></div>
+          
+  
+    
+          
+      <div class="linked-forms__group-wrapper linked-forms__group-wrapper_main js-cf-group-wrapper" data-id="default"><div class="linked-form__field linked-form__field-text   " data-id="832294" data-fx-type="text" data-fx-title="Текст" data-fx-note="Базовый тип: input.text-input внутри значения поля."><div class="linked-form__field__label" title="Source phone"><span>Source phone</span></div><div class="linked-form__field__value "><input name="CFV[832294]" class="linked-form__cf text-input" type="text" value="" placeholder="..." spellcheck="false" autocomplete="off"></div></div><div class="linked-form__field linked-form__field-date_time   " data-id="530419" data-fx-type="date_time" data-fx-title="Дата и время" data-fx-note="То же, плюс время в том же поле."><div class="linked-form__field__label" title="Дата и время выезда"><span>Дата и время выезда</span></div><div class="linked-form__field__value "><span class="date_field_wrapper js-control-date-time " data-kalendae-classname=""><input class="date_field linked-form__cf military date_field_with-time empty" type="text" maxlength="16" name="CFV[530419]" value="" placeholder=""><div class="date_field_wrapper--calendar"><svg class="svg-card-calendar-dims"><use xlink:href="#card-calendar"></use></svg></div></span></div></div><div class="linked-form__field linked-form__field-date   " data-id="851647" data-fx-type="date" data-fx-title="Дата" data-fx-note="Маскированный ввод + календарь по иконке."><div class="linked-form__field__label" title="Дата выезда"><span>Дата выезда</span></div><div class="linked-form__field__value "><span class="date_field_wrapper js-control-date " data-kalendae-classname=""><input class="date_field linked-form__cf empty" type="text" maxlength="10" name="CFV[851647]" value="" placeholder=""><div class="date_field_wrapper--calendar"><svg class="svg-card-calendar-dims"><use xlink:href="#card-calendar"></use></svg></div></span></div></div><div class="linked-form__field linked-form__field-select   " data-id="851649" data-fx-type="select" data-fx-title="Список" data-fx-note="Весь список лежит в DOM; открытие — класс control--select--list-opened."><div class="linked-form__field__label" title="Временной промежуток"><span>Временной промежуток</span></div><div class="linked-form__field__value "><div class="control--select linked-form__select "><ul class="custom-scroll control--select--list  "><li data-value="" data-color="" class="control--select--list--item control--select--list--item-selected control--select--list--item-default  " style=""><span class="control--select--list--item-inner" title="Выбрать">
+          Выбрать
+      </span></li><li data-value="1308705" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="08:00-12:00">
+          08:00-12:00
+      </span></li><li data-value="1308707" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="12:00-14:00">
+          12:00-14:00
+      </span></li><li data-value="1308709" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="14:00-18:00">
+          14:00-18:00
+      </span></li><li data-value="1308711" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="18:00-22:00">
+          18:00-22:00
+      </span></li><li data-value="1312881" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="22:00-23:59">
+          22:00-23:59
+      </span></li><li data-value="1319615" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="09:00-11:00">
+          09:00-11:00
+      </span></li><li data-value="1319617" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="15:00-17:00">
+          15:00-17:00
+      </span></li><li data-value="1319619" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="18:00-20:00">
+          18:00-20:00
+      </span></li></ul><button class="control--select--button    " tabindex="" type="button" data-value=""><span class="control--select--button-inner">
+              Выбрать
+          </span></button><input type="hidden" class="control--select--input " name="CFV[851649]" value="" data-prev-value=""></div></div></div><div class="linked-form__field linked-form__field-checkbox   " data-id="857903" data-fx-type="checkbox" data-fx-title="Флаг" data-fx-note="Нативный input[type=checkbox], вид рисует span.control-checkbox__helper."><div class="linked-form__field__label" title="Нет мастера"><span>Нет мастера</span></div><div class="linked-form__field__value "><label class="control-checkbox   "><div class="control-checkbox__body"><input type="checkbox" class="" name="CFV[857903]" value="857903" data-value="857903"><span class="control-checkbox__helper "></span></div></label></div></div><div class="linked-form__field linked-form__field-numeric   " data-id="829915" data-fx-type="numeric" data-fx-title="Число" data-fx-note="Тот же input, но с числовой валидацией."><div class="linked-form__field__label linked-form__field__label_disabled" title="тест"><span>тест</span></div><div class="linked-form__field__value linked-form__field__value_disabled linked-form__field__value_api"><input name="CFV[829915]" class="linked-form__cf js-control-allow-numeric-negative text-input control-price_autosized" type="numeric" value="" placeholder="..." disabled="disabled" readonly="readonly" data-allow-zero="y" autocomplete="off"></div></div></div>          
+      <div class="linked-forms__group-wrapper linked-forms__group-wrapper_main js-cf-group-wrapper" data-id="statistic" style><div class="linked-forms__statistic__tracking-data"><div class="linked-forms__statistic__tracking-data__title">Метки систем статистики:</div><div class="linked-forms__statistic__tracking-data__info"><div class="linked-forms__statistic__tracking-data__info__filled">Заполнено 0 из 19</div><div class="linked-forms__statistic__tracking-data__info__hide js-tracking-data-hide">Показать</div></div></div><div class="linked-form__field linked-form__field-tracking-data" data-id="530375" data-fx-type="tracking-data" data-fx-title="Данные аналитики" data-fx-note="Только чтение: utm-метки и источник."><div class="linked-form__field__label linked-form__field__label_disabled" title="utm_content"><span>utm_content</span></div><div class="linked-form__field__value linked-form__field__value_disabled linked-form__field__value_api"><input name="CFV[530375]" class="linked-form__cf text-input" type="text" value="" placeholder="..." disabled="disabled" readonly="readonly" spellcheck="false" autocomplete="off"></div></div></div>    
+      </div>
+</form>
+    </div>
+
+    <div class="card-fields__linked-block js-linked_elements_wrapper">
+        
+<div class="card-fields__linked-block-item card-fields__linked-block-item_companies-contacts js-linked_contacts_and_companies js-card-fields__linked-block" data-type_id="1">
+  <div class="company_contacts linked-forms-holder  no-items">
+  <ul id="contacts_list" class="company_contacts__list linked-forms">
+      </ul>
+</div>
+
+      <div class="linked-forms__item linked-forms__item_is-add " id="new_contact_form">
+    
+<form action="/private/ajax/contacts/add_person/?ACTION=ADD_PERSON&amp;template=twig&amp;from_lead=Y" autocomplete="off" enctype="multipart/form-data" id="new_contact" class="card-entity-form " data-entity="contacts" method="post">
+  <div class="contact_name_wrapper linked-entity__contact-name">
+  <input type="hidden" name="contact[MAIN_USER_ID]" value="11594366">
+  <input type="hidden" name="lead[ID]" value="23925527" class="main-entity-id">
+  <input type="hidden" name="lead[NAME]" value="">
+  <input type="hidden" name="ELEMENT_TYPE" value="1" class="element_type">
+
+  <div class="linked-form__field linked-form__field-name" data-fx-type="name" data-fx-title="Название" data-fx-note="Однострочный ввод, растёт по содержимому.">
+    <div class="linked-form__field-userpic">
+      <div class="linked-form__field-userpic_is-add">
+      </div>
+    </div>
+    <div class="linked-form__field__value-name" style="top: inherit">
+      
+            <div class="control-wrapper control--suggest linked-form__field__value-name-suggest " data-linked-type="contact" data-value-id="" data-type="" data-url="/private/ajax/search.php" data-params="type=contacts&amp;query_type=name&amp;q=#q#">
+  
+          
+  <ul class="control--suggest--list js-control--suggest--list custom-scroll ">
+      </ul>
+
+  
+    <div class="control-fullname control-fullname_input   js-control-fullname linked-form__field__value-name-suggest" data-rerender-name="contact[N]" data-rerender-input-class="js-suggest-contact-company linked-form__cf  control--suggest--input js-control--suggest--input-ajax" data-rerender-input-type="" data-rerender-placeholder="Добавить контакт" data-rerender-placeholder-color="" data-rerender-autosized="false">
+      <input type="text" class="text-input text-input-visible-placeholder control-fullname__single js-suggest-contact-company linked-form__cf  control--suggest--input js-control--suggest--input-ajax" value="" id="new_contact_n" name="contact[N]" placeholder="Добавить контакт" data-linked-type="contact" data-value-id="" data-type="" data-url="/private/ajax/search.php" data-params="type=contacts&amp;query_type=name&amp;q=#q#">
+  
+  <span class="control-fullname__placeholder" style="opacity: 1; font-weight: 700; font-size: 16px; font-family: &quot;PT Sans&quot;, Arial, sans-serif; line-height: normal; word-break: normal; letter-spacing: normal; padding: 0px; border-width: 1px 0px; border-style: solid none; border-color: transparent; box-sizing: border-box;"></span>
+</div>
+
+  
+  </div>
+    </div>
+  </div>
+</div>
+
+  
+        
+  
+    
+  <div class="linked-form__fields ">
+            
+  
+    
+          
+      <div class="linked-forms__group-wrapper "><div class="linked-form__multiple-container" data-id="530367"><div class="linked-form__field linked-form__field-pei" data-fx-type="pei" data-fx-title="Телефон / e-mail" data-fx-note="Значение плюс выбор подтипа (Раб., Личный, Другой) и кнопка добавить ещё."><div class="linked-form__field__label linked-form__field__label-multiple"><div class="control--select linked-form__select "><ul class="custom-scroll control--select--list  "><li data-value="297963" data-color="" class="control--select--list--item control--select--list--item-selected   " style=""><span class="control--select--list--item-inner" title="Раб. тел.">
+          Раб. тел.
+      </span></li><li data-value="297965" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="Раб.прямой">
+          Раб.прямой
+      </span></li><li data-value="297967" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="Мобильный">
+          Мобильный
+      </span></li><li data-value="297969" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="Факс">
+          Факс
+      </span></li><li data-value="297971" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="Домашний">
+          Домашний
+      </span></li><li data-value="297973" data-color="" class="control--select--list--item    " style=""><span class="control--select--list--item-inner" title="Другой">
+          Другой
+      </span></li></ul><button class="control--select--button    " tabindex="" type="button" data-value="297963"><span class="control--select--button-inner">
+              Раб. тел.
+          </span></button><input type="hidden" class="control--select--input " name="CFV[530367][RTnjVLQYHp][DESCRIPTION]" value="297963" data-prev-value="297963"></div></div><div class="linked-form__field__value"><div class="js-linked-with-actions js-linked-has-actions " data-pei-code="phone"><div class="js-control-phone control-phone"><input name="" class="control-phone__formatted js-form-changes-skip linked-form__cf js-linked-pei text-input" type="text" value="" placeholder="..." autocomplete="off"><div class="control-wrapper control--suggest control-phone__suggest " data-linked-type="contact" data-pei-code="phone" spellcheck="false"><ul class="control--suggest--list js-control--suggest--list custom-scroll "></ul><input data-enable-filter="y" autocomplete="off" name="CFV[530367][RTnjVLQYHp][VALUE]" class="text-input control--suggest--input js-control--suggest--input-ajax linked-form__cf js-linked-pei" type="hidden" placeholder="..." value="" data-value-id="" data-type="phone" data-url="/private/ajax/search.php" data-params="type=contacts&amp;q=#q#&amp;query_type=phone" data-headers="" data-linked-type="contact" data-pei-code="phone" spellcheck="false"></div></div><div class="js-tip-holder"><div class="tips js-tip card-cf-actions-tip " id=""><div class="tips__inner custom-scroll js-tip-items"><div class="tips-item js-tips-item js-cf-actions-item  " data-type="phone" data-id="" data-forced="" data-value="" data-suggestion-type=""><span class="tips-icon-container"><span class="tips-icon icon icon-inline icon-phone-dark"></span></span>
+  
+                    Позвонить
+            </div><div class="tips-item js-tips-item js-cf-actions-item  " data-type="copy" data-id="" data-forced="" data-value="" data-suggestion-type=""><span class="tips-icon-container"><span class="tips-icon tips-svg-icon"><svg class="svg-icon svg-common--copy-dims"><use xlink:href="#common--copy"></use></svg></span></span>
+  
+                    Копировать
+            </div><div class="tips-item js-tips-item js-cf-actions-item  " data-type="edit" data-id="" data-forced="" data-value="" data-suggestion-type=""><span class="tips-icon-container"><span class="tips-icon icon icon-inline icon-pencil"></span></span>
+  
+                    Редактировать
+            </div></div></div></div></div></div></div><div class="linked-form__field-add-multiple"><div class="linked-form__field__value"></div></div></div><div class="linked-form__multiple-container" data-id="530369"><div class="linked-form__field-add-multiple"><div class="linked-form__field__value"></div></div></div></div>    
+      
+  </div>
+</form>
+  </div>
+  
+
+  <div class="company_contacts linked-forms-holder company_contacts__company no-items">
+  <ul id="companies_list" class="company_contacts__list linked-forms">
+      </ul>
+</div>
+
+      
+    <div class="linked-forms__item linked-forms__item_is-add" id="new_company_form">
+      
+<form action="/private/ajax/companies/add_person/?ACTION=ADD_PERSON&amp;template=twig&amp;from_lead=Y" autocomplete="off" enctype="multipart/form-data" id="new_company" class="card-entity-form " data-entity="companies" method="post">
+  <div class="company_name_wrapper linked-entity__company-name">
+  <input type="hidden" name="company[MAIN_USER_ID]" value="11594366">
+  <input type="hidden" name="lead[ID]" value="23925527" class="main-entity-id">
+  <input type="hidden" name="lead[NAME]" value="">
+  <input type="hidden" name="ELEMENT_TYPE" value="3" class="element_type">
+
+  
+</div>
+
+  
+        
+  
+    
+  <div class="linked-form__fields ">
+        
+    
+          
+      <div class="linked-forms__group-wrapper "><div class="linked-form__multiple-container" data-id="530367"><div class="linked-form__field-add-multiple"><div class="linked-form__field__value"></div></div></div><div class="linked-form__multiple-container" data-id="530369"><div class="linked-form__field-add-multiple"><div class="linked-form__field__value"></div></div></div><div class="linked-form__field linked-form__field-url   " data-id="530371" data-fx-type="url" data-fx-title="Ссылка" data-fx-note="В режиме просмотра — кликабельная ссылка, по клику превращается в поле."><div class="linked-form__field__label" title="Web"><span>Web</span></div><div class="linked-form__field__value "><div class="js-linked-with-actions js-linked-has-actions "><input name="CFV[530371]" class="linked-form__cf text-input" type="url" value="" placeholder="..." spellcheck="false" autocomplete="off"><div class="js-tip-holder"><div class="tips js-tip card-cf-actions-tip " id=""><div class="tips__inner custom-scroll js-tip-items"><div class="tips-item js-tips-item js-cf-actions-item  " data-type="link" data-id="" data-forced="" data-value="" data-suggestion-type=""><span class="tips-icon-container"><span class="tips-icon tips-svg-icon"><svg class="svg-icon svg-common--in-new-window-dims"><use xlink:href="#common--in-new-window"></use></svg></span></span>
+  
+                    Перейти
+            </div><div class="tips-item js-tips-item js-cf-actions-item  " data-type="copy" data-id="" data-forced="" data-value="" data-suggestion-type=""><span class="tips-icon-container"><span class="tips-icon tips-svg-icon"><svg class="svg-icon svg-common--copy-dims"><use xlink:href="#common--copy"></use></svg></span></span>
+  
+                    Копировать
+            </div><div class="tips-item js-tips-item js-cf-actions-item  " data-type="edit" data-id="" data-forced="" data-value="" data-suggestion-type=""><span class="tips-icon-container"><span class="tips-icon tips-svg-icon"><svg class="svg-icon svg-common--edit-pencil-dims"><use xlink:href="#common--edit-pencil"></use></svg></span></span>
+  
+                    Редактировать
+            </div></div></div></div></div></div></div><div class="linked-form__field linked-form__field-textarea   " data-id="530373" data-fx-type="textarea" data-fx-title="Многострочный текст" data-fx-note="textarea с авторастяжением по числу строк."><div class="linked-form__field__label" title="Адрес"><span>Адрес</span></div><div class="linked-form__field__value "><div class=""><textarea class="text-input text-input-textarea linked-form__cf js-textarea-autosize " tabindex="" name="CFV[530373]" placeholder="..." spellcheck="false"></textarea><div class="js-text-input-textarea-value" style="display: none;"></div></div></div></div></div>    
+      
+  </div>
+</form>
+    </div>
+  </div>
+    </div>
+
+                        
+        </div>
+
+      <div class="card-fields__button-block hidden">
+          <button type="button" class="button-input    button-input-disabled button-input_add js-button-with-loader card-top-save-button card-top-name__right__save" tabindex="" id="save_and_close_contacts_link">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Сохранить
+                                        </span>
+          
+                  </span>          </button>
+
+
+          <button type="button" class="button-input    button-cancel js-card-cancel card-top-name__right__cancel" tabindex="" id="#cancel_button">
+              <span class="button-input-inner  ">          
+          
+          
+                      <span class="button-input-inner__text">
+                              Отмена
+                                        </span>
+          
+                  </span>          </button>
+
+    </div>
+  
+    </div></div>
+  <div class="fx-doc">
+    <h3>Как это работает</h3>
+    <p>Разметка и стили — снятые с живого интерфейса. Поведение переписано заново
+    поверх их классов: клик по значению включает правку, <b>Enter</b> сохраняет,
+    <b>Esc</b> отменяет, клик мимо тоже сохраняет. Список открывается классом
+    <code>control--select--list-opened</code>, календарь — виджет Kalendae
+    с ячейками <code>span[data-date]</code>.</p>
+    <table><tr><td><code>linked-form__field-name</code></td><td>Название</td><td>Однострочный ввод, растёт по содержимому.</td></tr>
+<tr><td><code>linked-form__field_budget</code></td><td>Бюджет</td><td>Число с разделителями разрядов и символом валюты справа.</td></tr>
+<tr><td><code>linked-form__field-text</code></td><td>Текст</td><td>Базовый тип: input.text-input внутри значения поля.</td></tr>
+<tr><td><code>linked-form__field-numeric</code></td><td>Число</td><td>Тот же input, но с числовой валидацией.</td></tr>
+<tr><td><code>linked-form__field-url</code></td><td>Ссылка</td><td>В режиме просмотра — кликабельная ссылка, по клику превращается в поле.</td></tr>
+<tr><td><code>linked-form__field-textarea</code></td><td>Многострочный текст</td><td>textarea с авторастяжением по числу строк.</td></tr>
+<tr><td><code>linked-form__field-date</code></td><td>Дата</td><td>Маскированный ввод + календарь по иконке.</td></tr>
+<tr><td><code>linked-form__field-date_time</code></td><td>Дата и время</td><td>То же, плюс время в том же поле.</td></tr>
+<tr><td><code>linked-form__field-select</code></td><td>Список</td><td>Весь список лежит в DOM; открытие — класс control--select--list-opened.</td></tr>
+<tr><td><code>linked-form__field-checkbox</code></td><td>Флаг</td><td>Нативный input[type=checkbox], вид рисует span.control-checkbox__helper.</td></tr>
+<tr><td><code>linked-form__field-pei</code></td><td>Телефон / e-mail</td><td>Значение плюс выбор подтипа (Раб., Личный, Другой) и кнопка добавить ещё.</td></tr>
+<tr><td><code>linked-form__field_reassign</code></td><td>Ответственный</td><td>Подсказка по пользователям с аватаром.</td></tr>
+<tr><td><code>linked-form__field_status</code></td><td>Этап сделки</td><td>Скрытый input плюс отдельный виджет выбора этапа в шапке.</td></tr>
+<tr><td><code>linked-form__field-tracking-data</code></td><td>Данные аналитики</td><td>Только чтение: utm-метки и источник.</td></tr></table>
+  </div>
+</div>
+<div class="kalendae k-floating" style="display:none"><div class="k-calendar" data-cal-index="0" data-datestart="2026-08-01"><div class="k-title"><a class="k-btn-previous-year"></a><a class="k-btn-previous-month"></a><a class="k-btn-next-year"></a><a class="k-btn-next-month"></a><span class="k-caption">Август 2026</span></div><div class="k-header "><span data-day="0" class="">Пн</span><span data-day="1" class="">Вт</span><span data-day="2" class="">Ср</span><span data-day="3" class="">Чт</span><span data-day="4" class="">Пт</span><span data-day="5" class="">Сб</span><span data-day="6" class="">Вс</span></div><div class="k-days"><span class="k-out-of-month k-active" data-date="2026-07-27">27</span><span class="k-out-of-month k-active" data-date="2026-07-28">28</span><span class="k-out-of-month k-active" data-date="2026-07-29">29</span><span class="k-out-of-month k-active" data-date="2026-07-30">30</span><span class="k-out-of-month k-active" data-date="2026-07-31">31</span><span class="k-in-month k-active" data-date="2026-08-01">1</span><span class="k-in-month k-active" data-date="2026-08-02">2</span><span class="k-in-month k-active" data-date="2026-08-03">3</span><span class="k-in-month k-active" data-date="2026-08-04">4</span><span class="k-in-month k-active" data-date="2026-08-05">5</span><span class="k-in-month k-active" data-date="2026-08-06">6</span><span class="k-in-month k-active" data-date="2026-08-07">7</span><span class="k-in-month k-active" data-date="2026-08-08">8</span><span class="k-in-month k-active" data-date="2026-08-09">9</span><span class="k-in-month k-active" data-date="2026-08-10">10</span><span class="k-in-month k-active" data-date="2026-08-11">11</span><span class="k-in-month k-active" data-date="2026-08-12">12</span><span class="k-in-month k-active" data-date="2026-08-13">13</span><span class="k-in-month k-active" data-date="2026-08-14">14</span><span class="k-in-month k-active" data-date="2026-08-15">15</span><span class="k-in-month k-active" data-date="2026-08-16">16</span><span class="k-in-month k-active" data-date="2026-08-17">17</span><span class="k-in-month k-active" data-date="2026-08-18">18</span><span class="k-in-month k-active" data-date="2026-08-19">19</span><span class="k-in-month k-active" data-date="2026-08-20">20</span><span class="k-in-month k-active k-today" data-date="2026-08-21">21</span><span class="k-in-month k-active" data-date="2026-08-22">22</span><span class="k-in-month k-active" data-date="2026-08-23">23</span><span class="k-in-month k-active" data-date="2026-08-24">24</span><span class="k-in-month k-active" data-date="2026-08-25">25</span><span class="k-in-month k-active" data-date="2026-08-26">26</span><span class="k-in-month k-active" data-date="2026-08-27">27</span><span class="k-in-month k-active" data-date="2026-08-28">28</span><span class="k-in-month k-active" data-date="2026-08-29">29</span><span class="k-in-month k-active" data-date="2026-08-30">30</span><span class="k-in-month k-active" data-date="2026-08-31">31</span><span class="k-out-of-month k-active" data-date="2026-09-01">1</span><span class="k-out-of-month k-active" data-date="2026-09-02">2</span><span class="k-out-of-month k-active" data-date="2026-09-03">3</span><span class="k-out-of-month k-active" data-date="2026-09-04">4</span><span class="k-out-of-month k-active" data-date="2026-09-05">5</span><span class="k-out-of-month k-active" data-date="2026-09-06">6</span></div></div><a class="k-btn-close"></a><div class="date_field__timeplanner date_field__timeplanner_military js-date-time-timeplanner custom-scroll">
+              
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        00:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        00:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        00:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        00:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        01:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        01:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        01:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        01:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        02:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        02:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        02:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        02:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        03:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        03:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        03:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        03:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        04:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        04:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        04:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        04:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        05:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        05:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        05:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        05:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        06:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        06:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        06:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        06:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        07:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        07:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        07:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        07:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        08:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        08:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        08:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        08:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        09:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        09:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        09:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        09:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        10:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        10:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        10:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        10:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        11:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        11:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        11:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        11:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        12:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        12:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        12:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        12:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        13:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        13:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        13:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        13:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        14:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        14:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        14:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        14:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        15:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        15:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        15:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        15:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        16:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        16:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        16:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        16:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        17:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        17:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        17:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        17:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        18:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        18:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        18:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        18:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        19:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        19:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        19:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        19:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        20:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        20:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        20:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        20:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        21:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        21:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        21:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        21:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        22:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        22:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        22:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        22:45
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        23:00
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        23:15
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        23:30
+                      </span>
+                    </div>
+                  
+                    <div class="date_field__timeplanner-fifteen js-date-time-fifteen">
+                      <span class="date_field__timeplanner-fifteen-value">
+                        23:45
+                      </span>
+                    </div>
+                  
+            </div></div>
+<script>
+const bar = document.getElementById('fx-theme');
+bar.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  bar.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+
+// ---- правка текстовых полей ----
+const before = new WeakMap();
+document.addEventListener('focusin', (e) => {
+  const el = e.target;
+  if (el.matches('input.text-input, input.date_field, textarea.text-input, input.linked-form__cf')) {
+    before.set(el, el.value);
+  }
+});
+document.addEventListener('keydown', (e) => {
+  const el = e.target;
+  if (!el.matches || !el.matches('input, textarea')) return;
+  if (e.key === 'Enter' && el.tagName !== 'TEXTAREA') { e.preventDefault(); el.blur(); }
+  if (e.key === 'Escape') { if (before.has(el)) el.value = before.get(el); el.blur(); }
+});
+document.addEventListener('focusout', (e) => {
+  const el = e.target;
+  if (!before.has(el)) return;
+  if (el.value !== before.get(el)) {
+    const row = el.closest('.linked-form__field') || el.parentElement;
+    row.classList.add('fx-saved');
+    setTimeout(() => row.classList.remove('fx-saved'), 1000);
+  }
+  before.delete(el);
+});
+
+// ---- выпадающий список ----
+// В amoCRM открытие — не добавление класса, а подмена: control--select--list
+// уходит, вместо него control--select--list-opened плюс z-index инлайном.
+function openList(list) {
+  list.classList.remove('control--select--list');
+  list.classList.add('control--select--list-opened');
+  list.style.zIndex = '30';
+}
+function closeList(list) {
+  list.classList.remove('control--select--list-opened');
+  list.classList.add('control--select--list');
+  list.style.zIndex = '';
+}
+document.addEventListener('click', (e) => {
+  const item = e.target.closest('.control--select--list--item');
+  if (item) {
+    const list = item.parentElement;
+    for (const li of list.children) {
+      li.classList.remove('control--select--list--item-selected', 'control--select--list--item-key_selected');
+    }
+    item.classList.add('control--select--list--item-selected', 'control--select--list--item-key_selected');
+    closeList(list);
+    const row = item.closest('.linked-form__field');
+    if (row) { row.classList.add('fx-saved'); setTimeout(() => row.classList.remove('fx-saved'), 1000); }
+    return;
+  }
+  const sel = e.target.closest('.control--select');
+  document.querySelectorAll('.control--select--list-opened').forEach((l) => {
+    if (!sel || !sel.contains(l)) closeList(l);
+  });
+  if (sel) {
+    const list = sel.querySelector('.control--select--list, .control--select--list-opened');
+    if (list) (list.classList.contains('control--select--list-opened') ? closeList : openList)(list);
+  }
+});
+
+// ---- календарь ----
+const kal = document.querySelector('.kalendae');
+let kalInput = null;
+document.addEventListener('click', (e) => {
+  const icon = e.target.closest('.date_field_wrapper--calendar');
+  if (icon && kal) {
+    const wrap = icon.closest('.date_field_wrapper');
+    kalInput = wrap.querySelector('input');
+    const r = wrap.getBoundingClientRect();
+    kal.style.display = 'block';
+    kal.style.position = 'fixed';
+    kal.style.left = r.left + 'px';
+    kal.style.top = r.bottom + 4 + 'px';
+    e.stopPropagation();
+    return;
+  }
+  const day = e.target.closest('.k-days span[data-date]');
+  if (day && kalInput) {
+    const [y, m, d] = day.dataset.date.split('-');
+    kalInput.value = d + '.' + m + '.' + y;
+    kalInput.classList.remove('empty');
+    kal.style.display = 'none';
+    const row = kalInput.closest('.linked-form__field');
+    if (row) { row.classList.add('fx-saved'); setTimeout(() => row.classList.remove('fx-saved'), 1000); }
+    return;
+  }
+  if (kal && !e.target.closest('.kalendae')) kal.style.display = 'none';
+});
+</script>
+</body></html>

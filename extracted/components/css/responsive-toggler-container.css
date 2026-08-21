@@ -1,0 +1,47 @@
+/* css/67501.css */
+.responsive-toggler-container {display:inline-block;opacity:.5;position:relative;vertical-align:top;white-space:nowrap;z-index:10}
+
+/* css/67501.css */
+.responsive-toggler-container_leads-statuses-container {margin-bottom:5px}
+
+/* css/67501.css */
+.responsive-toggler-container_leads-statuses-container .responsive_toggler .control-toggler__item {font-size:15px;padding:6px 14px}
+
+/* css/67501.css */
+.responsive-toggler-container_leads-statuses-container .responsive_toggler .control-toggler__item:before {background:none}
+
+/* css/67501.css */
+.responsive-toggle-container_with-list,.responsive-toggler-container_period {margin-right:10px}
+
+/* css/67501.css */
+.responsive-toggler-container .responsive_toggler .button-input {background:none}
+
+/* css/67501.css */
+.responsive-toggler-container_modal {font-size:0}
+
+/* css/67501.css */
+.responsive-toggler-container_modal .control-toggler__button {max-width:230px}
+
+/* css/67501.css */
+.responsive-toggler-container_leads-statuses-container .control-toggler__button {box-sizing:content-box;font-size:15px;height:19px}
+
+/* css/67501.css */
+.responsive-toggler-container .control-toggler__item {max-width:230px}
+
+/* css/67501.css */
+.responsive-toggler-container a.control-toggler__item span:not(.icon) {margin-left:-4px;overflow:hidden;text-overflow:ellipsis;width:calc(100% + 8px)}
+
+/* css/67501.css */
+.responsive-toggler-container label.control-toggler__item span:not(.icon) {display:block;overflow:hidden;text-overflow:ellipsis;width:100%}
+
+/* css/67501.css */
+.responsive-toggler-container .control-toggler:not(.need-expand-icon) a.control-toggler__item span:not(.icon) {display:block}
+
+/* css/67501.css */
+.responsive-toggler-container .control-toggler:not(.need-expand-icon) a.control-toggler__item.hidden-toggler-item span:not(.icon) {display:inline}
+
+/* css/67501.css */
+.responsive-toggler-container_leads-statuses-container .hidden-toggler-items {width:180px}
+
+/* css/67501.css */
+.responsive-toggler-container_leads-statuses-container .hidden-toggler-items .control-toggler__item {font-size:15px;padding-bottom:14px;padding-top:13px}

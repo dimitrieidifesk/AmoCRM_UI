@@ -1,0 +1,59 @@
+/* css/67501.css */
+.default-overlay {background:var(--palette-overlay-background-primary);bottom:0;left:0;opacity:0;position:fixed;right:0;top:0;visibility:hidden;z-index:1}
+
+/* css/67501.css */
+html.touch .default-overlay {cursor:pointer}
+
+/* css/67501.css */
+.default-overlay.visible {visibility:visible}
+
+/* css/67501.css */
+.default-overlay.default-overlay-light {background:var(--palette-overlay-background-primary-600)}
+
+/* css/67501.css */
+.default-overlay.default-overlay-visible {animation:fadeIn-fixed .2s ease both;visibility:visible}
+
+/* css/67501.css */
+.default-overlay.default-overlay-fading {animation:fadeOut-fixed .2s ease both}
+
+/* css/67501.css */
+.default-overlay.card-page-change-overlay {z-index:101}
+
+/* css/auth.css */
+.session_end_modal .default-overlay.default-overlay-visible {background: rgba(255, 255, 255, 0.4);}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.demo-form-modal.modal .default-overlay {background:var(--palette-overlay-background-primary)}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-form-modal.modal .default-overlay {position:fixed}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.crm-template-wizard-modal.modal .default-overlay {position:fixed}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__list-overlay.default-overlay {background:none;z-index:6}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .analytics-conversion .default-overlay .spinner-icon {border-left-color:#158fd2!important;border-top-color:#158fd2!important}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.r-by-activities__cell .default-overlay {background:transparent;opacity:1;position:absolute;visibility:visible}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-compose__loader .default-overlay {background:var(--palette-background-primary);left:0;opacity:.5;position:absolute;top:0;visibility:visible;z-index:100000}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-merge.js-loaded .default-overlay .spinner-icon {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-merge .default-overlay {position:absolute}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.modal .default-overlay {height:100%;left:0;position:absolute;right:0;top:0;z-index:1}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.chats-integrations-list .default-overlay {bottom:0!important;left:0!important;right:0!important;top:0!important;z-index:100}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.widget-category-wrapper .default-overlay {bottom:0!important;left:0!important;right:0!important;top:0!important;z-index:10!important}

@@ -1,0 +1,29 @@
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.amo-market {box-sizing:border-box;display:flex;flex-direction:column;min-height:100vh;min-width:705px}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.amo-market:before {background:url(/frontend/images/Pattern.png?e312b4bd23970701b3a03cdd5cd4a8548d465c97942bce7aff6cd09541f0f399),var(--palette-background-default);content:"";display:block;height:100%;left:0;opacity:var(--palette-background-image-pattern-opacity);position:absolute;top:0;width:100%}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.amo-market *,.amo-market :after,.amo-market :before {box-sizing:border-box}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.amo-market--integrator {margin-left:265px}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.amo-market #react {display:flex;flex:1 1 0;flex-direction:column}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+@media (max-width:1279px) {
+  .amo-market--integrator {margin-left:0}
+}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+@media (max-width:calc(1279px + 320px)) {
+  :global(#page.minimized) .amo-market--integrator {margin-left:0}
+}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+@media (max-width:calc(1279px + 320px)) {
+  #page.minimized .amo-market--integrator {margin-left:0}
+}

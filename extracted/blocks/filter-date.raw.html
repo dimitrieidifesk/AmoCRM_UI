@@ -1,0 +1,329 @@
+<!-- Фильтр по периоду — вариант 1 (leads-filter-open, .date_filter) -->
+<form class="filter__form demo-wrap"><div class="filter-search__form-wrapper demo-wrap"><div class="filter-search__entity-wrapper demo-wrap"><div class="filter__custom_settings__list demo-wrap"><div class="filter__custom_settings__item demo-wrap"><div class="filter__custom_settings__item__value-wrapper demo-wrap"><div class="date_filter js-control-date-filter custom_select">
+  <div class="date_filter__head">
+    <div class="date_filter__head__icon">
+      <svg class="svg-card-calendar-dims"><use xlink:href="#card-calendar"></use></svg>
+    </div>
+
+              
+    <span class="date_filter__period custom_select__selected " data-before="За все время">За все время</span>
+    <span class="date_filter__head__dropdown_icon"></span>
+  </div>
+
+  <div class="date_filter__dropdown ">
+          <div class="date_filter__param ">
+        <div class="control-toggler date_filter__param__toggler ">
+						        <label for="filter_date_switch_created" class="control-toggler__item control-toggler__item-selected first  " data-id="" data-label="Созданы">
+          <input type="radio" class="hidden " id="filter_date_switch_created" checked="checked" name="filter_date_switch" value="created">
+                    <b></b>        </label>
+          						        <label for="filter_date_switch_closed" class="control-toggler__item    " data-id="" data-label="Закрыты">
+          <input type="radio" class="hidden " id="filter_date_switch_closed" name="filter_date_switch" value="closed">
+                    <b></b>        </label>
+          						        <label for="filter_date_switch_in-work" class="control-toggler__item    " data-id="" data-label="В работе">
+          <input type="radio" class="hidden " id="filter_date_switch_in-work" name="filter_date_switch" value="in-work">
+                    <b></b>        </label>
+          	</div>
+      </div>
+        <div>
+      <div class="date_filter__period_range__options">
+        <div class="date_filter__period_range__controls ">
+                              
+                                
+          
+          
+          
+          <input type="hidden" class="date_field__preset" name="filter[date_preset]" value="">
+
+                      <span class="date_field_wrapper js-control-date date_filter__period_range__controls_field" data-kalendae-classname="">
+
+                        <input type="hidden" class="date_field__range_0" name="filter_date_from" value="">
+    <input type="hidden" class="date_field__range_1" name="filter_date_to" value="">
+  
+  
+  <input class="date_field js-date-filter-input date-filter-in-search empty range" type="text" value="" placeholder="">
+
+        <div class="date_field_wrapper--calendar">
+      <svg class="svg-card-calendar-dims"><use xlink:href="#card-calendar"></use></svg>
+    </div>
+  </span>
+                   
+                  </div>
+      </div>
+
+              <ul class="date_filter__period_list ">
+          <li class="date_filter__period_item custom_select__item" data-period="" style="display:none;">
+            <span data-value="" class="custom_select__title">За все время</span>
+          </li>
+
+          
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_day" data-period="current_day">
+              <span data-value="current_day" class="custom_select__title" title="За сегодня">
+                                  За сегодня
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-yesterday" data-period="yesterday">
+              <span data-value="yesterday" class="custom_select__title" title="За вчера">
+                                  За вчера
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-past_x_days" data-period="past_x_days">
+              <span data-value="past_x_days" class="custom_select__title" "="">
+                                  За последние             <div class="date_filter__period_item-input-days-wrapper">
+              <input class="date_filter__period_item-input-days js-date_filter__period_item js-control-autosized_input" data-comfort-zone="0" type="number" value="30" max="999"><tester style="position: absolute; top: -9999px; left: -9999px; width: auto; font-size: 13px; font-family: &quot;PT Sans&quot;, Arial, sans-serif; font-weight: 400; font-style: normal; letter-spacing: 0px; text-transform: none; white-space: pre;">30</tester>
+            </div>
+           дней
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_week" data-period="current_week">
+              <span data-value="current_week" class="custom_select__title" title="За эту неделю">
+                                  За эту неделю
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-previous_week" data-period="previous_week">
+              <span data-value="previous_week" class="custom_select__title" title="За прошлую неделю">
+                                  За прошлую неделю
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_month" data-period="current_month">
+              <span data-value="current_month" class="custom_select__title" title="За этот месяц">
+                                  За этот месяц
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-previous_month" data-period="previous_month">
+              <span data-value="previous_month" class="custom_select__title" title="За прошлый месяц">
+                                  За прошлый месяц
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_quarter" data-period="current_quarter">
+              <span data-value="current_quarter" class="custom_select__title" title="За квартал">
+                                  За квартал
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_year" data-period="current_year">
+              <span data-value="current_year" class="custom_select__title" title="За этот год">
+                                  За этот год
+                              </span>
+            </li>
+                  </ul>
+          </div>
+  </div>
+</div></div></div></div></div></div></form>
+
+<!-- Фильтр по периоду — вариант 2 (leads-filter-open, .date_filter) -->
+<div class="filter-search__form-wrapper demo-wrap"><div class="filter-search__entity-wrapper demo-wrap"><div class="filter__custom_settings__list demo-wrap"><div class="filter-search__filter__group__wrapper demo-wrap"><div class="filter__custom_settings__item demo-wrap"><div class="filter__custom_settings__item__value-wrapper demo-wrap"><div class="date_filter js-control-date_time_filter custom_select" data-save-overflow="true">
+  <div class="date_filter__head">
+    <div class="date_filter__head__icon">
+      <svg class="svg-card-calendar-dims"><use xlink:href="#card-calendar"></use></svg>
+    </div>
+
+              
+    <span class="date_filter__period custom_select__selected date_time_filter__period" data-before="Дата и время выезда">Дата и время выезда</span>
+    <span class="date_filter__head__dropdown_icon"></span>
+  </div>
+
+  <div class="date_filter__dropdown ">
+        <div>
+      <div class="date_filter__period_range__options">
+        <div class="date_filter__period_range__controls date_time_filter__period_range">
+                              
+                                
+          
+          
+          
+          <input type="hidden" class="date_field__preset" name="filter[cf][530419][date_preset]" value="">
+
+                      <div class="filter__custom_settings__item__value-wrapper clearfix filter__custom_input_date-time-field__wrapper ">
+                  
+
+  <div class="date_field_with-time_range js-date-time-range-control ">
+                  
+          <span class="date_field_wrapper--calendar date_time_field_wrapper--calendar-with-time ">
+        <svg class="svg-card-calendar-dims"><use xlink:href="#card-calendar"></use></svg>
+      </span>
+    
+    <span class="date_field_with-time_range-box">
+                
+
+  <span class="date_field_wrapper js-control-date-time-in-range date_field_with-time_range-box_first" data-kalendae-classname="">
+
+  
+  
+  <input class="date_field date_field_with-time_range-input_first js-control-autosized_input military date_field_with-time empty" type="text" maxlength="16" name="filter[cf][530419][from]" data-format="DD.MM.YY" value="" placeholder="" data-comfort-zone="1" style="width: 1px;"><tester style="position: absolute; top: -9999px; left: -9999px; width: auto; font-size: 13px; font-family: &quot;PT Sans&quot;, Arial, sans-serif; font-weight: 400; font-style: normal; letter-spacing: 0px; text-transform: none; white-space: pre;"></tester>
+
+    </span>
+
+      <span class="date_field_with-time_range-hyphen js-filter-date-time-hyphen hidden">-</span>
+
+          
+
+  <span class="date_field_wrapper js-control-date-time-in-range date_field_with-time_range-box_second" data-kalendae-classname="">
+
+  
+  
+  <input class="date_field date_field_with-time_range-input_second js-control-autosized_input military date_field_with-time empty" type="text" maxlength="16" name="filter[cf][530419][to]" data-format="DD.MM.YY" value="" placeholder="" data-comfort-zone="1" style="width: 1px;"><tester style="position: absolute; top: -9999px; left: -9999px; width: auto; font-size: 13px; font-family: &quot;PT Sans&quot;, Arial, sans-serif; font-weight: 400; font-style: normal; letter-spacing: 0px; text-transform: none; white-space: pre;"></tester>
+
+    </span>
+
+    </span>
+  </div>
+ 
+            </div>  
+                  </div>
+      </div>
+
+              <ul class="date_filter__period_list ">
+          <li class="date_filter__period_item custom_select__item" data-period="" style="display:none;">
+            <span data-value="" class="custom_select__title">Дата и время выезда</span>
+          </li>
+
+          
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_day" data-period="current_day">
+              <span data-value="current_day" class="custom_select__title" title="За сегодня">
+                                  За сегодня
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-yesterday" data-period="yesterday">
+              <span data-value="yesterday" class="custom_select__title" title="За вчера">
+                                  За вчера
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-past_x_days" data-period="past_x_days">
+              <span data-value="past_x_days" class="custom_select__title" "="">
+                                  За последние             <div class="date_filter__period_item-input-days-wrapper">
+              <input class="date_filter__period_item-input-days js-date_filter__period_item js-control-autosized_input" data-comfort-zone="0" type="number" value="30" max="999"><tester style="position: absolute; top: -9999px; left: -9999px; width: auto; font-size: 13px; font-family: &quot;PT Sans&quot;, Arial, sans-serif; font-weight: 400; font-style: normal; letter-spacing: 0px; text-transform: none; white-space: pre;">30</tester>
+            </div>
+           дней
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_week" data-period="current_week">
+              <span data-value="current_week" class="custom_select__title" title="За эту неделю">
+                                  За эту неделю
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-previous_week" data-period="previous_week">
+              <span data-value="previous_week" class="custom_select__title" title="За прошлую неделю">
+                                  За прошлую неделю
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_month" data-period="current_month">
+              <span data-value="current_month" class="custom_select__title" title="За этот месяц">
+                                  За этот месяц
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-previous_month" data-period="previous_month">
+              <span data-value="previous_month" class="custom_select__title" title="За прошлый месяц">
+                                  За прошлый месяц
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_quarter" data-period="current_quarter">
+              <span data-value="current_quarter" class="custom_select__title" title="За квартал">
+                                  За квартал
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_year" data-period="current_year">
+              <span data-value="current_year" class="custom_select__title" title="За этот год">
+                                  За этот год
+                              </span>
+            </li>
+                  </ul>
+          </div>
+  </div>
+</div></div></div></div></div></div></div>
+
+<!-- Фильтр по периоду — вариант 3 (leads-filter-open, .date_filter) -->
+<div class="filter-search__form-wrapper demo-wrap"><div class="filter-search__entity-wrapper demo-wrap"><div class="filter__custom_settings__list demo-wrap"><div class="filter-search__filter__group__wrapper demo-wrap"><div class="filter__custom_settings__item demo-wrap"><div class="filter__custom_settings__item__value-wrapper demo-wrap"><div class="date_filter js-control-date-filter custom_select" data-save-overflow="true">
+  <div class="date_filter__head">
+    <div class="date_filter__head__icon">
+      <svg class="svg-card-calendar-dims"><use xlink:href="#card-calendar"></use></svg>
+    </div>
+
+              
+    <span class="date_filter__period custom_select__selected " data-before="Дата выезда">Дата выезда</span>
+    <span class="date_filter__head__dropdown_icon"></span>
+  </div>
+
+  <div class="date_filter__dropdown ">
+        <div>
+      <div class="date_filter__period_range__options">
+        <div class="date_filter__period_range__controls ">
+                              
+                                
+          
+          
+          
+          <input type="hidden" class="date_field__preset" name="filter[cf][851647][date_preset]" value="">
+
+                      <span class="date_field_wrapper js-control-date date_filter__period_range__controls_field" data-kalendae-classname="">
+
+                        <input type="hidden" class="date_field__range_0" name="filter[cf][851647][from]" value="">
+    <input type="hidden" class="date_field__range_1" name="filter[cf][851647][to]" value="">
+  
+  
+  <input class="date_field js-date-filter-input date-filter-in-search empty range" type="text" value="" placeholder="">
+
+        <div class="date_field_wrapper--calendar">
+      <svg class="svg-card-calendar-dims"><use xlink:href="#card-calendar"></use></svg>
+    </div>
+  </span>
+                   
+                  </div>
+      </div>
+
+              <ul class="date_filter__period_list ">
+          <li class="date_filter__period_item custom_select__item" data-period="" style="display:none;">
+            <span data-value="" class="custom_select__title">Дата выезда</span>
+          </li>
+
+          
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_day" data-period="current_day">
+              <span data-value="current_day" class="custom_select__title" title="За сегодня">
+                                  За сегодня
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-yesterday" data-period="yesterday">
+              <span data-value="yesterday" class="custom_select__title" title="За вчера">
+                                  За вчера
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-past_x_days" data-period="past_x_days">
+              <span data-value="past_x_days" class="custom_select__title" "="">
+                                  За последние             <div class="date_filter__period_item-input-days-wrapper">
+              <input class="date_filter__period_item-input-days js-date_filter__period_item js-control-autosized_input" data-comfort-zone="0" type="number" value="30" max="999"><tester style="position: absolute; top: -9999px; left: -9999px; width: auto; font-size: 13px; font-family: &quot;PT Sans&quot;, Arial, sans-serif; font-weight: 400; font-style: normal; letter-spacing: 0px; text-transform: none; white-space: pre;">30</tester>
+            </div>
+           дней
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_week" data-period="current_week">
+              <span data-value="current_week" class="custom_select__title" title="За эту неделю">
+                                  За эту неделю
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-previous_week" data-period="previous_week">
+              <span data-value="previous_week" class="custom_select__title" title="За прошлую неделю">
+                                  За прошлую неделю
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_month" data-period="current_month">
+              <span data-value="current_month" class="custom_select__title" title="За этот месяц">
+                                  За этот месяц
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-previous_month" data-period="previous_month">
+              <span data-value="previous_month" class="custom_select__title" title="За прошлый месяц">
+                                  За прошлый месяц
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_quarter" data-period="current_quarter">
+              <span data-value="current_quarter" class="custom_select__title" title="За квартал">
+                                  За квартал
+                              </span>
+            </li>
+                      <li class="date_filter__period_item custom_select__item custom_select__item-current_year" data-period="current_year">
+              <span data-value="current_year" class="custom_select__title" title="За этот год">
+                                  За этот год
+                              </span>
+            </li>
+                  </ul>
+          </div>
+  </div>
+</div></div></div></div></div></div></div>

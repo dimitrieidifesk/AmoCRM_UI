@@ -1,0 +1,17 @@
+/* css/67501.css */
+.add-button-control.add-button-control-style_common {border-color:var(--palette-border-primary)}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_common .add-button-control__plus:after,.add-button-control.add-button-control-style_common .add-button-control__plus:before {background-color:var(--palette-text-secondary-dark)}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_common .add-button-control__text {color:var(--palette-text-secondary-light)}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_contrast {border-color:#dbdedf}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_contrast .add-button-control__plus:after,.add-button-control.add-button-control-style_contrast .add-button-control__plus:before {background-color:var(--palette-text-primary)}
+
+/* css/67501.css */
+.add-button-control.add-button-control-style_contrast .add-button-control__text {color:var(--palette-text-primary)}

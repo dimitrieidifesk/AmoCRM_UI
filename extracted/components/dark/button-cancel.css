@@ -1,0 +1,24 @@
+.button-input.button-cancel:active {
+  background:none!important;
+  border:none!important;
+}
+.button-input.button-cancel,.button-input.button-cancel:hover {
+  background:none!important;
+  border:none!important;
+}
+.button-input.button-cancel {
+  background:none;
+  color:var(--palette-text-secondary-light);
+  outline:none;
+}
+.modal-amoforms .card-top-name .card-top-name__right__more .button-cancel.button-input {
+  background:none;
+  border:none;
+}
+.feed-note__button_cancel.button-cancel {
+  border-color:transparent;
+}
+.dashboard-theme__amo_analytics .conversion-chart__unsorted-info,.dashboard-theme__amo_analytics .dashboard-settings .button-input.button-cancel,.dashboard-theme__amo_analytics .theme__text,.dashboard-theme__amo_analytics .themes__title {
+  color:#36455a;
+  text-shadow:none;
+}

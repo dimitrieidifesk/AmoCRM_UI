@@ -1,0 +1,258 @@
+.operday__time-spent--grey.text-input {
+  color:var(--palette-text-secondary-light);
+}
+.operday__time-spent__input.text-input::-webkit-input-placeholder {
+  color:#92989b;
+}
+.operday__time-spent__input.text-input input::-moz-placeholder,.operday__time-spent__input.text-input:-moz-placeholder {
+  color:#92989b;
+}
+.operday__time-spent__input.text-input:-ms-input-placeholder {
+  color:#92989b;
+}
+.operday__table-header__cell--grey,.operday__table-header__cell--grey .text-input {
+  color:var(--palette-text-secondary-light);
+}
+.operday__search__input.text-input {
+  border:none;
+  border-bottom:1px solid #4c8bf7;
+}
+.date_field:disabled,.text-input:disabled {
+  background:transparent;
+  border-color:#dfdfdf;
+  color:var(--palette-text-primary);
+}
+.text-input::placeholder {
+  color:var(--palette-placeholder-primary);
+}
+.text-input:not(.text-input-visible-placeholder):focus::placeholder {
+  color:transparent;
+}
+.text-input {
+  background:var(--palette-background-primary);
+  border:1px solid var(--palette-border-default);
+  color:var(--palette-text-primary);
+}
+.text-input--invalid {
+  border-color:#f37575;
+  color:#f37575;
+}
+.text-input:disabled {
+  background:transparent;
+  border-color:var(--palette-border-primary);
+  color:var(--palette-text-primary);
+}
+.validate-has-error .control--suggest--input::-webkit-input-placeholder,.validate-has-error.text-input::-webkit-input-placeholder {
+  color:#f37575!important;
+}
+.validate-has-error .control--suggest--input:-moz-placeholder,.validate-has-error .control--suggest--input::-moz-placeholder,.validate-has-error.text-input:-moz-placeholder,.validate-has-error.text-input::-moz-placeholder {
+  color:#f37575!important;
+}
+.control-address.control-address__wrapper_focused .text-input::placeholder {
+  color:rgba(162,167,176,0.502)!important;
+}
+.control-address.control-address__wrapper_focused .text-input:focus::placeholder {
+  color:transparent!important;
+}
+.control-address__field .text-input {
+  border:none;
+}
+.control-address__field .text-input:focus {
+  background:transparent;
+  border:none;
+}
+.cell-edit-smart_address .control-address__field .text-input {
+  border-bottom:1px solid transparent;
+  border-top:1px solid transparent;
+}
+.cell-edit-smart_address .control-address__field .text-input.linked-form__cf::placeholder {
+  color:rgba(162,167,176,0.502)!important;
+}
+.cell-edit-smart_address .control-address__field .text-input:focus {
+  border-bottom-color:#4c8bf7;
+}
+.cell-edit .segments-page-item__fields .linked-form__field__value .text-input,.cell-edit__form.card-holder__fields .linked-form__field__value .text-input {
+  border-bottom-color:#4c8bf7;
+}
+.welcome-form-modal .welcome-form_field.text-input {
+  color:var(--palette-text-primary);
+}
+.welcome-form-modal .welcome-form_field.text-input::placeholder {
+  color:rgba(230,233,236,0.4);
+}
+.welcome-form-modal .welcome-form_field.text-input:focus::placeholder {
+  color:rgba(230,233,236,0.2);
+}
+.text-input.users-add-multiple-modal__inner__textarea {
+  border:0;
+}
+#amoforms-input-setting-logo-value.text-input {
+  border:1px solid #d7d7d7;
+}
+.amoforms_field-name_in-form.text-input.amoforms-error-input {
+  border:1px solid red;
+}
+.amoforms__fields__container_editable .amoforms__field__control_birthday .text-input,.amoforms__fields__container_editable .amoforms__field__control_chained_list_input .text-input,.amoforms__fields__container_editable .amoforms__field__control_date .text-input,.amoforms__fields__container_editable .amoforms__field__control_date_time .text-input,.amoforms__fields__container_editable .amoforms__field__control_header .text-input,.amoforms__fields__container_editable .amoforms__field__control_multitext .text-input,.amoforms__fields__container_editable .amoforms__field__control_numeric .text-input,.amoforms__fields__container_editable .amoforms__field__control_smart_address_input .text-input,.amoforms__fields__container_editable .amoforms__field__control_text .text-input,.amoforms__fields__container_editable .amoforms__field__control_url .text-input {
+  border-bottom:1px solid #4c8bf7;
+}
+.amoforms__field__control_birthday .menu li,.amoforms__field__control_birthday .text-input,.amoforms__field__control_chained_list_input .menu li,.amoforms__field__control_chained_list_input .text-input,.amoforms__field__control_date .menu li,.amoforms__field__control_date .text-input,.amoforms__field__control_date_time .menu li,.amoforms__field__control_date_time .text-input,.amoforms__field__control_legal_entity_input .menu li,.amoforms__field__control_legal_entity_input .text-input,.amoforms__field__control_multitext .menu li,.amoforms__field__control_multitext .text-input,.amoforms__field__control_numeric .menu li,.amoforms__field__control_numeric .text-input,.amoforms__field__control_phone .menu li,.amoforms__field__control_phone .text-input,.amoforms__field__control_smart_address_input .menu li,.amoforms__field__control_smart_address_input .text-input,.amoforms__field__control_text .menu li,.amoforms__field__control_text .text-input,.amoforms__field__control_url .menu li,.amoforms__field__control_url .text-input {
+  background-color:transparent;
+  border:none;
+  border-bottom:1px solid transparent;
+}
+.modal-wp-amoforms .amoforms__fields__container .amoforms__field__control_multiselect .text-input,.modal-wp-amoforms .amoforms__fields__container .amoforms__field__control_select .text-input {
+  background-color:transparent;
+  border:none;
+}
+.amoforms__fields__container_terms .amoforms__field__settings .amoforms__field__settings__modal .amoforms__field__control_terms .text-input {
+  background-color:transparent;
+  border:none;
+}
+.amoforms__fields__container_editable .amoforms__field__control_file .text-input {
+  border-bottom:1px solid #4c8bf7;
+}
+.amoforms__field__control_file .text-input {
+  background-color:transparent;
+  border:none;
+  border-bottom:1px solid transparent;
+}
+.amoforms__fields__editor-sidebar-fields .amoforms__fields__container_editable .amoforms__field__control .text-input {
+  color:var(--palette-text-primary);
+}
+.amoforms__fields__container.amoforms__fields__container_editable .amoforms__fields__container__inner .amoforms__field__control_header .text-input,.amoforms__fields__container.amoforms__fields__container_editable .amoforms__fields__container__inner .amoforms__field__control_paragraph .text-input,.amoforms__fields__container:hover .amoforms__fields__container__inner .amoforms__field__control_header .text-input,.amoforms__fields__container:hover .amoforms__fields__container__inner .amoforms__field__control_paragraph .text-input {
+  color:var(--palette-text-primary);
+}
+.billing__form__licenses_purchase__calculator .addition_users_count.text-input:focus {
+  border:1px solid var(--palette-border-primary);
+}
+.billing_form-analyst-list__calculator .analyst_users_count.text-input:focus {
+  border:1px solid var(--palette-border-primary);
+}
+.card-holder__fields .linked-forms__item_is-add:not(.expanded) .linked-form__field-name .text-input::placeholder,.inbox-messaging-card-header .linked-forms__item_is-add:not(.expanded) .linked-form__field-name .text-input::placeholder,.segments-page-item__fields .linked-forms__item_is-add:not(.expanded) .linked-form__field-name .text-input::placeholder {
+  color:#c1c1c1;
+}
+.card-holder__fields .linked-form__field__value_disabled .checkboxes_dropdown__title,.card-holder__fields .linked-form__field__value_disabled .control--select--button-inner,.card-holder__fields .linked-form__field__value_disabled .currency-symbol,.card-holder__fields .linked-form__field__value_disabled .text-input,.card-holder__fields .linked-form__field__value_disabled label,.inbox-messaging-card-header .linked-form__field__value_disabled .checkboxes_dropdown__title,.inbox-messaging-card-header .linked-form__field__value_disabled .control--select--button-inner,.inbox-messaging-card-header .linked-form__field__value_disabled .currency-symbol,.inbox-messaging-card-header .linked-form__field__value_disabled .text-input,.inbox-messaging-card-header .linked-form__field__value_disabled label,.segments-page-item__fields .linked-form__field__value_disabled .checkboxes_dropdown__title,.segments-page-item__fields .linked-form__field__value_disabled .control--select--button-inner,.segments-page-item__fields .linked-form__field__value_disabled .currency-symbol,.segments-page-item__fields .linked-form__field__value_disabled .text-input,.segments-page-item__fields .linked-form__field__value_disabled label {
+  -webkit-text-fill-color:var(--palette-text-primary);
+}
+.card-holder__fields .linked-form__field__value_computed .text-input:not(:focus),.inbox-messaging-card-header .linked-form__field__value_computed .text-input:not(:focus),.segments-page-item__fields .linked-form__field__value_computed .text-input:not(:focus) {
+  color:#b4babc;
+}
+.card-holder__fields .card-fields__fields-block .date_field.linked-form__cf::placeholder,.card-holder__fields .card-fields__fields-block .text-input.linked-form__cf::placeholder,.inbox-messaging-card-header .card-fields__fields-block .date_field.linked-form__cf::placeholder,.inbox-messaging-card-header .card-fields__fields-block .text-input.linked-form__cf::placeholder,.segments-page-item__fields .card-fields__fields-block .date_field.linked-form__cf::placeholder,.segments-page-item__fields .card-fields__fields-block .text-input.linked-form__cf::placeholder {
+  color:var(--palette-text-secondary-light);
+}
+.card-holder__fields .card-budget__input .text-input,.segments-page-item__fields .card-budget__input .text-input {
+  background:none;
+  border:0;
+}
+.card-holder__fields .card-budget__input .text-input:focus,.segments-page-item__fields .card-budget__input .text-input:focus {
+  border-bottom:1px solid var(--edit_border_color);
+  border-top:1px solid transparent;
+}
+.card-holder__fields .linked-form__field .text-input::placeholder,.segments-page-item__fields .linked-form__field .text-input::placeholder {
+  color:var(--palette-placeholder-primary);
+}
+.card-holder__fields .linked-form__field textarea.text-input,.segments-page-item__fields .linked-form__field textarea.text-input {
+  border-top:0;
+}
+.card-holder__fields .linked-form__field .text-input:disabled,.segments-page-item__fields .linked-form__field .text-input:disabled {
+  border-color:transparent;
+  -webkit-text-fill-color:var(--palette-text-primary);
+}
+.card-holder__fields .linked-form__field .date_field.linked-form__cf::placeholder,.card-holder__fields .linked-form__field .text-input.linked-form__cf::placeholder,.segments-page-item__fields .linked-form__field .date_field.linked-form__cf::placeholder,.segments-page-item__fields .linked-form__field .text-input.linked-form__cf::placeholder {
+  color:var(--palette-placeholder-primary);
+}
+.card-merge__pane .card-merge__pane-field.selected>* .date_field,.card-merge__pane .card-merge__pane-field.selected>* .text-input,.card-merge__pane .card-merge__pane-field.selected>* div,.card-merge__pane .card-merge__pane-field.selected>* span {
+  color:var(--palette-text-primary);
+}
+.is_empty.deadline_select__input .text-input {
+  border-color:var(--color-begonia)!important;
+}
+.filter__custom_settings__item .checkboxes_dropdown__label,.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .control--select--list--item,.filter__custom_settings__item .control--suggest--list--item,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head,.filter__custom_settings__item input.text-input {
+  color:var(--palette-text-secondary-dark);
+}
+.filter__custom_settings__item input.text-input::placeholder {
+  color:var(--palette-text-secondary-dark);
+}
+.filter__custom_settings__item .checkboxes_dropdown__label,.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head,.filter__custom_settings__item input.text-input {
+  background:var(--palette-background-primary);
+}
+.filter__custom_settings__item.glow .checkboxes-search__title-wrapper,.filter__custom_settings__item.glow .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item.glow .control--select--button,.filter__custom_settings__item.glow .date_field_wrapper:not(.date_filter__period_range__controls_field) .date_field,.filter__custom_settings__item.glow .date_filter__head,.filter__custom_settings__item.glow .pipeline-select-wrapper.folded .pipeline-select,.filter__custom_settings__item.glow .suggest-manager-filter-users_select,.filter__custom_settings__item.glow input.text-input:not(.checkboxes_dropdown__search-input),.filter__custom_settings__item.glow.filter__custom_settings__item_suggest-manager {
+  border:1px solid #2798d5;
+}
+input.text-input.digital-pipeline__edit-status-input {
+  background:none;
+  border:none;
+  color:var(--palette-text-primary);
+}
+.scoring_settings__variant_input_descr.lead_status.text-input {
+  border-color:transparent;
+}
+.has_enums .scoring_settings__variant_input_descr.text-input[disabled=disabled],.scoring_settings__variant_input_descr.filled.text-input,.scoring_settings__variant_input_descr.lead_status.text-input[disabled=disabled],.scoring_settings__variant_item:not(.has_enums):last-of-type .scoring_settings__variant_input_descr.text-input[disabled=disabled] {
+  color:var(--color-onyx);
+  -webkit-text-fill-color:var(--color-onyx);
+}
+.scoring_settings__variant_item:not(.has_enums):not(:last-of-type) .scoring_settings__variant_input_descr.text-input:not(.lead_status)[disabled=disabled] {
+  color:var(--palette-text-secondary-light);
+  -webkit-text-fill-color:var(--palette-text-secondary-light);
+}
+.mail-action__settings .text-input {
+  border-color:var(--palette-border-primary);
+}
+.mailbox__modal .mailbox-input__second-step.text-input {
+  border:1px solid transparent;
+  border-bottom-color:#4c8bf7;
+  border-left:0;
+  border-right:0;
+}
+.text-input_invalid {
+  border:1px solid #f37575!important;
+}
+.pipeline_leads__quick_add_form.pipeline-item__quick-add .linked-form__add-entity .text-input {
+  background:none;
+  border:none;
+}
+.pipeline-item__quick-add-field .text-input::placeholder {
+  color:rgba(162,167,176,0.502);
+}
+.pipeline-item__quick-add-field .control--select--button,.pipeline-item__quick-add-field button.control--select--button,.pipeline-item__quick-add-field input.text-input {
+  background:none;
+  border:none;
+}
+.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-checkbox .control--select,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-checkbox .control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-checkbox button.control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-checkbox input.text-input,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-radiobutton .control--select,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-radiobutton .control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-radiobutton button.control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-radiobutton input.text-input,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-select .control--select,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-select .control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-select button.control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-select input.text-input {
+  background:linear-gradient(0deg,#fff,#fff),linear-gradient(0deg,#fcfcfc,#fcfcfc),#fff;
+}
+@media print {
+  .card-fields__top-name-input.text-input.text-input-textarea {
+  color:#000!important;
+  }
+}
+@media print {
+  .text-input.text-input-textarea.card-fields__top-name-input.js-textarea-autosize {
+  color:#000!important;
+  }
+}
+.triggers_settings__textarea.text-input {
+  border-color:var(--palette-border-primary);
+}
+.triggers_settings__textarea.text-input.is_empty {
+  border-color:#f37575;
+}
+.dev_api_hash.text-input[readonly=readonly] {
+  background:transparent;
+  border-color:#dfdfdf;
+}
+.safety_settings__section_new .text-input {
+  border-color:var(--palette-border-primary);
+}
+.category_cf__field-value.category_cf__field-value-error .text-input {
+  border-color:red!important;
+}
+.content__support_card .date_field:disabled,.content__support_card .text-input:disabled {
+  background:transparent!important;
+}
+.chat-channels__container .date_field:disabled,.chat-channels__container .text-input:disabled {
+  background:transparent!important;
+}
+.integration-banners__container .date_field:disabled,.integration-banners__container .text-input:disabled {
+  background:transparent!important;
+}

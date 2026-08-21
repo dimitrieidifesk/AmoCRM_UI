@@ -1,0 +1,6 @@
+.card-holder__feed .notes-wrapper .bots .businessbots,.thread-holder__feed .notes-wrapper .bots .businessbots {
+  color:var(--palette-text-secondary-dark);
+}
+.card-holder__feed .notes-wrapper .bots .businessbots-bot a,.thread-holder__feed .notes-wrapper .bots .businessbots-bot a {
+  color:var(--palette-text-secondary-dark);
+}

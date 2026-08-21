@@ -1,0 +1,31 @@
+.feed-search:before {
+  box-shadow:0 5px 10px 0 rgba(255,255,255,0.1);
+}
+.feed-search:after {
+  background:var(--palette-border-default);
+}
+.feed-search:not(.focused) .list-top-search {
+  background:var(--palette-background-default);
+}
+.feed-search:not(.focused) .list-top-search__input::placeholder {
+  color:var(--palette-placeholder-default);
+}
+.feed-search:not(.focused) .list__top__actions {
+  border-left:1px solid var(--palette-border-default);
+}
+.feed-search .list-top-search {
+  border-left:0;
+  border-right:0;
+}
+.feed-search .list-top-search .filter-search {
+  border-left:0;
+  border-right:0;
+  border-top:1px solid var(--palette-border-primary);
+}
+.feed-search .list-top-search__input::placeholder {
+  color:var(--palette-placeholder-primary);
+}
+.feed-search .list__top__actions {
+  background:var(--palette-background-default);
+  border-left:1px solid var(--palette-border-primary);
+}

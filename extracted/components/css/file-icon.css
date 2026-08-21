@@ -1,0 +1,8 @@
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.file-icon {align-items:center;border-radius:1px;display:flex;flex-direction:column;flex-shrink:0;height:24px;justify-content:center;margin-right:13px;overflow:hidden;position:relative;width:18px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.file-icon:before {content:"";height:250%;position:absolute;right:-128%;top:0;transform:rotate(45deg);transform-origin:54% 0;width:350%}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.file-icon:after {border:3px solid transparent;content:"";position:absolute;right:0;top:0}

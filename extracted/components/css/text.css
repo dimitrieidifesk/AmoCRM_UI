@@ -1,0 +1,20 @@
+/* css/67501.css */
+.list-leads-unsorted .list__table .text_pref {color:#999ea5;display:inline;font-size:15px;line-height:18px}
+
+/* css/67501.css */
+.list-leads-unsorted .list__table .text_pref.plug__item__line {display:block;height:3px;margin-top:7px}
+
+/* css/67501.css */
+.list-leads-unsorted .text_pref--not_active {display:none}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.demo_info_block span.text {display:inline-block;margin-left:23px;margin-top:-3px;vertical-align:top}
+
+/* css/chunks/20033.5890995bcfe28200.css */
+#export .export_all,#export .text_link,#export a {color:#1375ab;display:block;margin-bottom:5px;text-align:left;width:100%}
+
+/* css/chunks/20033.5890995bcfe28200.css */
+#export .text_link {display:inline-block;margin-left:100px;width:78%;word-break:break-all}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .l-analytics__pipeline__pie .big__circle .text {color:var(--palette-text-secondary-light);display:block;font-size:13px;width:100%}

@@ -1,0 +1,19 @@
+.desktop .inbox-filter__container .inbox-filter.visible,.inbox-holder .inbox-filter__container .inbox-filter.visible {
+  border:none;
+  border-top:1px solid var(--palette-border-primary);
+}
+.desktop .inbox-filter .filter-search,.inbox-holder .inbox-filter .filter-search {
+  border:none;
+}
+.desktop .inbox-filter .filter-search__inner,.inbox-holder .inbox-filter .filter-search__inner {
+  border-right:none;
+}
+.desktop .inbox-filter .filter-search__left,.inbox-holder .inbox-filter .filter-search__left {
+  border-color:var(--palette-border-primary);
+}
+.desktop .inbox-filter .filter__list__item,.inbox-holder .inbox-filter .filter__list__item {
+  border-color:var(--palette-border-primary);
+}
+.inbox-messaging__wrapper:not(.inbox-messaging__wrapper--global).inbox-filter_open .inbox-messaging-search:after {
+  background:rgba(255,255,255,0.3);
+}

@@ -1,0 +1,6 @@
+.hs-wrapper:not(.hs__wrapper_no-boundary):after,.hs-wrapper:not(.hs__wrapper_no-boundary):before {
+  background:var(--palette-border-primary);
+}
+.dashboard-tile__item_list .hs-wrapper:not(.hs__wrapper_no-boundary):after,.dashboard-tile__item_list .hs-wrapper:not(.hs__wrapper_no-boundary):before {
+  color:#84929f;
+}

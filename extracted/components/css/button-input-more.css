@@ -1,0 +1,65 @@
+/* css/67501.css */
+.button-input-more {position:relative;z-index:10}
+
+/* css/67501.css */
+.button-input-inner .button-input-more-inner,.button-input-more .button-input-more-inner {padding-left:25px}
+
+/* css/67501.css */
+.card-tabs__dots .button-input-more,.list__top__actions:not(.list__top__actions_plain) .button-input-more {position:static}
+
+/* css/67501.css */
+.card-tabs__dots .button-input-more .button-input,.list__top__actions:not(.list__top__actions_plain) .button-input-more .button-input {background:none;border:none}
+
+/* css/67501.css */
+.card-tabs__dots .button-input-more .svg-icon,.list__top__actions:not(.list__top__actions_plain) .button-input-more .svg-icon {position:relative}
+
+/* css/chunks/33311.beffd879f1ac28c3.css */
+.tab-file__item .button-input-more,.tab-file__item .card-fields__top-name-more {z-index:auto}
+
+/* css/chunks/33311.beffd879f1ac28c3.css */
+.tab-file__item .card-fields__top-name-more .button-input-more {align-items:flex-start;display:flex}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-tabs__dots .button-input-more svg {color:var(--palette-text-secondary-dark-green)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-tabs__dots.selected,.card-tabs__dots.selected .button-input-more svg {color:var(--color-white)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-forms__group-toggler-dots .button-input-more,.segments-page-item__fields .linked-forms__group-toggler-dots .button-input-more {margin-top:4px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu,.segments-page-item__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu {background:transparent;border:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner,.segments-page-item__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner {padding:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner .button-input-more-icon,.segments-page-item__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu .button-input-more-inner .button-input-more-icon {position:relative;top:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__top-name-more .button-input-more,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more,.segments-page-item__fields .card-fields__top-name-more .button-input-more {background:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__top-name-more .button-input-more button,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more button,.segments-page-item__fields .card-fields__top-name-more .button-input-more button {background:none;border:none;font-size:0;line-height:1;padding:16px 0 10px 15px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__top-name-more .button-input-more button:hover,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more button:hover,.segments-page-item__fields .card-fields__top-name-more .button-input-more button:hover {background:none;box-shadow:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__top-name-more .button-input-more button.button-input-pressed,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more button.button-input-pressed,.segments-page-item__fields .card-fields__top-name-more .button-input-more button.button-input-pressed {box-shadow:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__top-name-more .button-input-more button .button-input-more-icon,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more button .button-input-more-icon,.segments-page-item__fields .card-fields__top-name-more .button-input-more button .button-input-more-icon {position:relative;top:-3px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__top-name-more .button-input-more button .svg-common--copy-dims,.inbox-messaging-card-header .card-fields__top-name-more .button-input-more button .svg-common--copy-dims,.segments-page-item__fields .card-fields__top-name-more .button-input-more button .svg-common--copy-dims {height:16px;width:14px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.feed-note-file .button-input-more .button-input-with-menu {align-items:center;background:none;border:none;box-shadow:none!important;display:flex;margin:0 -18px 0 0;padding:6px 10px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.feed-note-file .button-input-more .button-input__context-menu {left:auto;padding:0;right:0;top:24px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.feed-note-file .button-input-more .button-input-more-icon {position:static;transform:scale(.82)}

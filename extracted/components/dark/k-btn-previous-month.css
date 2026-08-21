@@ -1,0 +1,16 @@
+.kalendae .k-btn-next-month,.kalendae .k-btn-previous-month {
+  border-right:1.3px solid;
+  border-top:1.3px solid;
+}
+.dashboard-skin__amo .dashboard__togglers-kalendae .k-btn-next-month,.dashboard-skin__amo .dashboard__togglers-kalendae .k-btn-previous-month {
+  border-color:#fff;
+}
+.dashboard-skin__black .dashboard__togglers-kalendae .k-btn-next-month,.dashboard-skin__black .dashboard__togglers-kalendae .k-btn-previous-month {
+  border-color:#fff;
+}
+.dashboard-skin__white .dashboard__togglers-kalendae .k-btn-next-month,.dashboard-skin__white .dashboard__togglers-kalendae .k-btn-previous-month {
+  border-color:#192e3f;
+}
+.dashboard-skin__violet .dashboard__togglers-kalendae .k-btn-next-month,.dashboard-skin__violet .dashboard__togglers-kalendae .k-btn-previous-month {
+  border-color:#fff;
+}

@@ -1,0 +1,26 @@
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-btn-next-month,.kalendae .k-btn-previous-month {border-right:1.3px solid;border-top:1.3px solid;cursor:pointer;height:7px;margin:12px 10px 10px;position:absolute;top:-8px;width:7px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-btn-previous-month {left:-2px;transform:rotate(-135deg)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-first-month .k-btn-next-month,.kalendae .k-first-month .k-btn-next-year,.kalendae .k-last-month .k-btn-previous-month,.kalendae .k-last-month .k-btn-previous-year,.kalendae .k-middle-month .k-btn-next-month,.kalendae .k-middle-month .k-btn-next-year,.kalendae .k-middle-month .k-btn-previous-month,.kalendae .k-middle-month .k-btn-previous-year,.kalendae .k-title.k-disable-year-nav .k-btn-next-year,.kalendae .k-title.k-disable-year-nav .k-btn-previous-year {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae .k-title.k-disable-year-nav .k-btn-previous-month {left:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.kalendae.k-disable-next-month-btn .k-btn-next-month,.kalendae.k-disable-next-year-btn .k-btn-next-year,.kalendae.k-disable-previous-month-btn .k-btn-previous-month,.kalendae.k-disable-previous-year-btn .k-btn-previous-year {display:none}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__amo .dashboard__togglers-kalendae .k-btn-next-month,.dashboard-skin__amo .dashboard__togglers-kalendae .k-btn-previous-month {border-color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__black .dashboard__togglers-kalendae .k-btn-next-month,.dashboard-skin__black .dashboard__togglers-kalendae .k-btn-previous-month {border-color:#fff}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .dashboard__togglers-kalendae .k-btn-next-month,.dashboard-skin__white .dashboard__togglers-kalendae .k-btn-previous-month {border-color:#192e3f}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__violet .dashboard__togglers-kalendae .k-btn-next-month,.dashboard-skin__violet .dashboard__togglers-kalendae .k-btn-previous-month {border-color:#fff}

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>imBox: строка фильтра — amoCRM</title>
+<link rel="stylesheet" href="imbox-filter.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>imBox: строка фильтра</b>
+  <span>imbox · .search-container-wrapper · вариантов: 1</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol fill="currentColor" viewBox="0 0 16 15" id="common--filter-search" xmlns="http://www.w3.org/2000/svg"><defs><style>.agucls-1{fill-rule:evenodd}</style></defs><path id="aguSearch" class="agucls-1" d="M818.493 273.994a6.5 6.5 0 116.5-6.5 6.5 6.5 0 01-6.5 6.5zm0-11.007a4.506 4.506 0 104.5 4.506 4.5 4.5 0 00-4.5-4.506zm9.516 12.124l-.893.9-3.108-2.633 1.381-1.388z" transform="translate(-812 -261)"></path></symbol><symbol fill="currentColor" viewBox="0 0 13 3" id="controls--button-more" xmlns="http://www.w3.org/2000/svg"><defs><style>.aldcls-1{fill-rule:evenodd}</style></defs><path id="aldmore" class="aldcls-1" d="M2134 268.5a1.5 1.5 0 11-1.5 1.5 1.5 1.5 0 011.5-1.5zm5 0a1.5 1.5 0 11-1.5 1.5 1.5 1.5 0 011.5-1.5zm5 0a1.5 1.5 0 11-1.5 1.5 1.5 1.5 0 011.5-1.5z" transform="translate(-2132.5 -268.5)"></path></symbol><symbol fill="none" viewBox="0 0 13 14" id="common--unmute" xmlns="http://www.w3.org/2000/svg"><path d="M1.389 9.625h2.17l3.383 3.265a.395.395 0 00.423.082.375.375 0 00.24-.347V1.375a.375.375 0 00-.24-.346.398.398 0 00-.423.081L3.559 4.375h-2.17A.382.382 0 001 4.75v4.5c0 .207.174.375.389.375zm.388-4.5H3.72c.103 0 .202-.04.274-.11l2.834-2.734v9.439L3.994 8.985a.396.396 0 00-.274-.11H1.777v-3.75z" fill="#939b9e" stroke="#939b9e" stroke-width=".2"></path><path d="M9.5 5s.5 1 .5 2-.5 2-.5 2M11.5 3s1 2 1 4-1 4-1 4" stroke="#939b9e" stroke-width=".8" stroke-linecap="round"></path></symbol><symbol fill="none" viewBox="0 0 13 14" id="common--mute" xmlns="http://www.w3.org/2000/svg"><path d="M1.389 9.625h2.17l3.383 3.265a.395.395 0 00.423.082.375.375 0 00.24-.347V1.375a.375.375 0 00-.24-.346.398.398 0 00-.423.081L3.559 4.375h-2.17A.382.382 0 001 4.75v4.5c0 .207.174.375.389.375zm.388-4.5H3.72c.103 0 .202-.04.274-.11l2.834-2.734v9.439L3.994 8.985a.396.396 0 00-.274-.11H1.777v-3.75z" fill="#939b9e" stroke="#939b9e" stroke-width=".2"></path><path d="M8.496 8.953c.076.073.175.11.275.11.1 0 .199-.037.275-.11l1.473-1.423 1.474 1.423c.076.073.175.11.275.11.1 0 .198-.037.274-.11a.366.366 0 000-.53L11.07 7l1.473-1.422a.366.366 0 000-.53.398.398 0 00-.549 0L10.519 6.47 9.046 5.047a.398.398 0 00-.55 0 .366.366 0 000 .53L9.97 7 8.496 8.422a.366.366 0 000 .53z" fill="#939b9e"></path></symbol><symbol viewBox="0 0 11 11" id="common--multiactions" xmlns="http://www.w3.org/2000/svg"><defs><style>.ahrcls-1{fill:#4c8bf7}</style></defs><g id="ahrLayer_2" data-name="Layer 2"><g id="ahrLayer_1-2" data-name="Layer 1"><path class="ahrcls-1" transform="rotate(-90 5.5 10.5)" d="M5 5h1v11H5z"></path><path class="ahrcls-1" d="M11 .7L3.97 7.73 0 3.76l.7-.71 3.27 3.27L10.29 0l.71.7z"></path></g></g></symbol><symbol fill="none" viewBox="0 0 11 9" id="common--sort-check" xmlns="http://www.w3.org/2000/svg"><path d="M11 1.2L3.97 8.23 0 4.26l.7-.71 3.27 3.27L10.29.5l.71.7z" fill="#4C8BF7"></path></symbol></svg>
+<!-- imBox: строка фильтра — вариант 1 (imbox, .search-container-wrapper) -->
+<div class="inbox-holder inbox-holder_hidden demo-wrap"><div class="inbox-wrapper demo-wrap"><div class="aside aside-inbox demo-wrap"><div class="aside__inner demo-wrap"><div class="search-container-wrapper "> 
+  
+  <form class="search-container " onsubmit="return false">
+    <div class="search-options" id="search-options">
+      <div class="list-top-search__preset" id="search_filter_preset"></div>
+      <div class="search-options-wrapper">
+        <div class="search-options-wrapper__list"></div>
+      </div>
+    </div>
+
+    <div class="button__filter ">
+      <input type="text" class="search-container__input js-inbox-search" autocomplete="off" placeholder="Найти">
+
+                    
+      <svg class="aside-top-search__icon svg-icon svg-common--filter-search-dims">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--filter-search"></use>
+      </svg>
+    </div>
+
+    <span class="js-search-inbox-clear aside-clear-button hidden">
+      <span class="icon icon-inline icon-search-cancel"></span>
+    </span>
+
+    
+              
+    
+    
+              
+    
+    
+    
+    
+    <div class="counter-container">
+          </div>
+
+          <div class="search-more">
+          <div class="button-input-wrapper search-more__button-wrapper">
+    <button type="button" class="button-input  button-input-with-menu  search-more__button" tabindex="" title="Button_more">
+              <span class="button-input-inner  search-more__inner-icon">          
+          <svg class="svg-icon svg-controls--button-more-dims"><use xlink:href="#controls--button-more"></use></svg>
+          
+          
+                  </span>          </button>
+
+	    <ul class="button-input__context-menu ">
+      <li class="button-input__context-menu__item  element__ js-inbox-mute" id="">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+  <span class="button-input__context-menu__item__icon-container">
+    
+    
+              
+          
+      <svg class="button-input__context-menu__item__icon svg-icon svg-common--unmute-dims" style="display: none;">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--unmute"></use>
+      </svg>
+    <svg class="button-input__context-menu__item__icon svg-icon svg-common--mute-dims ">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--mute"></use>
+      </svg>
+      </span>
+
+
+<span class="button-input__context-menu__item__text ">Отключить звук</span>
+                  </div>
+          </li>
+      <li class="button-input__context-menu__item  element__ js-inbox-multiactions" id="">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+  <span class="button-input__context-menu__item__icon-container">
+    
+    
+              
+          <svg class="button-input__context-menu__item__icon svg-icon svg-common--multiactions-dims ">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--multiactions"></use>
+      </svg>
+      </span>
+
+
+<span class="button-input__context-menu__item__text ">
+      Массовые действия
+  </span>
+                  </div>
+          </li>
+      <li class="button-input__context-menu__item  element__ search-more__item-header" id="">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+
+
+<span class="button-input__context-menu__item__text ">
+      Сортировка
+  </span>
+                  </div>
+          </li>
+      <li class="button-input__context-menu__item  element__ js-read-sort js_toggle_sort" id="" data-sort-by="unread_first" data-sort-type="false">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+
+
+<span class="button-input__context-menu__item__text ">
+      Сначала новые
+  </span>
+    <svg class="button-input__context-menu__item__icon svg-icon svg-common--sort-check-dims svg-icon__context">
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--sort-check"></use>
+  </svg>
+                  </div>
+          </li>
+      <li class="button-input__context-menu__item  element__ js-read-sort js_toggle_sort" id="" data-sort-by="unread_first" data-sort-type="true">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+
+
+<span class="button-input__context-menu__item__text ">
+      Cначала непрочитанные
+  </span>
+    <svg class="button-input__context-menu__item__icon svg-icon svg-common--sort-check-dims svg-icon__context">
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--sort-check"></use>
+  </svg>
+                  </div>
+          </li>
+      <li class="button-input__context-menu__item  element__ js-read-sort js_toggle_sort" id="" data-sort-by="starred_first" data-sort-type="true">
+              <div class="button-input__context-menu__item__inner">
+          
+                      
+
+
+<span class="button-input__context-menu__item__text ">
+      Избранные
+  </span>
+    <svg class="button-input__context-menu__item__icon svg-icon svg-common--sort-check-dims svg-icon__context">
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--sort-check"></use>
+  </svg>
+                  </div>
+          </li>
+  </ul>
+	</div>
+      </div>
+      </form>
+
+  <div class="inbox-filter__container"></div>
+  <div class="inbox-filter__overlay"></div>
+</div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

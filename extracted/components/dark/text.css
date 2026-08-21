@@ -1,0 +1,9 @@
+.list-leads-unsorted .list__table .text_pref {
+  color:#999ea5;
+}
+#export .export_all,#export .text_link,#export a {
+  color:#1375ab;
+}
+.analytics__pipeline .l-analytics__pipeline__pie .big__circle .text {
+  color:var(--palette-text-secondary-light);
+}

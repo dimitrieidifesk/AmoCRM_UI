@@ -1,0 +1,32 @@
+/* css/67501.css */
+.column .l-items_counter-plug,.r-by-activities-col-plug .l-header {padding-left:15px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__1 .l-header,.b-table__1 .l-items_counter,.b-table__1 .l-items_price {display:block;padding-left:18px;width:100%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__1 .l-items_price {display:block}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__1 .l-lift .l-items_counter .title {color:var(--palette-text-primary);font-size:42px;font-weight:300;height:48px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.b-table__1 .l-items_price .title {color:#676e79;font-size:15px;height:25px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .b-table__4 .column .l-content .l-lift.static-lift .l-items_counter .title {white-space:normal}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_counter,.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_price {display:block;padding-left:15px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_counter .title,.analytics__pipeline .b-table__4 .column .l-content .l-lift .l-items_price .title {color:var(--palette-text-primary);font-family:Open Sans,sans-serif;font-size:16px;font-weight:300}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.l-items_counter {display:inline-block}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.lt-analytics__purchases .l-lift .l-items_counter {margin-left:-3px;opacity:0;transition:opacity .3}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.lt-analytics__purchases .l-lift .l-items_price {opacity:0;transition:opacity .3}

@@ -1,0 +1,3 @@
+.hs-fixed-header .pipeline_status__head_title,.list-customers .pipeline_status__head_title,.list-pipeline .pipeline_status__head_title,.list-todo-line .pipeline_status__head_title {
+  color:var(--palette-text-primary);
+}

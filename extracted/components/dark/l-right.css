@@ -1,0 +1,6 @@
+.analytics__pipeline .pipeline__first .l-right {
+  background:var(--palette-background-default);
+}
+.analytics__pipeline .analytics__pipeline__circle .l-right .l-inner .subcaption {
+  color:var(--palette-text-primary);
+}

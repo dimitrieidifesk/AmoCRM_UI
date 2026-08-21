@@ -1,0 +1,104 @@
+<!-- Пресеты фильтра — вариант 1 (leads-filter-open, .filter-search__left) -->
+<div class="list__body-right list__body-right_has-footer demo-wrap"><div class="list__body-right__top demo-wrap"><div class="list-top-search list-top-search-responsive demo-wrap"><div class="js-filter-sidebar filter-search filter-search-multifilter filter-search_two-pane visible demo-wrap"><div class="filter-search__wrapper custom-scroll demo-wrap"><div class="filter-search__inner demo-wrap"><div class="filter-search__left">
+        <ul class="filter-search__list js-filter-list" id="filter_list">
+                          
+
+                          <li class="filter__list__item filter__list__item-system-preset filter__list__item-system-can-edit filter__list__item-default  js-filter__common_settings__item-sortable js-filter-preset-link filter__list__item-selected" title="Открытые сделки" data-id="120994554" data-sort="1" data-preset-key="all">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?skip_filter=Y" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Открытые сделки</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: block;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Только мои сделки" data-id="120994558" data-sort="2" data-preset-key="my">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[main_user][]=11594366&amp;filter[!status_id][]=142&amp;filter[!status_id][]=143&amp;useFilter=y&amp;sel=my" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Только мои сделки</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Успешно завершенные" data-id="120994562" data-sort="3" data-preset-key="complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[status_id][]=142&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Успешно завершенные</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Нереализованные сделки" data-id="120994566" data-sort="4" data-preset-key="bad_complited">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[status_id][]=143&amp;filter[tags_logic]=or&amp;useFilter=y&amp;sel=bad_complited" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Нереализованные сделки</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки без задач" data-id="120994570" data-sort="5" data-preset-key="leads_without_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[tasks][]=no_tasks&amp;useFilter=y&amp;sel=leads_without_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-yellow filter__list__item__icon" title="Сделки без задач"></span><span class="filter__list__item__inner">Сделки без задач</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                                    <li class="filter__list__item filter__list__item-system-preset    js-filter__common_settings__item-sortable js-filter-preset-link " title="Сделки c просроченными задачами" data-id="120994574" data-sort="6" data-preset-key="leads_with_failed_tasks">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/list/?filter[tasks][]=failed_tasks&amp;useFilter=y&amp;sel=leads_with_failed_tasks" class="js-navigate-link filter__list__item__link">
+                              <span class="icon icon-inline icon-clock-red filter__list__item__icon" title="Сделки c просроченными задачами"></span><span class="filter__list__item__inner">Сделки c просроченными задачами</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit" style="display: none;">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+                          <li class="filter__list__item    filter__common_settings__item-trash js-filter__common_settings__item-sortable js-filter-preset-link " title="Удаленные" data-id="" data-sort="1006" data-preset-key="recycle_bin">
+        <span class="filter_items__handle">
+          <span class="icon icon-v-dots"></span>
+        </span>
+
+        
+        <a href="/leads/trash/" class="js-navigate-link filter__list__item__link">
+                    <span class="filter__list__item__inner">Удаленные</span>
+        </a>
+        <span class="filter_items__edit filter_items__system-edit">
+           <span class="filter_items__edit__btn"><span class="icon icon-pencil"></span></span><span class="filter_items__edit__save"><span class="icon icon-accept-green"></span></span>
+        </span>
+      </li>
+            
+  <li class="filter__list__item filter__list__item-save js-filter-save hidden" title="Сохранить">
+    <a href="#" class="js-navigate-link filter__list__item__link">
+      <span class="filter__list__item__inner">Сохранить</span>
+    </a>
+  </li>
+                </ul>
+      </div></div></div></div></div></div></div>

@@ -1,0 +1,9 @@
+.unsorted_analytics .moved_to_lead .progress-bar {
+  background:linear-gradient(90deg,#87c3fd,#afd7fd);
+}
+.unsorted_analytics .moved_to_lead .progress-bar:before {
+  border-top:32px solid #87c3fd;
+}
+.unsorted_analytics .unsorted_analytics_right .moved_to_lead .percent:after {
+  border-top:1px dotted #dadedf;
+}

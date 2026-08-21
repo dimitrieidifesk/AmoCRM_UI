@@ -1,0 +1,17 @@
+/* css/67501.css */
+html.h-widgets-closed .card-widgets-sidebar.card-widgets {width:265px}
+
+/* css/67501.css */
+html.h-widgets-closed .card-widgets__top__icon.icon-widgets-toggler,html.h-widgets-closed .js-widgets-active .card-widgets__promo,html.h-widgets-closed .js-widgets-active .card-widgets__top__icon.icon-widgets-toggler-off {display:none}
+
+/* css/67501.css */
+html.h-widgets-closed .card-widgets__top__icon.icon-widgets-toggler-off,html.h-widgets-closed .js-widgets-active .card-widgets__top__icon.icon-widgets-toggler {display:inline-block}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+html:not(.h-widgets-closed) .inbox-messaging-card-holder.js-widgets-active .inbox-messaging-card-header {right:272px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+html:not(.h-widgets-closed) .card-holder_fake.js-has-widgets.js-widgets-active {padding-right:265px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+html:not(.h-widgets-closed) .card-holder.js-widgets-active {padding-right:265px}

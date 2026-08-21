@@ -1,0 +1,37 @@
+.k-in-month.k-active~.k-out-of-month {
+  color:var(--palette-text-secondary-light);
+}
+.k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6),.kalendae .k-days span.k-selected.k-active {
+  background:var(--palette-kalendae-active-element);
+}
+.dashboard__togglers-kalendae.kalendae .k-days span.k-selected.k-active:before,.dashboard__togglers-kalendae.kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6):before,.dashboard__togglers-kalendae.kalendae .k-range.k-today.k-active:before {
+  border:1px solid;
+}
+.dashboard-skin__amo .dashboard__togglers-kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6),.dashboard-skin__amo .dashboard__togglers-kalendae .k-range.k-today.k-active,.dashboard-skin__amo .dashboard__togglers-kalendae span.k-selected.k-active {
+  background:#9da6ac;
+  color:#192e3f;
+}
+.dashboard-skin__amo .dashboard__togglers-kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6):before,.dashboard-skin__amo .dashboard__togglers-kalendae span.k-selected.k-active:before {
+  border-color:#fff;
+}
+.dashboard-skin__black .dashboard__togglers-kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6),.dashboard-skin__black .dashboard__togglers-kalendae .k-range.k-today.k-active,.dashboard-skin__black .dashboard__togglers-kalendae span.k-selected.k-active {
+  background:#b3b3b3;
+  color:#192e3f;
+}
+.dashboard-skin__black .dashboard__togglers-kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6):before,.dashboard-skin__black .dashboard__togglers-kalendae span.k-selected.k-active:before {
+  border-color:#fff;
+}
+.dashboard-skin__white .dashboard__togglers-kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6),.dashboard-skin__white .dashboard__togglers-kalendae .k-range.k-today.k-active,.dashboard-skin__white .dashboard__togglers-kalendae span.k-selected.k-active {
+  background:#e3eeff;
+  color:#192e3f;
+}
+.dashboard-skin__white .dashboard__togglers-kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6):before,.dashboard-skin__white .dashboard__togglers-kalendae span.k-selected.k-active:before {
+  border-color:#0054e0;
+}
+.dashboard-skin__violet .dashboard__togglers-kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6),.dashboard-skin__violet .dashboard__togglers-kalendae .k-range.k-today.k-active,.dashboard-skin__violet .dashboard__togglers-kalendae span.k-selected.k-active {
+  background:#c3c6e2;
+  color:#192e3f;
+}
+.dashboard-skin__violet .dashboard__togglers-kalendae .k-range.k-in-month.k-active+span.k-selected.k-active:nth-child(7n-6):before,.dashboard-skin__violet .dashboard__togglers-kalendae span.k-selected.k-active:before {
+  border-color:#fff;
+}

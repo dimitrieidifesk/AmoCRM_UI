@@ -1,0 +1,8 @@
+/* css/67501.css */
+.icon.icon-delete-trash {background-position:0 -451px;height:13px;width:12px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.role_toggler_wrapper #editing .icon-accept-green,.role_toggler_wrapper #editing .icon-delete-trash {cursor:pointer;margin-bottom:5px;margin-left:3px!important;vertical-align:middle}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+#statuses_form_wrapper .content__account__note.bottom .ui-sortable .status .button-delete.remove-status-variant .icon-delete-trash {display:inline-block;height:12px;width:11px}

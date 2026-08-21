@@ -1,0 +1,137 @@
+/* css/67501.css */
+.auth-log-plug .cell-head {border-bottom:1px solid #e9eaeb}
+
+/* css/67501.css */
+.cell-head {border-top:0;color:var(--palette-text-secondary-light);padding:0}
+
+/* css/67501.css */
+.cell-head:last-child .cell-head__inner {border-right:0}
+
+/* css/67501.css */
+.cell-head:first-child .cell-head__inner-content {padding-left:0}
+
+/* css/67501.css */
+.cell-head_sorted .cell-head__title {color:var(--head_cell_sorted_color)}
+
+/* css/67501.css */
+.cell-head_sorted .cell-head__icon {display:flex}
+
+/* css/67501.css */
+.cell-head_sorted .cell-head__icon-sortable {border-bottom-color:var(--head_cell_sorted_color);border-right-color:var(--head_cell_sorted_color);display:flex}
+
+/* css/67501.css */
+.cell-head_filtered {background:var(--palette-background-primary);transition:background .2s ease}
+
+/* css/67501.css */
+.cell-head_filtered .cell-head__title {color:var(--head_cell_filtered_color)}
+
+/* css/67501.css */
+.cell-head_filtered .cell-head__icon {background:var(--palette-background-primary);display:flex}
+
+/* css/67501.css */
+.cell-head_filtered .cell-head__icon-sortable {border-bottom-color:var(--head_cell_filtered_color);border-right-color:var(--head_cell_filtered_color)}
+
+/* css/67501.css */
+.cell-head_filtered.cell-head_filter-opened .cell-head__icon-sortable {display:flex}
+
+/* css/67501.css */
+.cell-head_filtered:not(.cell-head_filter-opened) .cell-head__icon-sortable {display:none}
+
+/* css/67501.css */
+.cell-head_filtered:not(.cell-head_filter-opened) .cell-head__icon-close {display:block;fill:var(--head_cell_filtered_color)}
+
+/* css/67501.css */
+.cell-head_filtered:not(.cell-head_filter-opened) .cell-head__icon-close:after {content:"";display:block;height:20px;left:50%;position:absolute;top:50%;transform:translate(-50%,-50%);width:20px}
+
+/* css/67501.css */
+.ui-placeholder+.cell-head .cell-head__inner {border-left:1px solid #e9eaeb}
+
+/* css/67501.css */
+.cell-head>.ui-resizable-handle {cursor:col-resize;display:block;height:38px;position:absolute;right:-11px;top:4px;width:22px;z-index:54}
+
+/* css/67501.css */
+.list-leads-unsorted .cell-head .content-table__item__inner:before {display:none}
+
+/* css/67501.css */
+.unsorted__list__body__holder .list-row-head:first-child>.cell-head:nth-child(2) {display:table-cell;width:24.7%;z-index:20}
+
+/* css/67501.css */
+.unsorted__list__body__holder .list-row-head>.cell-head.list-row__cell-template-id {width:32px}
+
+/* css/67501.css */
+.list__table-no-items .list-row__cell-template-id+.cell-head .content-table__item__inner .cell-head__title {padding-left:4px}
+
+/* css/67501.css */
+.cell-head.list-row__cell-template-id .cell-head__inner {border-right:0}
+
+/* css/67501.css */
+.cell-head.list-row__cell-template-id .icon-checkbox-checked:before {height:59px;top:-20px}
+
+/* css/67501.css */
+.list-row__cell-template-id+.cell-head .cell-head__resize-ghost {left:-38px}
+
+/* css/67501.css */
+html.explorer .list-row__cell-template-id:not(.cell-head) .control-checkbox {transform:none}
+
+/* css/67501.css */
+.content__table-show-settings-showed .list-row__cell-template-id+.cell-head .cell-head__resize-ghost {left:0}
+
+/* css/67501.css */
+.content__table-show-settings .cell-head {color:var(--palette-text-primary);cursor:move;text-align:left!important}
+
+/* css/chunks/27873.3fccd430697d3d66.css */
+.a17d8df0c .list-row__cell:not(.cell-head):first-child {border-left:1px solid var(--palette-border-primary)}
+
+/* css/chunks/27873.3fccd430697d3d66.css */
+.a17d8df0c .list-row__cell:not(.cell-head):first-child,.a17d8df0c .list-row__cell:not(.cell-head):last-child {border-right:1px solid var(--palette-border-primary)}
+
+/* css/chunks/27873.3fccd430697d3d66.css */
+.a17d8df0c .list-row__cell:not(.cell-head):first-child:has([data-section-row]) {border-right:0}
+
+/* css/chunks/27873.3fccd430697d3d66.css */
+.a17d8df0c .list-row:last-child .list-row__cell:not(.cell-head) {border-bottom:1px solid var(--palette-border-primary)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__amo .dashboard-tile__item_list .cell-head {color:hsla(0,0%,93%,.5)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__black .dashboard-tile__item_list .cell-head {color:hsla(0,0%,93%,.5)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__white .dashboard-tile__item_list .cell-head {color:rgba(33,53,67,.5)}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-skin__violet .dashboard-tile__item_list .cell-head {color:hsla(0,0%,93%,.5)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.safety_settings__cleaning_rules .list-row .cell-head {background:var(--palette-background-primary);z-index:102}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.left-menu-settings__list .cell-head[data-field-code] .cell-head__title {line-height:15px;max-width:120px;min-width:120px;overflow:visible}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.left-menu-settings__list .cell-head[data-field-code]:after {background:var(--palette-background-primary);bottom:0;content:"";display:block;height:12px;position:absolute;right:1px;width:calc(100% - 10px);z-index:1}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.left-menu-settings__list .cell-head[data-field-code=role_all_users] {min-width:200px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.left-menu-settings__list .cell-head[data-field-code=add_role] {min-width:40px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.left-menu-settings__list .cell-head[data-field-code=add_role] .cell-head__title {max-height:100%;min-width:auto;padding-left:2px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.leftMenuSettingsV2 .cell-head[data-field-code=role_all_users] .cell-head__title {max-width:unset}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.leftMenuSettingsV2 .cell-head[data-field-code=add_role] {min-width:210px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.leftMenuSettingsV2 .cell-head[data-field-code=menu_item_names] {min-width:400px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.leftMenuSettingsV2 .cell-head[data-field-code] .cell-head__title {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.communications__agents .list-row .cell-head,.communications__ai_knowledge_base-wrapper .list-row .cell-head,.communications__bots .list-row .cell-head,.communications__helpbot .list-row .cell-head,.communications__list .list-row .cell-head,.communications__onlinechats .list-row .cell-head,.communications__templates .list-row .cell-head {background:var(--palette-background-primary);z-index:102}

@@ -1,0 +1,98 @@
+/* css/67501.css */
+.button-input-inner {display:inline-flex;position:relative;vertical-align:middle}
+
+/* css/67501.css */
+.button-input-inner--ellipsis {max-width:100%}
+
+/* css/67501.css */
+.button-input-inner--ellipsis .button-input-inner__text {overflow:hidden;text-overflow:ellipsis}
+
+/* css/67501.css */
+.button-input-inner .icon,.button-input-inner .svg-icon {margin-right:7px}
+
+/* css/67501.css */
+.button-input.button-input-disabled .button-input-inner {padding:0}
+
+/* css/67501.css */
+.button-input.button-input-loading .button-input-inner,.button-input.button-input-saved .button-input-inner {visibility:hidden}
+
+/* css/67501.css */
+.button-input-inner .button-input-more-inner,.button-input-more .button-input-more-inner {padding-left:25px}
+
+/* css/67501.css */
+.card-tabs__dots .button-input:not(does-not-exist) .button-input-inner,.card-tabs__dots button.button-input .button-input-inner,.card-tabs__dots input.button-input .button-input-inner,.list__top__actions:not(.list__top__actions_plain) .button-input:not(does-not-exist) .button-input-inner,.list__top__actions:not(.list__top__actions_plain) button.button-input .button-input-inner,.list__top__actions:not(.list__top__actions_plain) input.button-input .button-input-inner {align-items:center;display:flex;height:100%;line-height:1;padding:0}
+
+/* css/67501.css */
+.drive-field__download-btn-inner.button-input-inner {transform:translateY(1px)}
+
+/* css/67501.css */
+.drive-field__download-btn-inner.button-input-inner .svg-icon {margin-right:3px}
+
+/* css/67501.css */
+.sidebar-expanded .content__top__action__btn-more .button-input-inner {padding-left:15px}
+
+/* css/chunks/13224.cbea161cf8b4108d.css */
+.notes-adding__button .button-input-inner {margin-top:4px}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__helpbot-import-start .button-input-inner {display:flex}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__helpbot-import-start .button-input-inner svg {fill:var(--color-white);margin-right:8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper_first-task .card-task__actions .feed-note__button .button-input-inner {width:100%}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.unsorted-actions-card__action .button-input-inner {align-items:center;display:flex}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.google-button .button-input-inner {align-items:center;display:inline-flex}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.modal-export-complete .button-input-inner {flex-direction:row-reverse}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__logs-bots-button .button-input-inner {max-width:100%}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__logs-bots-button .button-input-inner .segments-page-item__logs-bots-button-remove-icon {margin:0 0 0 7px}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-search__events .button-input-inner {display:flex}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-bubble_create-and-send-from .digital-pipeline__trigger-profile-settings-container .digital-pipeline__trigger-button-form-init .button-input-inner .svg-icon {height:23px;margin:-6px 9px -5px -4px;width:23px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.dp-sources__add-source-button .button-input-inner {align-items:center}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.mailbox_source__footer .button-input-inner .icon {margin-right:10px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.nav_tabs .mailparser-info.mailparser-info_with-button .mailparser-info__button .button-input-inner {display:flex;flex-direction:row-reverse}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton__settings-delete-widget .button-input-inner {align-items:baseline}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton-qrcode__button .button-input-inner {flex-direction:row-reverse}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.button-input.revenue_switcher_button.revenue_switcher_button__right .button-input-inner {margin-top:2px;transform:rotate(180deg)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.button-input.revenue_switcher_button.revenue_switcher_button__left .button-input-inner {margin-top:2px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integrations-plug__buttons>button .button-input-inner,.user-integrations__buttons>button .button-input-inner {align-items:center;display:flex;font-size:0;height:13px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.widget-category-wrapper .button-input-inner {position:relative}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.sched_report_edit_button .button-input-inner {font-size:13px;font-weight:500}
+
+/* css/chunks/settings_redesign.ca6f886916a3aec9.css */
+.modal-redesign-beta-confirm .modal-body__actions__save.button-input_blue .button-input-inner,.modal-redesign-beta-confirm .modal-body__actions__save.button-input_blue .button-input-inner__text {color:#fff}

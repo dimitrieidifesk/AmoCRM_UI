@@ -1,0 +1,2906 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Колонка воронки — amoCRM</title>
+<link rel="stylesheet" href="kanban-column.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Колонка воронки</b>
+  <span>leads-pipeline · .pipeline_status · вариантов: 2</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol viewBox="0 0 10 10" id="leads--unsorted-sip" xmlns="http://www.w3.org/2000/svg"><defs><style>.awqcls-1{fill-rule:evenodd}</style></defs><path id="awqCall" class="awqcls-1" d="M63 592h1.875a1.9 1.9 0 011.625 2.044v1.635a2.014 2.014 0 01-.927 1.721 5.7 5.7 0 00.864 1.163 5.85 5.85 0 001.163.863 2.015 2.015 0 011.72-.926h1.635A1.9 1.9 0 0173 600.125V602a9.589 9.589 0 01-10-10z" transform="translate(-63 -592)"></path></symbol><symbol viewBox="0 0 12 10" id="leads--unsorted-mail" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M11 10H1a1 1 0 01-1-1V3.543l1 1V9h10V4.605l1-1V9a1 1 0 01-1 1zm0-6.865L5.979 6.572l-4.965-3.43L0 2.129V1a1 1 0 011-1h10a1 1 0 011 1v1.191l-1 1v-.056zM11 1H1v.78l5.008 3.41L11 1.78V1z"></path></symbol><symbol viewBox="0 0 11 10" id="leads--unsorted-forms" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M1 0h9a1 1 0 011 1v7.5a1 1 0 01-1 1H1a1 1 0 01-1-1V1a1 1 0 011-1zm.5 2.5v-1H7v1H1.5zm0 2.5V4h8v1h-8zm0 2.5v-1h8v1h-8z"></path></symbol><symbol viewBox="0 0 12 11" id="leads--unsorted-chats" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.256 8.93L7.185 11V9.553c-.08.004-.159.012-.24.012H5.034a4.544 4.544 0 010-9.087h1.913a4.54 4.54 0 012.31 8.451zM3.598 4.303a.717.717 0 100 1.435.717.717 0 000-1.435zm2.391 0a.717.717 0 100 1.435.717.717 0 000-1.435zm2.391 0a.717.717 0 100 1.435.717.717 0 000-1.435z"></path></symbol><symbol viewBox="0 0 16 16" id="digital_pipeline--chat_tail" xmlns="http://www.w3.org/2000/svg"><use xlink:href="#apapath0_fill" transform="matrix(-.29237 -.9563 .95534 -.2955 1.46 17.49)" fill="currentColor"></use><defs><path id="apapath0_fill" d="M1.572 0c.414 3.62 2.86 6.539 5.333 7.287 9.903 3.693 4.765 9.13 4.765 9.13s-3.456 2.063-7.575-1.57C-1.625 9.8-.221 5.62 1.572 0z"></path></defs></symbol><symbol viewBox="0 -1 10 14" fill="none" id="common--trash" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M0 2.5a1 1 0 011-1h8a1 1 0 011 1H0zm3-2a.5.5 0 01.5-.5h3a.5.5 0 01.5.5V1H3V.5zm1 3l.5 6.5h-1L3 3.5h1zm2 0h1L6.5 10h-1L6 3.5zm-4.045 6.71l.105.79h5.915l.105-.79.665-6.71H9.88L9 11a1 1 0 01-1 1H2a1 1 0 01-1-1L.115 3.5h1.17l.67 6.71z" fill="#F26E6E"></path></symbol><symbol preserveAspectRatio="xMidYMid" viewBox="0 0 33 18" id="common--linking-chain" xmlns="http://www.w3.org/2000/svg"><defs><style>.ahjcls-1{fill:#508ef4;fill-rule:evenodd}</style></defs><path d="M22.5 18C16.701 18 12 13.971 12 9c0-.33-.001-.659.061-.976C12.06 7.987 14.864 8.058 15 8c0 4.39 3.358 7 7.5 7 4.142 0 7.5-2.686 7.5-6s-3.358-6-7.5-6c-.466 0-1.057-.065-1.5 0 .094.006.063-2.937.042-2.914C21.519.029 22.005 0 22.5 0 28.299 0 33 4.029 33 9s-4.701 9-10.5 9zm-1.561-8.024C20.94 10.013 18 9.984 18 10c0-4.39-3.358-7-7.5-7C6.358 3 3 5.686 3 9s3.358 6 7.5 6c.466 0 1.057.065 1.5 0-.094-.006-.063 2.937-.042 2.914-.477.057-.963.086-1.458.086C4.701 18 0 13.971 0 9s4.701-9 10.5-9S21 4.029 21 9c0 .33.001.659-.061.976z" class="ahjcls-1"></path></symbol><symbol viewBox="0 0 14 14" id="leads--unsorted-accept" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 14A7 7 0 117 0a7 7 0 010 14zM7 1a6 6 0 100 12A6 6 0 007 1zm-.75 8.75l-.105.104-2.5-2.5.71-.707L6.25 8.543l3.895-3.896.71.707-4.5 4.5-.105-.104z"></path></symbol></svg>
+<!-- Колонка воронки — вариант 1 (leads-pipeline, .pipeline_status) -->
+<div class="list__body clearfix demo-wrap"><div class="list__body-right demo-wrap"><div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell  pipeline_cell-70493806    pipeline_cell-unsorted  ">
+        <div class="pipeline_cell-head pipeline_cell-head-70493806 pipeline_cell-head-group-70493806  pipeline_cell-head-unsorted ">
+          
+<div class="pipeline_status__head-wrapper">
+  <div id="status_id_70493806" class="pipeline_status__head  pipeline_status__head-unsorted " data-id="70493806">
+    <div class="pipeline_status__head_title" title="Неразобранное"><span class="block-selectable">Неразобранное</span>
+    </div>
+
+    <div class="pipeline_status__head_info js-fixed-header-stats" style="opacity: 1; max-height: 20px;"><div class="block-selectable"><span class="pipeline_status__head_info__count pipeline-unsorted__all pipeline-unsorted__filter-item_current" id="unsorted_all">Заявок: 20<ul id="pipeline_unsorted_filter" class="pipeline-unsorted__filter  "><li class="pipeline-unsorted__filter-item    pipeline-unsorted__filter-item_empty" data-type="sip"><svg class="pipeline-unsorted__filter-item-icon svg-leads--unsorted-sip-dims"><use xlink:href="#leads--unsorted-sip"></use></svg><span class="pipeline-unsorted__filter-item-count">0</span></li><li class="pipeline-unsorted__filter-item    pipeline-unsorted__filter-item_empty" data-type="mail"><svg class="pipeline-unsorted__filter-item-icon svg-leads--unsorted-mail-dims"><use xlink:href="#leads--unsorted-mail"></use></svg><span class="pipeline-unsorted__filter-item-count">0</span></li><li class="pipeline-unsorted__filter-item    pipeline-unsorted__filter-item_empty" data-type="forms"><svg class="pipeline-unsorted__filter-item-icon svg-leads--unsorted-forms-dims"><use xlink:href="#leads--unsorted-forms"></use></svg><span class="pipeline-unsorted__filter-item-count">0</span></li><li class="pipeline-unsorted__filter-item    " data-type="chats"><svg class="pipeline-unsorted__filter-item-icon svg-leads--unsorted-chats-dims"><use xlink:href="#leads--unsorted-chats"></use></svg><span class="pipeline-unsorted__filter-item-count">20</span></li></ul><ul id="pipeline_unsorted_filter" class="pipeline-unsorted__filter  "><li class="pipeline-unsorted__filter-item    pipeline-unsorted__filter-item_empty" data-type="sip"><svg class="pipeline-unsorted__filter-item-icon svg-leads--unsorted-sip-dims"><use xlink:href="#leads--unsorted-sip"></use></svg><span class="pipeline-unsorted__filter-item-count">0</span></li><li class="pipeline-unsorted__filter-item    pipeline-unsorted__filter-item_empty" data-type="mail"><svg class="pipeline-unsorted__filter-item-icon svg-leads--unsorted-mail-dims"><use xlink:href="#leads--unsorted-mail"></use></svg><span class="pipeline-unsorted__filter-item-count">0</span></li><li class="pipeline-unsorted__filter-item    pipeline-unsorted__filter-item_empty" data-type="forms"><svg class="pipeline-unsorted__filter-item-icon svg-leads--unsorted-forms-dims"><use xlink:href="#leads--unsorted-forms"></use></svg><span class="pipeline-unsorted__filter-item-count">0</span></li><li class="pipeline-unsorted__filter-item    " data-type="chats"><svg class="pipeline-unsorted__filter-item-icon svg-leads--unsorted-chats-dims"><use xlink:href="#leads--unsorted-chats"></use></svg><span class="pipeline-unsorted__filter-item-count">20</span></li></ul></span></div></div>
+
+    <span class="pipeline_status__head_line" style="background: #c1c1c1; color: #c1c1c1;"></span>
+  </div>
+</div>
+
+
+        </div>
+
+                          <div id="pipeline_items__list_70493806" class="pipeline_items__list js-pipeline-row js-pipeline-no-drop ui-sortable" data-id="70493806">
+
+            
+                                              
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20888763" data-id="20888763">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">14.09.2025 22:43</div>
+    </div>
+
+    
+                <a href="/leads/detail/20888763" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">asdas</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20836141" data-id="20836141">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">11.09.2025 17:06</div>
+    </div>
+
+    
+                <a href="/leads/detail/20836141" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">вапавп</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20830777" data-id="20830777">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">11.09.2025 13:06</div>
+    </div>
+
+    
+                <a href="/leads/detail/20830777" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Да, удобно</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20506341" data-id="20506341">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">26.08.2025 13:52</div>
+    </div>
+
+    
+                <a href="/leads/detail/20506341" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Четверг, после 15:00</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20487529" data-id="20487529">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 17:05</div>
+    </div>
+
+    
+                <a href="/leads/detail/20487529" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Здравствуйте! Нужны пару уточнений по заявке.
+
+В каком вы городе?</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20486997" data-id="20486997">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 16:24</div>
+    </div>
+
+    
+                <a href="/leads/detail/20486997" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Спасибо! Мы передали информацию рекрутеру. С вами свяжутся.</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20485993" data-id="20485993">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 15:50</div>
+    </div>
+
+    
+                <a href="/leads/detail/20485993" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Опишите кратко опыт по вакансии.</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20483235" data-id="20483235">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 14:18</div>
+    </div>
+
+    
+                <a href="/leads/detail/20483235" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Опишите кратко опыт по вакансии.</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20482695" data-id="20482695">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 14:04</div>
+    </div>
+
+    
+                <a href="/leads/detail/20482695" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Спасибо! Мы передали информацию рекрутеру. С вами свяжутся.</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20481929" data-id="20481929">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 13:46</div>
+    </div>
+
+    
+                <a href="/leads/detail/20481929" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Опишите кратко опыт по вакансии.</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20481317" data-id="20481317">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 13:23</div>
+    </div>
+
+    
+                <a href="/leads/detail/20481317" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Спасибо! Мы передали информацию рекрутеру. С вами свяжутся.</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20477631" data-id="20477631">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 11:00</div>
+    </div>
+
+    
+                <a href="/leads/detail/20477631" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Здравствуйте. Ответите что по итогам ?</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20477207" data-id="20477207">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">25.08.2025 10:44</div>
+    </div>
+
+    
+                <a href="/leads/detail/20477207" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Завтра в 14:00</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20469355" data-id="20469355">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">24.08.2025 19:42</div>
+    </div>
+
+    
+                <a href="/leads/detail/20469355" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">фвавы</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20029029" data-id="20029029">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">03.08.2025 22:54</div>
+    </div>
+
+    
+                <a href="/leads/detail/20029029" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Hello!!ВВВВЫАЫВА</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_19901733" data-id="19901733">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">27.07.2025 17:32</div>
+    </div>
+
+    
+                <a href="/leads/detail/19901733" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Jgd</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_19901649" data-id="19901649">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">27.07.2025 17:26</div>
+    </div>
+
+    
+                <a href="/leads/detail/19901649" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Зачем</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20027133" data-id="20027133">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">07.03.2025 20:46</div>
+    </div>
+
+    
+                <a href="/leads/detail/20027133" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">Hello!!!!</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_20023809" data-id="20023809">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">07.03.2025 20:46</div>
+    </div>
+
+    
+                <a href="/leads/detail/20023809" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">DDDSаааD3</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                  
+  <div class="pipeline_leads__item js-hs-prevent pipeline-unsorted__item js-unsorted-item js-pipeline-sortable ui-sortable-handle" id="pipeline_item_19444279" data-id="19444279">
+    
+
+  <div class="pipeline-unsorted__item-data pipeline-unsorted__item-data_chats">
+          <div class="pipeline-unsorted__item-avatar" style="background-image: url('/frontend/images/interface/avatars/1.jpeg');" title="">
+        <div class="pipeline-unsorted__item-service-icon">
+    <a>
+      <img class="h-abs-position-center" src="">
+    </a>
+  </div>
+    </div>
+  
+  <div class="pipeline-unsorted__item-main">
+    <div class="pipeline-unsorted__item-head">
+            <div class="pipeline-unsorted__item-from">
+                              от: WhatsAppChat
+                        </div>
+      <div class="pipeline-unsorted__item-date">07.03.2025 20:46</div>
+    </div>
+
+    
+                <a href="/leads/detail/19444279" class="pipeline-unsorted__item-title js-navigate-link h-text-overflow" title="..." id="unsorted_">...</a>
+    
+    <span class="pipeline-unsorted__item-comment h-text-overflow">
+                                        <div class="pipeline_leads__linked-entities pipeline_leads__linked-entities_last-message ">
+  <svg class="pipeline_leads__linked-entities_last-message__tail svg-icon svg-digital_pipeline--chat_tail-dims">
+    <use xlink:href="#digital_pipeline--chat_tail"></use>
+  </svg>
+  
+  
+<div class="n-avatar " style="background-image: url('/frontend/images/interface/avatars/1.jpeg')">
+  </div>
+  <div class="pipeline_leads__linked-entities_last-message__text">123123</div>
+</div>
+                  </span>
+  </div>
+  </div>
+
+        
+      <div class="pipeline-unsorted__item-actions pipeline-unsorted__item-with-chain">
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_decline">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--trash-dims">
+          <use xlink:href="#common--trash"></use>
+        </svg>
+      </span>
+
+              <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_link">
+          <svg class="svg-icon pipeline-unsorted__item-action-icon svg-common--linking-chain-dims">
+            <use xlink:href="#common--linking-chain"></use>
+          </svg>
+        </span>
+      
+      <span class="pipeline-unsorted__item-action pipeline-unsorted__item-action_accept">
+        <svg class="svg-icon pipeline-unsorted__item-action-icon svg-leads--unsorted-accept-dims">
+          <use xlink:href="#leads--unsorted-accept"></use>
+        </svg>
+      </span>
+    </div>
+    </div>
+                                    </div>
+              </div></div></div></div></div></div></div>
+
+<!-- Колонка воронки — вариант 2 (leads-pipeline, .pipeline_status) -->
+<div class="list__body clearfix demo-wrap"><div class="list__body-right demo-wrap"><div class="list__body__holder js-hs-wrapper hs-wrapper_hide-boundary hs-wrapper demo-wrap"><div class="pipeline-scroller js-scroll-x-container js-hs-scroller block-selection-prepended demo-wrap"><div class="pipeline__body demo-wrap"><div class="pipeline_wrapper pipeline_row demo-wrap"><div class="pipeline_status pipeline_cell  pipeline_cell-quick_add  pipeline_cell-70493810    ">
+        <div class="pipeline_cell-head pipeline_cell-head-70493810 pipeline_cell-head-group-70493810 ">
+          
+<div class="pipeline_status__head-wrapper">
+  <div id="status_id_70493810" class="pipeline_status__head " data-id="70493810">
+    <div class="pipeline_status__head_title" title="Новая заявка"><span class="block-selectable">Новая заявка</span>
+    </div>
+
+    <div class="pipeline_status__head_info js-fixed-header-stats" style="opacity: 1; max-height: 20px;"><div class="block-selectable"><span class="pipeline_status__head_info__count">104 сделки: </span><span class="pipeline_status__head_info__sum">2 222 ₽</span></div></div>
+
+    <span class="pipeline_status__head_line" style="background: #99ccff; color: #99ccff;"></span>
+  </div>
+</div>
+
+
+  <label class="control-checkbox pipeline_status__head-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="status_chckbx_70493810" value="70493810" data-value="70493810">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+        </div>
+
+                          <div id="pipeline_items__list_70493810" class="pipeline_items__list js-pipeline-row  ui-sortable" data-id="70493810">
+
+                          <div class="pipeline_leads__quick_add__wrapper clearfix">
+  <div class="pipeline_leads__quick_add_button ">Быстрое добавление</div>
+  <div class="pipeline_leads__quick_add_form pipeline-item__quick-add">
+  </div>
+</div>
+            
+                                            
+
+<div id="pipeline_item_26567647" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="26567647">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_26567647">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Новый контакт
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        Сегодня 20:45
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79310339024" href="/leads/detail/26567647">
+        														
+          
+
+
+        79310339024
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block ">
+    
+        <div class="pipeline_leads__tags ">
+      
+
+<div class="pipeline_leads__tags-inner" data-rest="">
+      <span class="pipeline_leads__tag pipeline_leads__tag-add">
+      
+    </span>
+  </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_26567647" value="26567647" data-value="26567647">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_26559823" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="26559823">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_26559823">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Александр
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        Сегодня 10:41
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79690832142" href="/leads/detail/26559823">
+        														
+          
+
+
+        79690832142
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_26559823" value="26559823" data-value="26559823">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_25668097" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="25668097">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_25668097">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        15.06.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79038154673" href="/leads/detail/25668097">
+        														
+          
+
+
+        79038154673
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_red">
+                      66дн
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_red" title="Есть просроченные задачи"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_25668097" value="25668097" data-value="25668097">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_25653295" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="25653295">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_25653295">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        15.06.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79635170092" href="/leads/detail/25653295">
+        														
+          
+
+
+        79635170092
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_red">
+                      66дн
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_red" title="Есть просроченные задачи"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_25653295" value="25653295" data-value="25653295">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_25641933" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="25641933">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_25641933">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        14.06.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79310009085" href="/leads/detail/25641933">
+        														
+          
+
+
+        79310009085
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_25641933" value="25641933" data-value="25641933">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_25635297" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="25635297">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_25635297">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        14.06.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79110948556" href="/leads/detail/25635297">
+        														
+          
+
+
+        79110948556
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_red">
+                      67дн
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_red" title="Есть просроченные задачи"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_25635297" value="25635297" data-value="25635297">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_25549277" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="25549277">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_25549277">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        07.06.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79609574066" href="/leads/detail/25549277">
+        														
+          
+
+
+        79609574066
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="2">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="1">lid_zvonok</span>
+                        
+      
+      
+      <span class="pipeline_leads__tag" data-id="150681" data-rest="0">Обзвон</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_25549277" value="25549277" data-value="25549277">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_25454661" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="25454661">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_25454661">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        31.05.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79632420446" href="/leads/detail/25454661">
+        														
+          
+
+
+        79632420446
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="2">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="103674" data-rest="1">ЧМ</span>
+                        
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_25454661" value="25454661" data-value="25454661">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_25406735" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="25406735">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_25406735">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        28.05.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79612357168" href="/leads/detail/25406735">
+        														
+          
+
+
+        79612357168
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="2">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="103674" data-rest="1">ЧМ</span>
+                        
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_25406735" value="25406735" data-value="25406735">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_25359931" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="25359931">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_25359931">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        24.05.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79218073225" href="/leads/detail/25359931">
+        														
+          
+
+
+        79218073225
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="2">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="103672" data-rest="1">КО</span>
+                        
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_25359931" value="25359931" data-value="25359931">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_25212009" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="25212009">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_25212009">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        17.05.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="74951642089" href="/leads/detail/25212009">
+        														
+          
+
+
+        74951642089
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="2">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="103674" data-rest="1">ЧМ</span>
+                        
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_25212009" value="25212009" data-value="25212009">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_22953687" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="22953687">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_22953687">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        05.01.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79921339397" href="/leads/detail/22953687">
+        														
+          
+
+
+        79921339397
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_22953687" value="22953687" data-value="22953687">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_22913839" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="22913839">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_22913839">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        01.01.2026
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79611070873" href="/leads/detail/22913839">
+        														
+          
+
+
+        79611070873
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_red">
+                      198дн
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_red" title="Есть просроченные задачи"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_22913839" value="22913839" data-value="22913839">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_22856261" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="22856261">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_22856261">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        27.12.2025
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79130230313" href="/leads/detail/22856261">
+        														
+          
+
+
+        79130230313
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="2">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="103672" data-rest="1">КО</span>
+                        
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_22856261" value="22856261" data-value="22856261">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_22826025" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="22826025">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_22826025">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        26.12.2025
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="FFFFFF" href="/leads/detail/22826025">
+        														
+          
+
+
+        FFFFFF
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_red">
+                      198дн
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_red" title="Есть просроченные задачи"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_22826025" value="22826025" data-value="22826025">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_22725527" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="22725527">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_22725527">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        20.12.2025
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79627961062" href="/leads/detail/22725527">
+        														
+          
+
+
+        79627961062
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_22725527" value="22725527" data-value="22725527">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_22681381" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="22681381">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_22681381">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        18.12.2025
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79629839428" href="/leads/detail/22681381">
+        														
+          
+
+
+        79629839428
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="2">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="103672" data-rest="1">КО</span>
+                        
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_22681381" value="22681381" data-value="22681381">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_22662939" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="22662939">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_22662939">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        17.12.2025
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79629839439" href="/leads/detail/22662939">
+        														
+          
+
+
+        79629839439
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="2">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="103672" data-rest="1">КО</span>
+                        
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_22662939" value="22662939" data-value="22662939">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_22635805" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="22635805">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_22635805">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        16.12.2025
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79069614691" href="/leads/detail/22635805">
+        														
+          
+
+
+        79069614691
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="1">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_22635805" value="22635805" data-value="22635805">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                
+
+<div id="pipeline_item_22607801" class="pipeline_leads__item pipeline_leads__item_flex js-hs-prevent js-pipeline-sortable pipeline_leads__item-sortable ui-sortable-handle" data-id="22607801">
+  
+
+
+
+
+
+
+
+
+
+<div class="pipeline_leads__info" id="lead_22607801">
+      <div class="pipeline_leads__top-block">
+      <div class="pipeline_leads__linked-entities">
+                
+                    
+
+
+        Кл
+                        </div>
+
+                    <div class="pipeline_leads__top-date">
+            
+
+
+        14.12.2025
+          </div>
+          </div>
+  
+  
+    <div class="pipeline_leads__lead-title">
+            <a class="pipeline_leads__title-text h-text-overflow js-navigate-link" title="79670306938" href="/leads/detail/22607801">
+        														
+          
+
+
+        79670306938
+        </a>
+          </div>
+
+  
+  <div class="pipeline_leads__middle-block pipeline_leads__middle-block_has-tags">
+    
+        <div class="pipeline_leads__tags ">
+        
+
+<div class="pipeline_leads__tags-inner" data-rest="2">
+                          
+      
+      
+      <span class="pipeline_leads__tag" data-id="103672" data-rest="1">КО</span>
+                        
+      
+      
+      <span class="pipeline_leads__tag" data-id="106464" data-rest="0">lid_zvonok</span>
+      </div>
+
+                    <span class="pipeline_leads__task-days pipeline_leads__task-days_yellow">
+                      
+                  </span>
+          </div>
+
+        
+        <div class="pipeline_leads__tasks">
+                                        <span class="pipeline_leads__task-icon pipeline_leads__task-icon_yellow" title="Действий по сделке не запланировано"></span>
+          </div>
+  </div>
+
+  
+    <label class="control-checkbox pipeline_leads__lead-checkbox  ">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="lead_22607801" value="22607801" data-value="22607801">
+
+          <span class="control-checkbox__helper "></span>
+      </div>
+
+  </label>
+</div>
+</div>
+                                    </div>
+              </div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

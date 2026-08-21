@@ -1,0 +1,13 @@
+.left-menu,.left-menu-fake {
+  background:var(--palette-left-menu-background-primary);
+}
+.left-menu--v2,.left-menu-aside,.left-menu-first-level {
+  background:var(--palette-background-primary);
+}
+.left-menu--v2,.left-menu-first-level {
+  border-right:1px solid var(--palette-border-primary);
+}
+body:has(.left-menu--v2) .list-user_rights .list-top-search,body:has(.left-menu--v2) .list-widget .list-top-search {
+  border:none;
+  border-right:1px solid var(--palette-border-primary);
+}

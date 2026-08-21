@@ -1,0 +1,9 @@
+.operday .grey_line {
+  background:var(--palette-background-default);
+}
+.content__operday.work-area .grey_line {
+  background:var(--palette-background-default);
+}
+.operday-analytic__modal .grey_line {
+  background:var(--palette-background-default);
+}

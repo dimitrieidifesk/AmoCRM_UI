@@ -1,0 +1,9 @@
+/* css/chunks/common.098ba4c762cde533.css */
+@media (min-width:1251px) {
+  .list-customers .filter-search.visible,.list-leads .filter-search.visible.filter-search__newbie,.list-pipeline .filter-search.visible.filter-search__newbie,.list-todo .filter-search.visible,.list-todo-calendar .filter-search.visible,.list-todo-line .filter-search.visible {max-width:inherit}
+}
+
+/* css/chunks/common.098ba4c762cde533.css */
+@media (min-width:1500px) {
+  .list-customers .filter-search.visible,.list-leads .filter-search.visible.filter-search__newbie,.list-pipeline .filter-search.visible.filter-search__newbie {max-width:100%}
+}

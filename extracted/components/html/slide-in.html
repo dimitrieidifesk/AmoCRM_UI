@@ -1,0 +1,347 @@
+<!-- slide-in — пример 1, страница: imbox -->
+<div class="aside aside-inbox inbox-messaging__aside slide-in" id="inbox_messaging_aside">
+      
+      <div class="aside__inner">
+              
+  
+  <div class="search-container-wrapper js-inbox-filter"> 
+  
+  <form class="search-container" onsubmit="return false">
+    <div class="search-options" id="search-options">
+      <div class="list-top-search__preset" id="search_filter_preset"></div>
+      <div class="search-options-wrapper">
+        <div class="search-options-wrapper__list"></div>
+      </div>
+    </div>
+
+    <div class="button__filter button__filter_wo-search">
+      <input type="text" class="search-container__input js-inbox-search" autocomplete="off" disabled="disabled" placeholder="Фильтр">
+
+      
+      <svg class="aside-top-search__icon svg-icon svg-common--filter-inbox-dims">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--filter-inbox"></use>
+      </svg>
+    </div>
+
+    <span class="js-search-inbox-clear aside-clear-button hidden">
+      <span class="icon icon-inline icon-search-cancel"></span>
+    </span>
+
+    
+              
+    
+    
+              
+    
+    
+    
+    
+    <div class="counter-container">
+              <div class="widget-creator inbox-messaging__widget-creator">Всего: 0</div>
+          </div>
+
+          <div class="search-more">
+          <div class="button-input-wrapper search-more__button-wrapper">
+    <button type="button" class="button-input  button-input-with-menu  search-more__button" tabindex="" title="Button_more">
+              <span class="button-input-inner  search-more__inner-icon"></span>          </button>
+
+	    <ul class="button-input__context-menu ">
+      <li class="button-input__context-menu__item  element__ js-inbox-mute" id=""></li>
+      <li class="button-input__context-menu__item  element__ js-inbox-multiactions" id=""></li>
+      <li class="button-input__context-menu__item  element__ search-more__item-header" id=""></li>
+      <li class="button-input__context-menu__item  element__ js-read-sort search-more__item_active" id="" data-sort-type="desc" data-sort-by="last_message_at"></li>
+      <li class="button-input__context-menu__item  element__ js-read-sort" id="" data-sort-type="desc" data-sort-by="first_unanswered_message_at"></li>
+      <li class="button-input__context-menu__item  element__ js-read-sort" id="" data-sort-type="desc" data-sort-by="is_starred"></li>
+  </ul>
+	</div>
+      </div>
+      </form>
+
+  <div class="inbox-filter__container"><div class="js-filter-sidebar filter-search hidden   inbox-filter" id="inbox_filter"><div class="filter-search__wrapper custom-scroll filter-search__wrapper--with-ribbon"><div class="filter-search__inner"><div class="filter-search__left"></div><div class="filter-search__right" style="padding-bottom: 20px;"></div></div></div><div id="search-suggest-drop-down-menu" class="search-results custom-scroll"><div id="search-suggest-drop-down-menu_container"></div></div><div class="modal-body__actions filter__params_manage" style="right: 7px;"><button type="button" class="button-input   button-input-disabled js-modal-accept js-button-with-loader modal-body__actions__save button-input_blue filter__params_manage__apply" tabindex="1" id="filter_apply"><span class="button-input-inner  "></span></button><button type="button" class="button-input button-cancel js-search-filter-clear" tabindex="2" style=""><span></span></button></div>
+      <div class="inbox-messaging__search-ribbon-text">
+        <span>Поиск по сообщениям доступен в</span>
+        <span>&nbsp;</span>
+        <a class="std-link" style="" href="/settings/pay">
+          тарифе «Профессиональный»
+        </a>
+      </div>
+    </div></div>
+  <div class="inbox-filter__overlay"></div>
+</div><div class="inbox-multiaction hidden"><div class="inbox-multiaction__button" data-type="read"><svg class="svg-icon svg-inbox--double-tick-dims"><use xlink:href="#inbox--double-tick"></use></svg>Отвечено</div><div class="inbox-multiaction__button" data-type="close"><svg class="svg-icon svg-inbox--forbidden-icon-dims"><use xlink:href="#inbox--forbidden-icon"></use></svg>Закрыть беседу</div><div class="inbox-multiaction__clear-and-all"><span class="inbox-multiaction__clear"><svg class="svg-icon svg-common--cross-close-dims"><use xlink:href="#common--cross-close"></use></svg></span><label class="control-checkbox inbox-multiaction__all-button  "><div class="control-checkbox__body"><input type="checkbox" class="" name="" value="" data-value=""><span class="control-checkbox__helper "></span></div></label></div></div>
+
+                  <div id="inbox_messaging_list" class="inbox-list custom-scroll">
+            <span class="inbox__spiner">
+              <div class="notification__item notification-inner notification__item-plug">
+  <div class="notification-chat__non-select">
+      <div class="notification__item-avatar notifications__animation__loader"></div>
+  </div>
+  <div class="notification-inner__container_text notification-inner__container_text-plug">
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 51%"></span>
+    </div>
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 65%"></span>
+    </div>
+  </div>
+</div>
+<div class="notification__item notification-inner notification__item-plug">
+  <div class="notification-chat__non-select">
+      <div class="notification__item-avatar notifications__animation__loader"></div>
+  </div>
+  <div class="notification-inner__container_text notification-inner__container_text-plug">
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 60%"></span>
+    </div>
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 90%"></span>
+    </div>
+  </div>
+</div>
+<div class="notification__item notification-inner notification__item-plug">
+  <div class="notification-chat__non-select">
+      <div class="notification__item-avatar notifications__animation__loader"></div>
+  </div>
+  <div class="notification-inner__container_text notification-inner__container_text-plug">
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 39%"></span>
+    </div>
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 79%"></span>
+    </div>
+  </div>
+</div>
+            </span>
+          <div style="position: relative; overflow: hidden; width: 100%; min-height: 100%; will-change: transform; height: 64px;"><div style="position:absolute; top:0; left:0; height:100%; width:100%; overflow:visible;"><div class="notification__item notification__user-not-found">
+      <div class="notification__user-not-found-inner">
+        <div class="notification__user-not-found-text"></div>
+      </div>
+    </div><div></div></div></div></div>
+        
+                  <div class="button-scroll" style="display: none;"></div>
+              </div>
+
+          </div>
+
+<!-- slide-in — пример 2, страница: pipeline-interactive -->
+<div class="aside aside-inbox  inbox-expanded slide-in" id="notification-aside">
+      
+      <div class="aside__inner">
+                  
+          
+          
+          <div class="search-container-wrapper"> 
+  
+  <form class="search-container" onsubmit="return false">
+    <div class="search-options" id="search-options">
+      <div class="list-top-search__preset" id="search_filter_preset"></div>
+      <div class="search-options-wrapper">
+        <div class="search-options-wrapper__list"></div>
+      </div>
+    </div>
+
+    <div class="button__filter ">
+      <input type="text" class="search-container__input js-inbox-search" autocomplete="off" placeholder="Найти">
+
+                    
+      <svg class="aside-top-search__icon svg-icon svg-common--filter-search-dims">
+        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#common--filter-search"></use>
+      </svg>
+    </div>
+
+    <span class="js-search-inbox-clear aside-clear-button hidden">
+      <span class="icon icon-inline icon-search-cancel"></span>
+    </span>
+
+    
+              
+    
+    
+              
+    
+    
+    
+    
+    <div class="counter-container">
+          </div>
+
+          <div class="search-more">
+          <div class="button-input-wrapper search-more__button-wrapper">
+    <button type="button" class="button-input  button-input-with-menu  search-more__button" tabindex="" title="Button_more">
+              <span class="button-input-inner  search-more__inner-icon"></span>          </button>
+
+	    <ul class="button-input__context-menu ">
+      <li class="button-input__context-menu__item  element__ js-inbox-mute" id=""></li>
+      <li class="button-input__context-menu__item  element__ js-inbox-multiactions" id=""></li>
+      <li class="button-input__context-menu__item  element__ search-more__item-header" id=""></li>
+      <li class="button-input__context-menu__item  element__ js-read-sort js_toggle_sort" id="" data-sort-by="unread_first" data-sort-type="false"></li>
+      <li class="button-input__context-menu__item  element__ js-read-sort js_toggle_sort search-more__item_active" id="" data-sort-by="unread_first" data-sort-type="true"></li>
+      <li class="button-input__context-menu__item  element__ js-read-sort js_toggle_sort" id="" data-sort-by="starred_first" data-sort-type="true"></li>
+  </ul>
+	</div>
+      </div>
+      </form>
+
+  <div class="inbox-filter__container"><div class="js-filter-sidebar filter-search hidden   inbox-filter" id="inbox_filter"><div class="filter-search__wrapper custom-scroll"><div class="filter-search__inner"><div class="filter-search__left"></div><div class="filter-search__right"></div></div></div><div id="search-suggest-drop-down-menu" class="search-results custom-scroll"><div id="search-suggest-drop-down-menu_container"></div></div><div class="modal-body__actions filter__params_manage" style="right: 7px;"><button type="button" class="button-input   button-input-disabled js-modal-accept js-button-with-loader modal-body__actions__save button-input_blue filter__params_manage__apply" tabindex="1" id="filter_apply"><span class="button-input-inner  "></span></button><button type="button" class="button-input button-cancel js-search-filter-clear" tabindex="2" style=""><span></span></button></div></div></div>
+  <div class="inbox-filter__overlay"></div>
+</div><div class="inbox-multiaction hidden"><div class="inbox-multiaction__button" data-type="read"><svg class="svg-icon svg-inbox--double-tick-dims"><use xlink:href="#inbox--double-tick"></use></svg>Прочитать</div><div class="inbox-multiaction__button" data-type="delete"><svg class="svg-icon svg-common--trash-dims"><use xlink:href="#common--trash"></use></svg>Удалить</div><div class="inbox-multiaction__clear-and-all"><span class="inbox-multiaction__clear"><svg class="svg-icon svg-common--cross-close-dims"><use xlink:href="#common--cross-close"></use></svg></span><label class="control-checkbox inbox-multiaction__all-button  "><div class="control-checkbox__body"><input type="checkbox" class="" name="" value="" data-value=""><span class="control-checkbox__helper "></span></div></label></div></div>
+        
+                  <div id="inbox-container" class="inbox-list custom-scroll">
+            <span class="inbox__spiner">
+              <div class="notification__item notification-inner notification__item-plug">
+  <div class="notification-chat__non-select">
+      <div class="notification__item-avatar notifications__animation__loader"></div>
+  </div>
+  <div class="notification-inner__container_text notification-inner__container_text-plug">
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 47%"></span>
+    </div>
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 84%"></span>
+    </div>
+  </div>
+</div>
+<div class="notification__item notification-inner notification__item-plug">
+  <div class="notification-chat__non-select">
+      <div class="notification__item-avatar notifications__animation__loader"></div>
+  </div>
+  <div class="notification-inner__container_text notification-inner__container_text-plug">
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 39%"></span>
+    </div>
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 66%"></span>
+    </div>
+  </div>
+</div>
+<div class="notification__item notification-inner notification__item-plug">
+  <div class="notification-chat__non-select">
+      <div class="notification__item-avatar notifications__animation__loader"></div>
+  </div>
+  <div class="notification-inner__container_text notification-inner__container_text-plug">
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 34%"></span>
+    </div>
+    <div class="notification-inner__info_message">
+      <span class="notification__item-plug-line notifications__animation__loader notifications__animation__loader-delay" style="width: 62%"></span>
+    </div>
+  </div>
+</div>
+            </span>
+          <div style="position: relative; overflow: hidden; width: 100%; min-height: 100%; will-change: transform; height: 4964px;"><div style="position:absolute; top:0; left:0; height:100%; width:100%; overflow:visible;"><div data-id="IDf-cebd-ID-84a5-80dbf49c6f4e" id="inbox-notification-IDf-cebd-ID-84a5-80dbf49c6f4e" class="notification__item    notification__item__unread notification-inner ">
+      
+    
+
+    
+      <label class="notification-chat__checkbox control-checkbox ">
+        <input type="checkbox" class="js-item-checkbox" name="notify_selected" id="cbx_drop_IDf-cebd-ID-84a5-80dbf49c6f4e" value="5906253f-cebd-4847-84a5-80dbf49c6f4e">
+        <span class="control-checkbox__helper"></span>
+      </label>
+
+      
+        <div class="notification-inner__controllers">
+          <svg class="svg-icon js-notification-quick-action notification-inner__quick-action svg-controls--button-more-dims" style="display: none;"><use xlink:href="#controls--button-more"></use></svg>
+          <svg class="svg-icon js-notification-favorites notification-inner__favorites svg-inbox--outline-star-dims"><use xlink:href="#inbox--outline-star"></use></svg>
+        </div>
+      
+    
+
+    
+
+    <div class="notification-chat__non-select">
+      <div class="notification-chat__container-img"></div>
+    </div>
+
+    <div class="notification-inner__container_text ">
+      
+        <div class="notification-inner__info_message"></div>
+      
+
+      
+
+      <span class="notification-inner__from__message "></span>
+    </div>
+
+    
+  
+    </div><div data-id="cfc4a8b7-46ae-11e7-b0dc-IDb80b2" id="inbox-notification-cfc4a8b7-46ae-11e7-b0dc-IDb80b2" class="notification__item    notification__item__unread notification-inner ">
+      
+    
+
+    
+      <label class="notification-chat__checkbox control-checkbox ">
+        <input type="checkbox" class="js-item-checkbox" name="notify_selected" id="cbx_drop_cfc4a8b7-46ae-11e7-b0dc-IDb80b2" value="cfc4a8b7-46ae-11e7-b0dc-5254001b80b2">
+        <span class="control-checkbox__helper"></span>
+      </label>
+
+      
+        <div class="notification-inner__controllers">
+          <svg class="svg-icon js-notification-quick-action notification-inner__quick-action svg-controls--button-more-dims" style="display: none;"><use xlink:href="#controls--button-more"></use></svg>
+          <svg class="svg-icon js-notification-favorites notification-inner__favorites svg-inbox--outline-star-dims"><use xlink:href="#inbox--outline-star"></use></svg>
+        </div>
+      
+    
+
+    
+
+    <div class="notification-chat__non-select">
+      <div class="notification-chat__container-img"></div>
+    </div>
+
+    <div class="notification-inner__container_text ">
+      
+        <div class="notification-inner__info_message"></div>
+      
+
+      
+
+      <span class="notification-inner__from__message "></span>
+    </div>
+
+    
+  
+    </div><div data-id="a7d27e06-ID-ID-a88b-6eIDc79d39" id="inbox-notification-a7d27e06-ID-ID-a88b-6eIDc79d39" class="notification__item     notification-inner ">
+      
+    <a href="/leads/detail/26505231" class="notification-inner__navigate-link js-navigate-link">
+
+    
+      <label class="notification-chat__checkbox control-checkbox "></label>
+
+      
+        <div class="notification-inner__controllers"></div>
+      
+    
+
+    
+
+    <div class="notification-chat__non-select"></div>
+
+    <div class="notification-inner__container_text "></div>
+
+    </a>
+  
+    </div><div data-id="a5fIDf-5f3b-ID-adb4-dIDd120" id="inbox-notification-a5fIDf-5f3b-ID-adb4-dIDd120" class="notification__item     notification-inner ">
+      
+    <a href="/leads/detail/26563989" class="notification-inner__navigate-link js-navigate-link">
+
+    
+      <label class="notification-chat__checkbox control-checkbox "></label>
+
+      
+        <div class="notification-inner__controllers"></div>
+      
+    
+
+    
+
+    <div class="notification-chat__non-select"></div>
+
+    <div class="notification-inner__container_text "></div>
+
+    </a>
+  
+    </div></div></div></div>
+        
+                  <div class="button-scroll"></div>
+              </div>
+
+          </div>

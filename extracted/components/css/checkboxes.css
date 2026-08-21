@@ -1,0 +1,608 @@
+/* css/67501.css */
+.checkboxes_dropdown {line-height:1;position:relative;z-index:0}
+
+/* css/67501.css */
+.checkboxes_dropdown__title {display:inline-flex;flex-direction:column}
+
+/* css/67501.css */
+.checkboxes_dropdown__title_wrapper {background:var(--palette-background-gradient-default);border:solid var(--palette-border-default);border-radius:var(--border-radius-default);border-width:1px 1px 2px;color:var(--palette-text-primary);cursor:pointer;min-height:15px;padding:11px 0 10px 35px;position:relative}
+
+/* css/67501.css */
+.checkboxes_dropdown__title_invalid {border:1px solid #f37575;color:#f37575}
+
+/* css/67501.css */
+.checkboxes_dropdown__title-selected {display:flex;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;width:calc(100% - 25px)}
+
+/* css/67501.css */
+.checkboxes_dropdown__title-item {position:relative}
+
+/* css/67501.css */
+.checkboxes_dropdown__title-item:not(:last-child) {margin-bottom:10px}
+
+/* css/67501.css */
+.checkboxes_dropdown__title-item[data-title-before]:before {content:attr(data-title-before);white-space:pre}
+
+/* css/67501.css */
+.checkboxes_dropdown_icon {position:absolute;right:0;top:18px;width:10px}
+
+/* css/67501.css */
+.checkboxes_dropdown_icon:after {content:""}
+
+/* css/67501.css */
+.checkboxes_dropdown_icon.icon-up-arrow:after {content:"";top:50%;transform:rotate(225deg)}
+
+/* css/67501.css */
+.checkboxes_dropdown_index {z-index:30}
+
+/* css/67501.css */
+.checkboxes_dropdown__checkbox_master.control-checkbox {left:8px;position:absolute;top:8px}
+
+/* css/67501.css */
+.checkboxes_dropdown__search-wrapper {border-bottom:inherit;display:flex;position:relative}
+
+/* css/67501.css */
+.checkboxes_dropdown__list--all_items_hidden .checkboxes_dropdown__search-wrapper {border-bottom:none}
+
+/* css/67501.css */
+.checkboxes_dropdown__search-icon-wrapper {align-items:center;display:flex;flex-shrink:0;justify-content:center;left:8px;position:absolute;top:10px;width:20px}
+
+/* css/67501.css */
+.checkboxes_dropdown__search-icon {color:var(--palette-placeholder-primary);flex-shrink:0}
+
+/* css/67501.css */
+.checkboxes_dropdown__search-input {background:transparent;border:none;flex:1 1 auto;height:36px;min-width:0;padding-left:35px;padding-right:0;position:relative;z-index:2}
+
+/* css/67501.css */
+.checkboxes_dropdown__search-input:focus,.checkboxes_dropdown__search-input:focus-visible,.checkboxes_dropdown__search-input:focus-within {outline:none}
+
+/* css/67501.css */
+.checkboxes_dropdown__search-input:placeholder-shown+.checkboxes_dropdown__search-clear-button {display:none}
+
+/* css/67501.css */
+.checkboxes_dropdown__search-clear-button {align-items:center;background:none;color:#2798d5;cursor:pointer;display:flex;justify-content:center;padding:0 9px}
+
+/* css/67501.css */
+.checkboxes_dropdown__search-clear-button:focus,.checkboxes_dropdown__search-clear-button:focus-visible,.checkboxes_dropdown__search-clear-button:focus-within {outline:none}
+
+/* css/67501.css */
+.checkboxes_dropdown__list {background:var(--palette-background-primary);border:1px solid var(--palette-border-default);border-radius:var(--border-radius-default);box-sizing:border-box;color:var(--palette-text-primary);display:none;flex-direction:column;font-size:15px;height:auto;left:0;max-height:355px;position:absolute;right:0;top:0;z-index:10}
+
+/* css/67501.css */
+.checkboxes_dropdown.expanded .checkboxes_dropdown__list {bottom:auto;display:flex;top:0}
+
+/* css/67501.css */
+.checkboxes_dropdown.expanded .checkboxes_dropdown__list.checkboxes_dropdown__expanded-to-top {bottom:0;top:auto}
+
+/* css/67501.css */
+.checkboxes_dropdown__statuses .checkboxes_dropdown__list {max-height:355px}
+
+/* css/67501.css */
+.checkboxes_dropdown__list__wrapper__inner {max-height:100%;overflow:auto;-webkit-overflow-scrolling:touch}
+
+/* css/67501.css */
+.checkboxes_dropdown__item {display:flex;margin:0;padding:0}
+
+/* css/67501.css */
+.checkboxes_dropdown__item--cursor .checkboxes_dropdown__label {background:var(--palette-background-default)}
+
+/* css/67501.css */
+.checkboxes_dropdown__item--cursor .checkboxes_dropdown__label,html.no-touch .checkboxes_dropdown:not(.checkboxes_dropdown--with-search) .checkboxes_dropdown__label:hover,html.no-touch .checkboxes_dropdown__label:active {background-color:var(--palette-background-default)}
+
+/* css/67501.css */
+.checkboxes_dropdown__label.control-checkbox {box-sizing:border-box;margin-right:0;padding:8px;white-space:nowrap;width:100%}
+
+/* css/67501.css */
+.checkboxes_dropdown__label_title {font-size:15px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+
+/* css/67501.css */
+.checkboxes_dropdown__label_title_divider_after:after,.checkboxes_dropdown__label_title_divider_before:before {box-sizing:border-box;color:#999;display:inline-block;font-size:14px;padding:16px;text-transform:uppercase;width:100%}
+
+/* css/67501.css */
+.checkboxes_dropdown__label_title_divider_before:before {content:attr(data-title-before)}
+
+/* css/67501.css */
+.checkboxes_dropdown__label_title_divider_after:after {content:attr(data-title-after)}
+
+/* css/67501.css */
+.checkboxes_dropdown__label_title-not_active {opacity:.5}
+
+/* css/67501.css */
+.checkboxes_dropdown__label_title--source-icon {align-items:center;display:flex}
+
+/* css/67501.css */
+.checkboxes_dropdown__label_title--source-icon img {height:18px;margin-right:5px;width:18px}
+
+/* css/67501.css */
+.checkboxes_dropdown__label_text {display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* css/67501.css */
+.checkboxes_string {display:flex;flex-direction:row;margin-right:8px}
+
+/* css/67501.css */
+.checkboxes_string .control-checkbox__text {cursor:pointer;margin:0;padding:4px 7px 4px 8px;z-index:3}
+
+/* css/67501.css */
+.checkboxes_string .control-checkbox__helper {visibility:hidden}
+
+/* css/67501.css */
+.checkboxes_string .control-checkbox__body {cursor:pointer;position:absolute}
+
+/* css/67501.css */
+.checkboxes_string .control-checkbox__body input {cursor:pointer}
+
+/* css/67501.css */
+.checkboxes_string .control-checkbox {margin:0}
+
+/* css/67501.css */
+.checkboxes_string__item_container {border-color:#d8d9db;border-style:solid;border-width:1px 0;display:flex;height:23px}
+
+/* css/67501.css */
+.checkboxes_string__item_checked {background:var(--palette-background-primary);border:1px solid #d8d9db;border-right-width:0}
+
+/* css/67501.css */
+.checkboxes_string__choose_border {background:#d8d9db;border:solid #d8d9db;border-width:0 0 0 1px;max-height:25px}
+
+/* css/67501.css */
+.checkboxes_string__choose:last-child {border-radius:0 var(--border-radius-default) var(--border-radius-default) 0}
+
+/* css/67501.css */
+.checkboxes_string__choose:last-child .checkboxes_string__item_container {border-radius:0 var(--border-radius-default) var(--border-radius-default) 0}
+
+/* css/67501.css */
+.checkboxes_string__choose:last-child .checkboxes_string__item_checked {border-right:1px solid var(--palette-border-primary)}
+
+/* css/67501.css */
+.checkboxes_string__choose:first-child {border-radius:var(--border-radius-default) 0 0 var(--border-radius-default)}
+
+/* css/67501.css */
+.checkboxes_string__choose:first-child .checkboxes_string__item_container {border-radius:var(--border-radius-default) 0 0 var(--border-radius-default)}
+
+/* css/67501.css */
+.checkboxes_string__choose_border+.checkboxes_string__choose_border {border:solid #fff;border-width:0 0 0 1px}
+
+/* css/67501.css */
+.checkboxes_string__choose_border:last-child .checkboxes_string__item_container {border-right-width:1px}
+
+/* css/67501.css */
+.calls_analytics__graph_wrapper_plug .checkboxes_dropdown__title_wrapper {cursor:default}
+
+/* css/67501.css */
+.cell-edit-multiselect .checkboxes_dropdown {padding-bottom:0!important}
+
+/* css/67501.css */
+.cell-edit-multiselect .checkboxes_dropdown__list {border:none!important;display:block;max-height:none;position:static}
+
+/* css/67501.css */
+.cell-edit-multiselect .checkboxes_dropdown__list .checkboxes_dropdown__label {display:inline-flex;padding-bottom:5px;padding-left:0;width:auto}
+
+/* css/67501.css */
+.cell-edit-multiselect .checkboxes_dropdown__list .checkboxes_dropdown__label:active {background:none}
+
+/* css/67501.css */
+.cell-edit-multiselect .checkboxes_dropdown__list .checkboxes_dropdown__label:hover {background:none}
+
+/* css/67501.css */
+.cell-edit-multiselect .checkboxes_dropdown__list .checkboxes_dropdown__item:first-child .checkboxes_dropdown__label {padding-top:4px}
+
+/* css/67501.css */
+.cell-edit-multiselect .checkboxes_dropdown__title_wrapper {display:none}
+
+/* css/67501.css */
+.cell-edit-multiselect .checkboxes_dropdown__list__wrapper__inner {max-height:355px;overflow-x:hidden;overflow-y:auto}
+
+/* css/67501.css */
+.cell-edit .segments-page-item__fields .linked-form__field-multiselect .checkboxes_dropdown__title-selected,.cell-edit__form.card-holder__fields .linked-form__field-multiselect .checkboxes_dropdown__title-selected {width:auto}
+
+/* css/67501.css */
+.cell-edit .segments-page-item__fields .linked-form__field-multiselect .checkboxes_dropdown,.cell-edit__form.card-holder__fields .linked-form__field-multiselect .checkboxes_dropdown {width:100%}
+
+/* css/67501.css */
+.list-events__event-type-controls .checkboxes_dropdown__list {max-height:180px}
+
+/* css/67501.css */
+.desktop .inbox-filter .checkboxes_dropdown__list,.inbox-holder .inbox-filter .checkboxes_dropdown__list {margin-bottom:0;max-height:260px}
+
+/* css/67501.css */
+.desktop .inbox-filter .checkboxes_dropdown__title,.inbox-holder .inbox-filter .checkboxes_dropdown__title {width:100%}
+
+/* css/67501.css */
+.desktop .inbox-filter .checkboxes_dropdown__title-item,.inbox-holder .inbox-filter .checkboxes_dropdown__title-item {overflow:hidden;text-overflow:ellipsis}
+
+/* css/chunks/33200.df848c427485deb8.css */
+.amoform_sso__validation_error .certificate_settings_input,.amoform_sso__validation_error .checkboxes_dropdown__title_wrapper,.amoform_sso__validation_error .idp_settings_input,.amoform_sso__validation_error .sso_settings_input {border:1px solid var(--color-begonia)}
+
+/* css/chunks/33200.df848c427485deb8.css */
+.amoform_sso-group-select-dropdown .checkboxes_dropdown__title_wrapper {line-height:15px;padding:9.5px 25px 8.5px 9px}
+
+/* css/chunks/33200.df848c427485deb8.css */
+.amoform_sso-group-select-dropdown .checkboxes_dropdown__title_wrapper:after {border-bottom:1px solid;border-right:1px solid;content:"";height:6px;margin-left:7px;position:absolute;right:12px;top:13px;transform:rotate(45deg);width:6px}
+
+/* css/chunks/33200.df848c427485deb8.css */
+.amoform_sso-group-select-dropdown .checkboxes_dropdown__checkbox_master {display:none}
+
+/* css/chunks/33200.df848c427485deb8.css */
+.sso-modal .checkboxes_dropdown .checkboxes_dropdown__checkbox_master:not(.is-checked)~.checkboxes_dropdown__title-selected .checkboxes_dropdown__selected,.sso-modal .checkboxes_dropdown .checkboxes_dropdown__checkbox_master:not(.is-checked)~.checkboxes_dropdown__title-selected .checkboxes_dropdown__title {color:var(--palette-text-secondary-dark)}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .field .linked-form__dropdown .checkboxes_dropdown__title_wrapper {background:#fff!important}
+
+/* css/chunks/60048.887d3633aa5b1501.css */
+.a74330581 .checkboxes_dropdown__title {display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;width:100%}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__checkboxes-dropdown .checkboxes_dropdown__checkbox_master {display:none}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__checkboxes-dropdown .checkboxes_dropdown__list {width:-moz-fit-content;width:fit-content}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__checkboxes-dropdown .checkboxes_dropdown__title_wrapper {background:none;border:none;padding:0 0 2px}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__checkboxes-dropdown .checkboxes_dropdown__title {flex-direction:row}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__checkboxes-dropdown .checkboxes_dropdown__title-selected {width:unset}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__checkboxes-dropdown .checkboxes_dropdown__title-item {border-bottom:1px dashed #000;margin:0}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__checkboxes-dropdown .checkboxes_dropdown__title-item:not(:last-child):after {content:", ";white-space:pre}
+
+/* css/chunks/99990.c8ca3b774ebf60f6.css */
+.salesbot-designer__modal .salesbot-designer__checkboxes-dropdown .checkboxes_dropdown_icon {display:none}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.modal-wp-amoforms .amoforms__fields__container .amoforms__field__control .checkboxes_dropdown__checkbox_master {display:none}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.modal-wp-amoforms .amoforms__fields__container .amoforms__field__control .checkboxes_dropdown__title_wrapper {align-items:center;background:transparent;border:none;display:flex;height:30px;padding:10px 7px 6px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.modal-wp-amoforms .amoforms__fields__container .amoforms__field__control .checkboxes_dropdown_icon:after {border-bottom:1px solid hsla(0,0%,5%,.4);border-right:1px solid hsla(0,0%,5%,.4)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value .checkboxes_dropdown,.inbox-messaging-card-header .linked-form__field__value .checkboxes_dropdown,.segments-page-item__fields .linked-form__field__value .checkboxes_dropdown {padding:9px 0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value .checkboxes_dropdown html.mac.safari,.inbox-messaging-card-header .linked-form__field__value .checkboxes_dropdown html.mac.safari,.segments-page-item__fields .linked-form__field__value .checkboxes_dropdown html.mac.safari {padding:8px 0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value .checkboxes_dropdown__title,.inbox-messaging-card-header .linked-form__field__value .checkboxes_dropdown__title,.segments-page-item__fields .linked-form__field__value .checkboxes_dropdown__title {justify-content:center}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value .checkboxes_dropdown__title_wrapper,.inbox-messaging-card-header .linked-form__field__value .checkboxes_dropdown__title_wrapper,.segments-page-item__fields .linked-form__field__value .checkboxes_dropdown__title_wrapper {height:100%;padding:0!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value .checkboxes_dropdown__title-selected,.inbox-messaging-card-header .linked-form__field__value .checkboxes_dropdown__title-selected,.segments-page-item__fields .linked-form__field__value .checkboxes_dropdown__title-selected {height:100%}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value_disabled .checkboxes_dropdown__title,.card-holder__fields .linked-form__field__value_disabled .control--select--button-inner,.card-holder__fields .linked-form__field__value_disabled .currency-symbol,.card-holder__fields .linked-form__field__value_disabled .text-input,.card-holder__fields .linked-form__field__value_disabled label,.inbox-messaging-card-header .linked-form__field__value_disabled .checkboxes_dropdown__title,.inbox-messaging-card-header .linked-form__field__value_disabled .control--select--button-inner,.inbox-messaging-card-header .linked-form__field__value_disabled .currency-symbol,.inbox-messaging-card-header .linked-form__field__value_disabled .text-input,.inbox-messaging-card-header .linked-form__field__value_disabled label,.segments-page-item__fields .linked-form__field__value_disabled .checkboxes_dropdown__title,.segments-page-item__fields .linked-form__field__value_disabled .control--select--button-inner,.segments-page-item__fields .linked-form__field__value_disabled .currency-symbol,.segments-page-item__fields .linked-form__field__value_disabled .text-input,.segments-page-item__fields .linked-form__field__value_disabled label {-webkit-text-fill-color:var(--palette-text-primary);opacity:.6}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field .text-input:not(.checkboxes_dropdown__search-input),.segments-page-item__fields .linked-form__field .text-input:not(.checkboxes_dropdown__search-input) {height:32px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .checkboxes_dropdown .checkboxes_dropdown__list,.segments-page-item__fields .checkboxes_dropdown .checkboxes_dropdown__list {border:1px solid var(--palette-border-primary);border-radius:0;border-bottom-left-radius:0;border-bottom-right-radius:0;border-radius:var(--border-radius-default);left:-36px;top:-3px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+html.safari .card-holder__fields .checkboxes_dropdown .checkboxes_dropdown__list:not(.checkboxes_dropdown__expanded-to-top),html.safari .segments-page-item__fields .checkboxes_dropdown .checkboxes_dropdown__list:not(.checkboxes_dropdown__expanded-to-top) {bottom:auto;top:-3.5px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-multiselect .checkboxes_dropdown__title_wrapper,.segments-page-item__fields .linked-form__field-multiselect .checkboxes_dropdown__title_wrapper {background:none;border:0;padding:9px 0 8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field-multiselect .checkboxes_dropdown__checkbox_master,.card-holder__fields .linked-form__field-multiselect .checkboxes_dropdown_icon,.segments-page-item__fields .linked-form__field-multiselect .checkboxes_dropdown__checkbox_master,.segments-page-item__fields .linked-form__field-multiselect .checkboxes_dropdown_icon {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .checkboxes_dropdown .checkboxes_dropdown__checkbox_master:not(.is-checked)~.checkboxes_dropdown__title-selected .checkboxes_dropdown__selected,.card-holder__fields .checkboxes_dropdown .checkboxes_dropdown__checkbox_master:not(.is-checked)~.checkboxes_dropdown__title-selected .checkboxes_dropdown__title,.segments-page-item__fields .checkboxes_dropdown .checkboxes_dropdown__checkbox_master:not(.is-checked)~.checkboxes_dropdown__title-selected .checkboxes_dropdown__selected,.segments-page-item__fields .checkboxes_dropdown .checkboxes_dropdown__checkbox_master:not(.is-checked)~.checkboxes_dropdown__title-selected .checkboxes_dropdown__title {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .checkboxes_dropdown__title-item:first-child:after,.segments-page-item__fields .checkboxes_dropdown__title-item:first-child:after {border-bottom:1px solid var(--palette-text-secondary-light);border-right:1px solid var(--palette-text-secondary-light);content:"";height:6px;margin-left:7px;position:absolute;top:calc(50% - 5px);transform:rotate(45deg);width:6px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search_has-changes .checkboxes_dropdown__list:not(.checkboxes_dropdown__expanded-to-top) {margin-bottom:70px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search__right .checkboxes_dropdown__list:not(.checkboxes_dropdown__expanded-to-top) {margin-bottom:10px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item_task-types .checkboxes_dropdown__list {max-height:246px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__label,.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .control--select--list--item,.filter__custom_settings__item .control--suggest--list--item,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head,.filter__custom_settings__item input.text-input {border-bottom-width:1px;color:var(--palette-text-secondary-dark);font-size:13px;height:auto;line-height:15px;padding-bottom:6px;padding-top:7px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__label,.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head,.filter__custom_settings__item input.text-input {background:var(--palette-background-primary)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__item:first-child {padding-top:2px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__item:last-child {padding-bottom:1px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__label {background:none;overflow:hidden;padding-bottom:4px;padding-left:5px;padding-top:4px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__label_title {margin-left:5px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head {padding-left:26px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown_icon {right:0;top:14px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown .checkboxes_dropdown__checkbox_master {left:5px;top:6px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item.glow .filter__custom_settings__item__value-wrapper .checkboxes_dropdown_icon,.filter__custom_settings__item.glow .filter__custom_settings__item__value-wrapper .js-filter-field-clear {display:none}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item.glow .checkboxes-search__title-wrapper,.filter__custom_settings__item.glow .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item.glow .control--select--button,.filter__custom_settings__item.glow .date_field_wrapper:not(.date_filter__period_range__controls_field) .date_field,.filter__custom_settings__item.glow .date_filter__head,.filter__custom_settings__item.glow .pipeline-select-wrapper.folded .pipeline-select,.filter__custom_settings__item.glow .suggest-manager-filter-users_select,.filter__custom_settings__item.glow input.text-input:not(.checkboxes_dropdown__search-input),.filter__custom_settings__item.glow.filter__custom_settings__item_suggest-manager {border:1px solid #2798d5}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__fields .linked-form__field__value .checkboxes_dropdown {padding:5px 0}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__fields .control-checkbox:not(.checkboxes_dropdown__label) .control-checkbox__helper,.segments-page-item__fields .js-linked-has-actions .linked-form__cf,.segments-page-item__fields .linked-form__cf.text-input,.segments-page-item__fields .linked-form__field-date .date_field_wrapper,.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper {height:25px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.list-digital-pipeline .checkboxes_dropdown__title_wrapper,.list-digital-pipeline .control--select--button,.segment-page-modal-trigger .checkboxes_dropdown__title_wrapper,.segment-page-modal-trigger .control--select--button {background:var(--palette-background-primary)}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-item .checkboxes_dropdown__title-item {cursor:default}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-group-conversational .digital-pipeline__edit-item .digital-pipeline__edit-event-source-list.checkboxes_dropdown_index {z-index:11}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-group-conversational .digital-pipeline__edit-item .digital-pipeline__edit-event-source-list .checkboxes_dropdown__list:not(.checkboxes_dropdown__expanded-to-top) {right:22px;top:7px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-group-conversational .digital-pipeline__edit-item[data-id="154"] .digital-pipeline__edit-event-source-list .checkboxes_dropdown__list,.digital-pipeline__edit-group-conversational .digital-pipeline__edit-item[data-id="155"] .digital-pipeline__edit-event-source-list .checkboxes_dropdown__list,.digital-pipeline__edit-group-conversational .digital-pipeline__edit-item[data-id="156"] .digital-pipeline__edit-event-source-list .checkboxes_dropdown__list {right:auto}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-source-list .checkboxes_dropdown__checkbox_master,.digital-pipeline__edit-event-source-list .checkboxes_dropdown_icon {display:none}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-source-list .checkboxes_dropdown__list {max-width:270px;overflow-x:hidden;right:auto}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-source-list .checkboxes_dropdown__list:not(.checkboxes_dropdown__expanded-to-top) {left:auto;right:0;top:-11px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-source-list .checkboxes_dropdown__title {flex-shrink:1;min-width:0}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-source-list .checkboxes_dropdown__title_wrapper {background:none;border-color:transparent;color:#4f85bb;margin-left:5px;padding:0;-webkit-text-decoration:underline;text-decoration:underline}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-source-list .checkboxes_dropdown__title-selected {width:100%}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-source-list .checkboxes_dropdown__title-item {overflow:hidden;text-overflow:ellipsis}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-source-list .checkboxes_dropdown__label_title,.digital-pipeline__edit-event-source-list .checkboxes_dropdown__label_title--source-icon {overflow:hidden}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-source-list .checkboxes_dropdown__label_title-text {overflow:hidden;text-overflow:ellipsis}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.chats-integrations-list .control-checkbox:not(.checkboxes_dropdown__label) .control-checkbox__helper {background:none;border:none;height:32px;position:inherit;width:24px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.chats-integrations-list .control-checkbox:not(.checkboxes_dropdown__label) .control-checkbox__helper:before {background:#516570;content:"";height:1px;left:auto;position:absolute;right:0;top:50%;width:9px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.chats-integrations-list .control-checkbox:not(.checkboxes_dropdown__label) .control-checkbox__helper:after {border:1px solid #516570;border-radius:50%;content:"";height:14px;left:0;position:absolute;top:calc(50% - 7px);width:14px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.chats-integrations-list .control-checkbox:not(.checkboxes_dropdown__label) input:checked~.control-checkbox__helper {background:none}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.chats-integrations-list .control-checkbox:not(.checkboxes_dropdown__label) input:checked~.control-checkbox__helper:before {left:0;right:auto}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.chats-integrations-list .control-checkbox:not(.checkboxes_dropdown__label) input:checked~.control-checkbox__helper:after {background:var(--edit_border_color);border-color:transparent;left:inherit;right:0}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.chats-integrations-list .control-checkbox:not(.checkboxes_dropdown__label) input:focus~.control-checkbox__helper:after {border-color:var(--base_icon_active)}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.cleaning_rules__wrapper .checkboxes_dropdown .checkboxes_dropdown__list {border:1px solid var(--palette-border-primary);border-radius:0;border-bottom-left-radius:0;border-bottom-right-radius:0;max-height:255px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+html.safari .cleaning_rules__wrapper .checkboxes_dropdown .checkboxes_dropdown__list:not(.checkboxes_dropdown__expanded-to-top) {bottom:auto;top:-3.5px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.cleaning_rules__wrapper .cleaning_rules__item .checkboxes_dropdown__title_wrapper {background:none;border:0;padding:9px 0 8px}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.cleaning_rules__wrapper .cleaning_rules__item .checkboxes_dropdown__checkbox_master,.cleaning_rules__wrapper .cleaning_rules__item .checkboxes_dropdown_icon {display:none}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.cleaning_rules__wrapper .checkboxes_dropdown .checkboxes_dropdown__checkbox_master:not(.is-checked)~.checkboxes_dropdown__title-selected .checkboxes_dropdown__selected,.cleaning_rules__wrapper .checkboxes_dropdown .checkboxes_dropdown__checkbox_master:not(.is-checked)~.checkboxes_dropdown__title-selected .checkboxes_dropdown__title {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/files.9cfdd0e71d37db74.css */
+.cleaning_rules__wrapper .checkboxes_dropdown__title-item:first-child:after {border-bottom:1px solid var(--palette-text-secondary-light);border-right:1px solid var(--palette-text-secondary-light);content:"";height:6px;margin-left:7px;position:absolute;top:calc(50% - 5px);transform:rotate(45deg);width:6px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .checkboxes_dropdown.expanded .checkboxes_dropdown__list {left:-1px;width:294px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .checkboxes_dropdown.expanded .checkboxes_dropdown__list label {padding-top:7px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .checkboxes_dropdown .control-checkbox__text {transform:none}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .checkboxes_dropdown__title-item {color:hsla(217,8%,44%,.5)}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .checkboxes_dropdown .is-checked+.checkboxes_dropdown__title-selected .checkboxes_dropdown__title-item {color:var(--palette-text-primary)}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field-2 .checkboxes_dropdown_icon:after {right:12px;top:calc(50% - 5px)}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field-2 .checkboxes_dropdown__title_wrapper {background:linear-gradient(0deg,#fff,#fff),linear-gradient(0deg,#fcfcfc,#fcfcfc),#fff;border-bottom-width:1px;font-family:PT Sans,sans-serif;font-size:15px;margin-bottom:8px;text-transform:none}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field-2 .checkboxes_dropdown__title-item {color:hsla(217,8%,44%,.5)}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field-2 .checkboxes_dropdown__title-selected {white-space:pre-wrap;width:calc(100% - 30px)}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .checkboxes_dropdown {left:0;margin:0}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .checkboxes_dropdown__title_wrapper {background:none;border:none}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .checkboxes_dropdown__title-selected {white-space:pre-wrap}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-item-cc_type .checkboxes_dropdown {min-height:29px}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .button-input-with-menu,.button-input__context-menu,.checkboxes_dropdown__title:after,.control--select--button:after,.feed-compose,.left-menu,.multisuggest__suggest-wrapper,.tips {display:none!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .linked-form__field-multiselect .checkboxes_dropdown__list,.linked-form__field-multiselect .control--select--list {display:block!important;padding-bottom:4px;position:static!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .linked-form__field-multiselect .checkboxes_dropdown__list {border:none!important;max-height:none}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .linked-form__field-multiselect .checkboxes_dropdown__title_wrapper {display:none}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .linked-form__field-multiselect .checkboxes_dropdown {padding:0!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .linked-form__field-multiselect .control-checkbox.checkboxes_dropdown__label {align-items:center;white-space:normal}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .linked-form__field-multiselect .control-checkbox.checkboxes_dropdown__label {margin:0 0 15px!important;padding:0!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .linked-form__field-multiselect .checkboxes_dropdown__search-wrapper {display:none}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .checkboxes_dropdown__list__wrapper__inner {padding-top:5px}
+}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.read_mode .checkboxes_dropdown__title_wrapper {background:transparent;border-bottom-width:1px;border-color:#dfdfdf;cursor:default}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.input-hook-destination-wrapper,.web-hooks .checkboxes_dropdown {display:inline-block;margin-right:7px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.web-hooks .checkboxes_dropdown {width:217px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.web-hooks .checkboxes_dropdown__title_wrapper {padding:9px 0 9px 38px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.edit-integration-modal .checkboxes_dropdown__title_wrapper {background:var(--palette-background-primary);border-bottom-width:1px;box-shadow:inset 0 -1px 0 0 #f2f2f2;padding:8px 0 7px 38px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.edit-integration-modal .checkboxes_dropdown__checkbox_master {top:5px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.edit-integration-modal .checkboxes_dropdown_icon {top:15px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.edit-integration-modal .control-checkbox.checkboxes_dropdown__label {padding-bottom:5px;padding-top:5px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.edit-integration-modal__external .modal-body .edit-integration-modal__checkboxes-acces .checkboxes_dropdown__title_wrapper {padding:8px 0 8px 40px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.edit-integration-modal__internal .modal-body .edit-integration-modal__checkboxes-acces .checkboxes_dropdown__title_wrapper {padding:8px 0 7px 40px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-create__access-checkboxes .checkboxes_dropdown__title {overflow:hidden}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-create__access-checkboxes .checkboxes_dropdown__title-item {overflow:hidden;text-overflow:ellipsis}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-create__access-checkboxes .checkboxes_dropdown__title_wrapper {padding:8px 0 7px 35px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-create__access-checkboxes .checkboxes_dropdown__label.control-checkbox {padding:5px 8px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-create__access-checkboxes .checkboxes_dropdown__checkbox_master {top:5px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-create__access-checkboxes .checkboxes_dropdown_icon {right:-3px;top:15px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit__access-checkboxes .checkboxes_dropdown.expanded .checkboxes_dropdown__list {top:-9px!important}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit__access-checkboxes .checkboxes_dropdown__title_wrapper {background:transparent;border:none;padding:0;width:auto}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit__access-checkboxes .checkboxes_dropdown__title_wrapper .control-checkbox {display:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit__access-checkboxes .checkboxes_dropdown__title-item:first-child:after {border-bottom:1px solid #848c90;border-right:1px solid #848c90;content:"";height:6px;margin-left:7px;position:absolute;top:calc(50% - 5px);transform:rotate(45deg);width:6px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit__access-checkboxes .checkboxes_dropdown__label.control-checkbox {padding:5px 8px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit__access-checkboxes .checkboxes_dropdown__checkbox_master {top:5px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit__access-checkboxes .checkboxes_dropdown_icon {display:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.webhooks-edit-modal .checkboxes_dropdown {flex:0 1 auto;margin-right:6px;width:90px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.webhooks-edit-modal .checkboxes_dropdown .checkboxes_dropdown__checkbox_master {top:5px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.webhooks-edit-modal .checkboxes_dropdown .checkboxes_dropdown__title_wrapper {background:var(--palette-background-primary);border-bottom-width:1px;box-shadow:inset 0 -1px 0 0 #f2f2f2;padding:8px 0 7px 38px;width:220px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.webhooks-edit-modal .checkboxes_dropdown .checkboxes_dropdown__list {overflow-x:hidden;width:260px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.webhooks-edit-modal .checkboxes_dropdown .checkboxes_dropdown_icon {right:-3px;top:15px;transform:scale(1.2)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.cr-countries-dropdown .checkboxes_dropdown__title_wrapper {background:var(--palette-background-primary);border-color:var(--palette-border-primary);border-width:1px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.cr-countries-dropdown .checkboxes_dropdown__list__wrapper__inner {overflow-x:hidden}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.validate-has-error.cr-countries-dropdown .checkboxes_dropdown__title_wrapper {border-color:var(--color-begonia)}

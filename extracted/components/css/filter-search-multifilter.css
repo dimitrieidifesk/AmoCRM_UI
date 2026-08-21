@@ -1,0 +1,22 @@
+/* css/chunks/common.098ba4c762cde533.css */
+@media (max-width:1200px) {
+  .filter-search-multifilter,.filter-search_two-pane {min-width:calc(768 - 65px);right:auto!important}
+}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search-multifilter .filter-search__form-wrapper,.filter-search_two-pane .filter-search__form-wrapper {flex:2 0 55%;max-width:300px;width:55%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search-multifilter .filter-search__right {padding-bottom:0;padding-top:0}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search-multifilter.filter-search_has-changes .filter-search__right {padding-bottom:50px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search:not(.filter-search-multifilter) .filter-search__tags-lib {margin-top:-16px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search:not(.filter-search-multifilter) .tags-lib .filter-search__tags-holder,.filter-search:not(.filter-search-multifilter) .tags-lib .tags-lib__link-text_tags-more {margin-bottom:5px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search-multifilter .tags-lib__items-suggest {padding-bottom:25px}

@@ -1,0 +1,8 @@
+/* css/67501.css */
+.pagination-pages {display:inline-block}
+
+/* css/67501.css */
+html.no-touch .pagination-pages:hover .pagination-link__wrapper.pagination-link__wrapper-active {border-bottom:none}
+
+/* css/67501.css */
+#list_pagination .pagination-pages {margin-left:10px}

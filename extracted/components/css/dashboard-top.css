@@ -1,0 +1,5 @@
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-top {display:flex;flex-direction:column;height:254px;position:relative;transition:opacity .5s,height .5s cubic-bezier(.04,.92,.1,.9) .13s}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-main-holder_settings-mode .dashboard-top {height:672px;opacity:0;transition:opacity .5s,height .5s cubic-bezier(.04,.92,.1,.9)}

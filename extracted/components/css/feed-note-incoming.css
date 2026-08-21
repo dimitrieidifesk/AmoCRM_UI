@@ -1,0 +1,248 @@
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-external:not(.feed-note-incoming) .amojo-voice__play-button {background:var(--amojo-voice-progress-color-light)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-external:not(.feed-note-incoming) .amojo-voice__play-button svg {fill:var(--palette-external-message-background)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-external:not(.feed-note-incoming) .amojo-voice__duration .amojo-voice__line {background:var(--amojo-voice-progress-color)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-external:not(.feed-note-incoming) .amojo-voice__duration .amojo-voice__progress {background:var(--amojo-voice-progress-color-light)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-external:not(.feed-note-incoming) .amojo-voice__duration .amojo-voice__slider {background:var(--amojo-voice-progress-color-light)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-external:not(.feed-note-incoming) .amojo-voice__transcription {color:var(--amojo-voice-progress-color-light)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-external:not(.feed-note-incoming) .amojo-voice__transcription-button {background:var(--amojo-voice-progress-color)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-external:not(.feed-note-incoming) .amojo-voice__transcription-button-svg {fill:#fff}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-external:not(.feed-note-incoming) .amojo-voice__time {color:var(--amojo-voice-progress-color-light)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming),.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) {flex-direction:row-reverse;padding-bottom:57px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__body a,.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__joined-attach a,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__body a,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__joined-attach a {color:#fff}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__content,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__content {color:#fff}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__message_paragraph ::selection,.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__message_paragraph::selection,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__message_paragraph ::selection,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__message_paragraph::selection {background-color:#ddeffa}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__icon,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__icon {margin-left:10px;margin-right:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__icon_replied-to,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__icon_replied-to {align-self:flex-start;margin-left:0;margin-right:10px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__header,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__header {color:hsla(0,0%,100%,.7);overflow:visible}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__bubble-tail,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__bubble-tail {bottom:0;position:absolute;right:-4px;transform:rotateY(180deg);fill:var(--palette-external-message-background)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .preload-file__item-title,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .preload-file__item-title {color:#fff}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .preload-file__item-size,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .preload-file__item-size {color:hsla(0,0%,100%,.7)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__reaction-wrapper,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__reaction-wrapper {justify-content:end;right:-4px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .feed-note__talk-outgoing,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .feed-note__talk-outgoing {align-self:flex-end;margin-left:auto;margin-top:20px;position:unset}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .feed-note__header,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .feed-note__header {color:var(--palette-text-secondary-dark);overflow:visible}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .feed-note__content,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .feed-note__content {background:var(--palette-background-default)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .feed-note__bubble-tail,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .feed-note__bubble-tail {bottom:0;left:-4px;position:absolute;fill:var(--palette-background-default)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .preload-file__item-title,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .preload-file__item-title {color:var(--palette-text-primary)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .preload-file__item-size,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .preload-file__item-size {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .feed-note__reaction,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .feed-note__reaction {background:var(--palette-background-primary);border:1px solid var(--palette-border-primary);min-width:42px;z-index:1}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .feed-note__reaction:hover,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .feed-note__reaction:hover {background-color:var(--palette-hover-default);border:1px solid var(--palette-border-default)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .feed-note__reaction:hover .n-avatar,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .feed-note__reaction:hover .n-avatar {border:1px solid var(--palette-hover-default)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note-incoming .feed-note__reaction-avatar,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note-incoming .feed-note__reaction-avatar {border:1px solid var(--palette-emoji-user-avatar-border)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external.feed-note--story-comment:last-child.feed-note-block-reaction.feed-note-incoming,.feed-note-wrapper.feed-note-wrapper-mention .feed-note.feed-note-external.feed-note--story-comment:last-child.feed-note-block-reaction.feed-note-incoming {padding-bottom:30px!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note--secondary.feed-note.feed-note-external:not(.feed-note-incoming),.feed-note-wrapper.feed-note-wrapper-mention .feed-note--secondary.feed-note.feed-note-external:not(.feed-note-incoming) {flex-direction:row}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note--secondary.feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__header,.feed-note-wrapper.feed-note-wrapper-mention .feed-note--secondary.feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__header {color:var(--palette-text-secondary-dark)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note--secondary.feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__icon,.feed-note-wrapper.feed-note-wrapper-mention .feed-note--secondary.feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__icon {margin-left:0;margin-right:10px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note--secondary.feed-note.feed-note-external:not(.feed-note-incoming) a,.feed-note-wrapper.feed-note-wrapper-mention .feed-note--secondary.feed-note.feed-note-external:not(.feed-note-incoming) a {color:var(--base_button_active)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container,.js-note .feed-note .feed-note__content.quotation__container,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container {align-items:start;display:grid;flex-grow:0;grid-template-areas:"icon  header button" "icon  body button";max-height:52px;-webkit-user-select:none;user-select:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container:not([data-id=""]):not(.quotation__type_compose),.js-note .feed-note .feed-note__content.quotation__container:not([data-id=""]):not(.quotation__type_compose),.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container:not([data-id=""]):not(.quotation__type_compose) {cursor:pointer}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container[data-id=""]:not(.quotation__type_compose),.js-note .feed-note .feed-note__content.quotation__container[data-id=""]:not(.quotation__type_compose),.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container[data-id=""]:not(.quotation__type_compose) {pointer-events:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_compose,.feed-note__content.quotation__container.quotation__type_external.quotation-incoming,.feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming),.feed-note__content.quotation__container.quotation__type_internal,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_compose,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation-incoming,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming),.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_compose,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation-incoming,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming),.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal {border-radius:var(--border-radius-default);box-sizing:border-box;max-width:100%;width:max-content}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_compose .feed-note__body.quotation__body,.feed-note__content.quotation__container.quotation__type_external.quotation-incoming .feed-note__body.quotation__body,.feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .feed-note__body.quotation__body,.feed-note__content.quotation__container.quotation__type_internal .feed-note__body.quotation__body,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_compose .feed-note__body.quotation__body,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation-incoming .feed-note__body.quotation__body,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .feed-note__body.quotation__body,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal .feed-note__body.quotation__body,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_compose .feed-note__body.quotation__body,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation-incoming .feed-note__body.quotation__body,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .feed-note__body.quotation__body,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal .feed-note__body.quotation__body {margin:2px 0 0;overflow:hidden!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_compose .quotation__message-text,.feed-note__content.quotation__container.quotation__type_external.quotation-incoming .quotation__message-text,.feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .quotation__message-text,.feed-note__content.quotation__container.quotation__type_internal .quotation__message-text,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_compose .quotation__message-text,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation-incoming .quotation__message-text,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .quotation__message-text,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal .quotation__message-text,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_compose .quotation__message-text,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation-incoming .quotation__message-text,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .quotation__message-text,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal .quotation__message-text {font-size:13px;line-height:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external,.feed-note__content.quotation__container.quotation__type_internal,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal {margin:2px 0 6px;padding:7px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external.quotation__message_type-text,.feed-note__content.quotation__container.quotation__type_internal.quotation__message_type-text,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation__message_type-text,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal.quotation__message_type-text,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation__message_type-text,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal.quotation__message_type-text {padding:7px 13px 7px 8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external.quotation__container_attach,.feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation__container_attach,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation__container_attach,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach {margin:2px 0 7px;padding:8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external.quotation__container_attach~.feed-note__message_paragraph,.feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach~.feed-note__message_paragraph,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation__container_attach~.feed-note__message_paragraph,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach~.feed-note__message_paragraph,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation__container_attach~.feed-note__message_paragraph,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach~.feed-note__message_paragraph {margin:0 0 1px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external~.feed-note__joined-attach,.feed-note__content.quotation__container.quotation__type_internal~.feed-note__joined-attach,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external~.feed-note__joined-attach,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal~.feed-note__joined-attach,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external~.feed-note__joined-attach,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal~.feed-note__joined-attach {margin:0 0 6px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming),.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming),.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) {background:var(--palette-external-message-reply-background)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .quotation__attach,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .quotation__attach,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .quotation__attach {border-color:rgba(204,230,242,.6)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .quotation__message-text,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .quotation__message-text,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external:not(.quotation-incoming) .quotation__message-text {color:hsla(0,0%,100%,.7)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-video,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-video,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-video {margin:2px 0 6px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-video~.feed-note__message_paragraph,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-video~.feed-note__message_paragraph,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-video~.feed-note__message_paragraph {line-height:19px;margin:0 0 2px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_internal,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal {margin:2px 0 7px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach {padding:8px 13px 8px 8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach~.feed-note__message_paragraph,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach~.feed-note__message_paragraph,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal.quotation__container_attach~.feed-note__message_paragraph {margin:0 0 2px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external.quotation-incoming,.feed-note__content.quotation__container.quotation__type_internal,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation-incoming,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation-incoming,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal {background:rgba(0,0,0,.05)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-picture,.feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-video,.feed-note__content.quotation__container.quotation__type_internal.quotation__message_type-picture,.feed-note__content.quotation__container.quotation__type_internal.quotation__message_type-video,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-picture,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-video,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal.quotation__message_type-picture,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_internal.quotation__message_type-video,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-picture,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_external.quotation-incoming.quotation__message_type-video,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal.quotation__message_type-picture,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_internal.quotation__message_type-video {margin:2px 0 6px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_compose,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_compose,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_compose {background:rgba(0,0,0,.05);margin:8px 0 6px;max-height:48px;padding:8px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_compose .feed-note__body.quotation__body,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_compose .feed-note__body.quotation__body,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_compose .feed-note__body.quotation__body {margin:2px 0 0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach {margin:8px 0;max-height:52px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach .feed-note__body.quotation__body,.feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach .quotation__header,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach .feed-note__body.quotation__body,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach .quotation__header,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach .feed-note__body.quotation__body,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach .quotation__header {margin:1px 0 0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach .quotation__delete-button,.js-note .feed-note .feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach .quotation__delete-button,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container.quotation__type_compose.quotation__container_attach .quotation__delete-button {margin:2px 2px 0 6px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__attach,.js-note .feed-note .feed-note__content.quotation__container .quotation__attach,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__attach {border:1px solid var(--palette-text-secondary-dark);border-radius:var(--border-radius-default);box-sizing:border-box;color:var(--palette-text-secondary-dark);grid-area:icon;height:36px;margin:0 8px 0 0;padding:6px 5px 4px;width:36px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__attach-icon_referral,.js-note .feed-note .feed-note__content.quotation__container .quotation__attach-icon_referral,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__attach-icon_referral {border:0;padding:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__attach_location,.js-note .feed-note .feed-note__content.quotation__container .quotation__attach_location,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__attach_location {background:var(--palette-background-primary);border:0;border-radius:var(--border-radius-default);overflow:hidden;padding:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__attach_sticker,.js-note .feed-note .feed-note__content.quotation__container .quotation__attach_sticker,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__attach_sticker {padding:7px 5px 5px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__attach-icon,.js-note .feed-note .feed-note__content.quotation__container .quotation__attach-icon,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__attach-icon {display:block;height:100%;margin:-1px 0 0;width:100%}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__attach-icon.svg-inbox--location-dims,.js-note .feed-note .feed-note__content.quotation__container .quotation__attach-icon.svg-inbox--location-dims,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__attach-icon.svg-inbox--location-dims {margin:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__header,.js-note .feed-note .feed-note__content.quotation__container .quotation__header,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__header {grid-area:header;line-height:16px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__header .feed-note__amojo-user,.js-note .feed-note .feed-note__content.quotation__container .quotation__header .feed-note__amojo-user,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__header .feed-note__amojo-user {display:inline}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__body,.js-note .feed-note .feed-note__content.quotation__container .quotation__body,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__body {grid-area:body;overflow:hidden}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__message-text,.js-note .feed-note .feed-note__content.quotation__container .quotation__message-text,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__message-text {color:var(--palette-text-secondary-dark);margin:0}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__message-text a,.js-note .feed-note .feed-note__content.quotation__container .quotation__message-text a,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__message-text a {color:var(--palette-text-secondary-dark);cursor:default;pointer-events:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__delete-button,.js-note .feed-note .feed-note__content.quotation__container .quotation__delete-button,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__delete-button {cursor:pointer;grid-area:button;height:12px;margin:0 2px 0 6px;width:12px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note__content.quotation__container .quotation__delete-button .svg-common--cross-close-dims,.js-note .feed-note .feed-note__content.quotation__container .quotation__delete-button .svg-common--cross-close-dims,.js-note .feed-note.feed-note-incoming .feed-note__content.quotation__container .quotation__delete-button .svg-common--cross-close-dims {display:block;height:12px;width:12px;fill:#aaa}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-grouped-complex>.feed-note__body-subviews.feed-note__body-subviews_amojo-ex .js-grouped-subviews .feed-note-wrapper:not(:first-child) .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__replied-to {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-grouped-complex>.feed-note__body-subviews.feed-note__body-subviews_amojo-ex .js-grouped-subviews .feed-note-wrapper:not(:last-child) .feed-note.feed-note-external:not(.feed-note-incoming) {padding-bottom:calc(var(--feed-padding)*2)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-grouped-complex>.feed-note__body-subviews.feed-note__body-subviews_amojo-ex .js-grouped-subviews .feed-note-wrapper:not(:last-child) .feed-note.feed-note-external:not(.feed-note-incoming).feed-note-with-dialog {padding-bottom:57px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-grouped-complex>.feed-note__body-subviews.feed-note__body-subviews_amojo-ex .js-grouped-subviews .feed-note-wrapper:last-child .feed-note.feed-note-external.feed-note-incoming {padding-bottom:calc(var(--feed-padding)*2)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper-grouped-complex>.feed-note__body-subviews.feed-note__body-subviews_amojo-ex .js-grouped-subviews .feed-note-wrapper:last-child .feed-note.feed-note-external.feed-note-incoming .feed-note__talk,.feed-note-wrapper-grouped-complex>.feed-note__body-subviews.feed-note__body-subviews_amojo-ex .js-grouped-subviews .feed-note-wrapper:last-child .feed-note.feed-note-external.feed-note-incoming .feed-note__talk-outgoing {bottom:20px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-incoming .feed-note__rich-link,.feed-note-incoming .feed-note__rich-link a {color:var(--palette-text-secondary-dark);opacity:1}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-note-wrapper.feed-note-wrapper-amojo .feed-note.feed-note-external:not(.feed-note-incoming) .feed-note__body a.feed-note__rich-link_domain {color:inherit}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.content__card-holder-mail_thread .feed-note-wrapper-mail_message .feed-note-incoming {background:var(--palette-background-primary)}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.content__card-holder-mail_thread .feed-note-wrapper-mail_message .feed-note-incoming .feed-note__icon-direction:before {background:var(--palette-background-primary)}

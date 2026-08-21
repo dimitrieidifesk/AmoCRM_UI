@@ -1,0 +1,6 @@
+.element_detail_wrapper .card-tabs-slider,.element_detail_wrapper .card-tabs__item_preload:after {
+  background:#62757d;
+}
+.card-tabs-slider {
+  background:var(--palette-background-primary);
+}

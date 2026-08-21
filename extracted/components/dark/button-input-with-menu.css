@@ -1,0 +1,32 @@
+.card-holder__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu,.segments-page-item__fields .linked-forms__group-toggler-dots .button-input-more .button-input-with-menu {
+  background:transparent;
+  border:none;
+}
+.list-multiple-actions__item__more-btn .button-input.button-input-with-menu {
+  background:none;
+  border:none;
+  box-shadow:none;
+}
+html.no-touch .list-multiple-actions__item__more-btn .button-input.button-input-with-menu {
+  background:none;
+  border:none;
+}
+.feed-note-file .button-input-more .button-input-with-menu {
+  background:none;
+  border:none;
+  box-shadow:none!important;
+}
+.thread_modal .mail_thread__create-more .button-input-with-menu {
+  background:transparent;
+  border:none;
+}
+.thread_modal .mail_thread__create-more .button-input-with-menu.button-input-pressed {
+  box-shadow:none;
+}
+.content__card-holder-mail_thread .mail_thread__create-more .button-input-with-menu {
+  background:transparent;
+  border:none;
+}
+.content__card-holder-mail_thread .mail_thread__create-more .button-input-with-menu.button-input-pressed {
+  box-shadow:none;
+}

@@ -1,0 +1,19 @@
+.analytics__pipeline .calculation__rows .list__row .item__row .item .percent__graph .decoration {
+  border-bottom:32px solid transparent;
+  border-left:0 solid transparent;
+  border-right-color:inherit;
+  border-top:0 solid transparent;
+}
+.analytics__pipeline .calculation__rows .list__row .item__row.item__row__last .item .percent__graph .decoration {
+  background:none;
+  border-bottom-color:transparent!important;
+  border-left-color:transparent!important;
+  border-right-color:inherit!important;
+  border-top-color:transparent!important;
+}
+.lt-analytics__customers-pipeline-item .percent__graph .decoration {
+  border-bottom:32px solid transparent;
+  border-left:0 solid transparent;
+  border-right-color:inherit;
+  border-top:0 solid transparent;
+}

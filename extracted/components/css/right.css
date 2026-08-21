@@ -1,0 +1,59 @@
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-tour__modal-success.right {margin-left:-200px}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+html.touch .welcome-tour__modal-success.right {margin-left:-180px}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-tour__step__sidebar.right {right:calc(var(--welcome_sidebar_width)*-1)}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-tour__step__sidebar.right~.welcome-tour__step__content {left:var(--left-menu-width);right:var(--welcome_sidebar_width)}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+html.touch .welcome-tour__step__sidebar.right {right:calc(var(--welcome_sidebar_tablet_width)*-1)}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+html.touch .welcome-tour__step__sidebar.right~.welcome-tour__step__content {right:var(--welcome_sidebar_tablet_width)}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-tour__step.welcome-tour__step-animated .welcome-tour__step__sidebar.right {transform:translate3d(-100%,0,0)}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-tour__step__controls__control.left,.welcome-tour__step__controls__control.right {height:30px}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-tour__step__controls__control.right {order:3}
+
+/* css/chunks/301.8c093b8ebd920961.css */
+.validation-button-cap__arrow.right {left:auto;padding:10px 10px 10px 20px;right:0}
+
+/* css/chunks/301.8c093b8ebd920961.css */
+.validation-button-cap__arrow.right b {transform:rotate(180deg)}
+
+/* css/chunks/47826.d110640f4b1599d6.css */
+.integrations-slider .dg-container_com .left_click,.integrations-slider .dg-container_com .right_click {height:244px;width:585px}
+
+/* css/chunks/47826.d110640f4b1599d6.css */
+.integrations-slider .dg-container_com .right_click {left:787px;top:-144px}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.right_column__purchase_button {padding-bottom:12px;padding-top:17px}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.right_column__purchase_button.expanded {padding-top:25px}
+
+/* css/chunks/billing_global.2439c79d765a6590.css */
+.right_column__purchase_button {padding-bottom:8px;padding-top:17px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton-element__icon.right {margin-left:10px;margin-right:0}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.page_content__horiz_nav a,.right_click {cursor:pointer}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.right_click {height:277px;left:608px;position:absolute;top:-162px;transform:translateX(162px) translateZ(-136px) rotateY(-21deg);width:450px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.dg-container_com .right_click {height:180px;left:680px;top:-74px;transform:unset}

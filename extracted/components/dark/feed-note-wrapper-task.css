@@ -1,0 +1,66 @@
+.feed-note-wrapper-task .feed-note {
+  background:var(--palette-background-primary);
+}
+.feed-note-wrapper-task .feed-note__icon-inner {
+  border-color:#2bd153;
+  fill:#2bd153;
+}
+.feed-note-wrapper-task .feed-note_completed-appointment .feed-note__icon-inner,.feed-note-wrapper-task .feed-note_expired-appointment .feed-note__icon-inner {
+  border-color:var(--palette-tasks-date-appointment);
+  fill:var(--palette-tasks-date-appointment);
+}
+.feed-note-wrapper-task .feed-note__tasks-joined>.feed-note-wrapper .feed-note {
+  border-bottom:0;
+  border-left-color:var(--palette-border-default);
+  border-right-color:var(--palette-border-default);
+  border-top:0;
+}
+.feed-note-wrapper-task .feed-note__tasks-joined>.feed-note-wrapper .feed-note .feed-note__body {
+  color:var(--palette-text-secondary-light);
+}
+.feed-note-wrapper-task .feed-note__tasks-joined>.feed-note-wrapper .feed-note .feed-note__body a {
+  color:var(--feed-blue-link-color);
+}
+.feed-note-wrapper-task .feed-note__body_task-completed .feed-note__task-text {
+  color:var(--palette-text-primary);
+}
+.feed-note-wrapper-task .feed-note__body_task-completed .feed-note__task-type-name {
+  color:var(--palette-text-primary);
+}
+.feed-note-wrapper-task .feed-note__body_task-expired-appointment .feed-note__task-text {
+  color:var(--palette-text-primary);
+}
+.feed-note-wrapper-task .feed-note__body_task-expired-appointment .feed-note__task-type-name {
+  color:var(--palette-text-primary);
+}
+.feed-note-wrapper-task .feed-note__task-result-edit__textarea {
+  background:none;
+  color:var(--palette-text-primary);
+}
+.feed-note-wrapper-task .feed-note__actions button.button-input.feed-note__actions__button {
+  background:#8591a5;
+  border-color:transparent;
+  color:#fff;
+}
+.card-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future,.thread-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future {
+  background:transparent;
+  border-color:transparent;
+}
+.card-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__icon,.thread-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__icon {
+  color:#24bc8c;
+  fill:#24bc8c;
+}
+.card-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__icon:after,.card-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__icon:before,.thread-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__icon:after,.thread-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__icon:before {
+  background:#24bc8c;
+}
+.card-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__inner-content,.card-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__inner-header,.thread-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__inner-content,.thread-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future.today:not(.expanded) .card-task__inner-header {
+  color:#24bc8c;
+}
+.card-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future .card-task__icon,.thread-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future .card-task__icon {
+  border-color:transparent;
+  color:#c4c4c4;
+  fill:#c4c4c4;
+}
+.card-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future .card-task__icon:after,.card-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future .card-task__icon:before,.thread-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future .card-task__icon:after,.thread-holder__feed .notes-wrapper__tasks .feed-note-wrapper-task:not(:only-child):not(.feed-note-wrapper-in-edit) .card-task-future .card-task__icon:before {
+  background:#dcdcdc;
+}

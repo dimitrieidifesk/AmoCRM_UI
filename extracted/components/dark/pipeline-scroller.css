@@ -1,0 +1,13 @@
+html.no-touch .pipeline-scroller.js-hs-scroller:after {
+  background:var(--palette-background-default);
+}
+.pipeline-scroller .unsorted__external-pointer {
+  border:8px solid transparent;
+  border-left:none;
+  border-right-color:#d2d3d5;
+}
+.pipeline-scroller .unsorted__internal-pointer {
+  border:7px solid transparent;
+  border-left:none;
+  border-right-color:#fff;
+}

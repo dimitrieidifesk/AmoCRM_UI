@@ -1,0 +1,32 @@
+.element_detail_wrapper .card-holder_element__close {
+  background:var(--palette-background-secondary-900);
+}
+.element_detail_wrapper .card-holder_element__secondary-save {
+  background:var(--palette-background-primary);
+  border-color:var(--palette-text-secondary-light);
+  color:var(--palette-text-secondary-light);
+}
+.modal_catalogs .modal-body_invoice .card-holder_element__close {
+  color:var(--palette-text-primary);
+}
+.card-holder {
+  background-color:var(--palette-background-default);
+}
+.card-holder:before {
+  background:var(--palette-background-secondary-800);
+}
+.card-holder_mail {
+  background-color:transparent;
+}
+.card-holder_mail:before {
+  background-color:transparent;
+}
+.card-holder_fake {
+  background:var(--palette-background-default);
+}
+.card-holder.content__card-holder-mail_thread--fake {
+  background:transparent;
+}
+.card-holder.content__card-holder-mail_thread--fake:before {
+  background:var(--palette-background-default);
+}

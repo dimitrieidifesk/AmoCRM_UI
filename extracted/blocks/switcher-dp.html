@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Тумблер — amoCRM</title>
+<link rel="stylesheet" href="switcher-dp.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Тумблер</b>
+  <span>pipeline-setup · .switcher_wrapper · вариантов: 4</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<!-- Тумблер — вариант 1 (pipeline-setup, .switcher_wrapper) -->
+<div class="digital-pipeline js-scroll-x-container js-hs-scroller custom-scroll list__table__holder demo-wrap"><div class="digital-pipeline__body pipeline__body demo-wrap"><div class="digital-pipeline__lead-sources-wrapper demo-wrap"><div class="dp-sources demo-wrap"><div class="dp-sources__unsorted demo-wrap"><div class="dp-sources__unsorted-checkbox demo-wrap"><div class="switcher_wrapper"><label for="unsorted-checkbox-toggler" class="switcher switcher__on" id=""></label><input type="checkbox" value="Y" name="unsorted-checkbox-toggler" id="unsorted-checkbox-toggler" class="switcher__checkbox js-unsorted-checkbox" checked=""></div></div></div></div></div></div></div>
+
+<!-- Тумблер — вариант 2 (pipeline-setup, .switcher_wrapper) -->
+<div class="digital-pipeline__row digital-pipeline__row_handler-row digital-pipeline__row_handler-row__single demo-wrap"><div class="digital-pipeline__statuses-row demo-wrap"><div class="digital-pipeline__item digital-pipeline__item_even digital-pipeline__item_win-customer_container digital-pipeline__item_system digital-pipeline__item_system_status ui-resizable demo-wrap"><div class="digital-pipeline__item_win-customer demo-wrap"><div class="dp-leads-win-customer demo-wrap"><div class="dp-leads-win-customer__inner demo-wrap"><div class="switcher_wrapper dp-leads-win-customer__switcher"><label for="win_customer_switcher" class="switcher switcher__off" id=""></label><input type="checkbox" value="Y" name="enabled" id="win_customer_switcher" class="switcher__checkbox"></div></div></div></div></div></div></div>
+
+<!-- Тумблер — вариант 3 (pipeline-setup, .switcher_wrapper) -->
+<div class="digital-pipeline__row digital-pipeline__row_handler-row digital-pipeline__row_handler-row__single demo-wrap"><div class="digital-pipeline__statuses-row demo-wrap"><div class="digital-pipeline__item digital-pipeline__item_even digital-pipeline__item_loss-reason_container digital-pipeline__item_system demo-wrap"><div class="digital-pipeline__item_loss-reason demo-wrap"><div class="dp-leads-loss-reasons demo-wrap"><div class="dp-leads-loss-reasons__inner demo-wrap"><div class="switcher_wrapper dp-leads-loss-reasons__switcher"><label for="loss_reasons_switcher" class="switcher switcher__on" id=""></label><input type="checkbox" value="Y" name="enable_loss_reasons" id="loss_reasons_switcher" class="switcher__checkbox" checked=""></div></div></div></div></div></div></div>
+
+<!-- Тумблер — вариант 4 (pipeline-setup, .switcher_wrapper) -->
+<div class="digital-pipeline__row digital-pipeline__row_handler-row digital-pipeline__row_handler-row__single demo-wrap"><div class="digital-pipeline__statuses-row demo-wrap"><div class="digital-pipeline__item digital-pipeline__item_even digital-pipeline__item_loss-reason_container digital-pipeline__item_system demo-wrap"><div class="digital-pipeline__item_loss-reason demo-wrap"><div class="dp-leads-loss-reasons demo-wrap"><div class="dp-leads-loss-reasons__inner demo-wrap"><div class="switcher_wrapper dp-leads-loss-reasons__switcher"><label for="loss_reasons_switcher" class="switcher switcher__on" id=""></label><input type="checkbox" value="Y" name="enable_loss_reasons" id="loss_reasons_switcher" class="switcher__checkbox" checked=""></div></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

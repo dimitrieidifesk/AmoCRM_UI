@@ -1,0 +1,16 @@
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search:not(.filter-search-multifilter) .tags-lib .filter-search__tags-holder,.filter-search:not(.filter-search-multifilter) .tags-lib .tags-lib__link-text_tags-more {margin-bottom:5px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.tags-lib {box-sizing:border-box;flex:2 0 45%;max-width:300px;padding-left:40px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.list-customers .tags-lib {flex:1}
+
+/* css/chunks/common.098ba4c762cde533.css */
+@media (max-width:1400px) {
+  .tags-lib {padding-left:20px}
+}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.tags-lib .filter-search__tags-holder {margin-bottom:var(--tags_lib_bottom_margin)}

@@ -1,0 +1,38 @@
+.operday .list-row:not(.list-row-head):hover {
+  background-color:var(--palette-background-default)!important;
+}
+.operday-analytic__modal .list-row:not(.list-row-head):hover {
+  background-color:var(--palette-background-default)!important;
+}
+html.no-touch .list-row:not(.list-row-head):not(.list-row_failed):hover {
+  background:var(--palette-table-hover-background);
+}
+html.no-touch .list-row:not(.list-row-head):not(.list-row_failed):hover .list-row__template-name__table-add_tag {
+  background:var(--palette-table-hover-background);
+}
+html.no-touch .list-row:not(.list-row-head):not(.list-row_failed):hover .list-row__cell_filtered {
+  background:var(--palette-table-hover-background);
+}
+.list-leads-unsorted .list-row .content-table__item__inner:after,.list-leads-unsorted .list-row:not(.list-row-head) .list-row__cell-template-smart_date .content-table__item__inner__value {
+  color:#cdcfd3;
+}
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-discount-inner {
+  background:var(--palette-background-primary);
+  border:1px solid var(--palette-border-primary);
+  color:var(--palette-text-primary);
+}
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-discount-input {
+  background:none;
+}
+.dashboard-tile__item_list .list__table .list-row:not(.list-row-head):not(.list-row_failed):hover {
+  background:none;
+}
+.dashboard-tile__item_list .list__table .list-row-head+.list-row .list-row__cell {
+  border-color:transparent;
+}
+.users_rights_content .list-row[data-free-user=Y],.users_rights_content .list-row[data-free-user=Y]:not(.list-row-head):hover,.users_rights_content .list-row__group-free {
+  background:#ebebeb;
+}
+.users_rights_content .list-row[data-free-user=Y] .list-row__cell,.users_rights_content .list-row[data-free-user=Y]:not(.list-row-head):hover .list-row__cell,.users_rights_content .list-row__group-free .list-row__cell {
+  border-top:1px solid #e1e1e1;
+}

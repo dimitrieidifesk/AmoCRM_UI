@@ -1,0 +1,120 @@
+/* css/67501.css */
+.aside-inbox .search-container .filter-search:after,.aside-inbox .search-container .filter-search:before {content:none}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible {display:block!important;left:0;opacity:1;padding-bottom:0;top:65px;width:calc(100% + 2px);z-index:3}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left {border-right:none;width:100%}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left .filter-search__list {margin-bottom:0}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left .filter-search__list li.filter__list__item:last-child {border-bottom:none}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left .filter-search__list li.filter__list__item-selected {color:#1b94d7;font-weight:600}
+
+/* css/67501.css */
+.aside-inbox .search-container .filter-search.visible .filter-search__left .filter-search__list .filter__list__item__inner {white-space:nowrap}
+
+/* css/67501.css */
+.list-top-search[data-disable-filter_date_switch=in_work] .filter-search .filter__custom_settings__list .filter__custom_settings__item.filter__custom_settings__item_statuses_tasks {opacity:.6;pointer-events:none}
+
+/* css/67501.css */
+#sidebar:not(.filter-search) .filter__params_manage {white-space:nowrap}
+
+/* css/67501.css */
+.desktop .inbox-filter .filter-search,.inbox-holder .inbox-filter .filter-search {border:none}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-holder--header:not(.inbox-messaging-card-holder--header--active):not(.inbox-messaging-card-holder--header--global_inbox) .feed-search .list-top-search .filter-search {top:49px}
+
+/* css/chunks/9419.d05ad4825f5f9037.css */
+.a3110062f .filter-search {background:none;border:0;border-radius:16px;display:block;opacity:1;position:static;transform:none;width:100%}
+
+/* css/chunks/9419.d05ad4825f5f9037.css */
+.a3110062f .filter-search.page-loading:after,.a3110062f .filter-search.page-loading:before {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search .filter-search {border-left:0;border-right:0;border-top:1px solid var(--palette-border-primary);left:0;opacity:1;right:0;top:73px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .list-top-search .filter-search .filter-search__wrapper {min-height:210px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.filter-search_has-changes .feed-search__ribbon-text {display:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.feed-search .filter-search_has-changes .filter-search__right {padding-bottom:85px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search {background:#fbfbfb;border:1px solid var(--palette-border-primary);border-top:none;box-shadow:0 14px 24px 0 rgba(0,0,0,.07);left:-1px;opacity:0;overflow:hidden;padding-bottom:0;position:absolute;right:-1px;top:-9999px;transform:translate3d(0,-10px,0);transition:opacity .2s,transform .2s;width:auto}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search.visible {opacity:1;top:calc(100% + 1px);transform:translateZ(0)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+@media (min-width:1251px) {
+  .filter-search.visible {max-width:100%}
+}
+
+/* css/chunks/common.098ba4c762cde533.css */
+@media (min-width:1251px) {
+  .list-customers .filter-search.visible,.list-leads .filter-search.visible.filter-search__newbie,.list-pipeline .filter-search.visible.filter-search__newbie,.list-todo .filter-search.visible,.list-todo-calendar .filter-search.visible,.list-todo-line .filter-search.visible {max-width:inherit}
+}
+
+/* css/chunks/common.098ba4c762cde533.css */
+@media (min-width:1351px) {
+  .list-todo .filter-search.visible,.list-todo-calendar .filter-search.visible,.list-todo-line .filter-search.visible {max-width:100%}
+}
+
+/* css/chunks/common.098ba4c762cde533.css */
+@media (min-width:1500px) {
+  .list-customers .filter-search.visible,.list-leads .filter-search.visible.filter-search__newbie,.list-pipeline .filter-search.visible.filter-search__newbie {max-width:100%}
+}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search_has-changes .filter__params_manage {transform:translateY(0)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search_has-changes .filter-search__right {padding-bottom:70px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search_has-changes .control--select--list-opened:not(.control--select--list-to-top) {margin-bottom:70px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search_has-changes .checkboxes_dropdown__list:not(.checkboxes_dropdown__expanded-to-top) {margin-bottom:70px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+@media (max-width:1200px) {
+  .filter-search-multifilter,.filter-search_two-pane {min-width:calc(768 - 65px);right:auto!important}
+}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search-multifilter .filter-search__form-wrapper,.filter-search_two-pane .filter-search__form-wrapper {flex:2 0 55%;max-width:300px;width:55%}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search-multifilter.filter-search_has-changes .filter-search__right {padding-bottom:50px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search:not(.filter-search-multifilter) .filter-search__tags-lib {margin-top:-16px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search:not(.filter-search-multifilter) .tags-lib .filter-search__tags-holder,.filter-search:not(.filter-search-multifilter) .tags-lib .tags-lib__link-text_tags-more {margin-bottom:5px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search {transition:.3s;transition-property:height}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search.page-loading:before {background:var(--palette-background-primary);bottom:0;content:"";display:block;height:100%;opacity:.5;position:fixed;right:0;top:0;width:100%;z-index:2}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter-search.page-loading:after {animation:nprogress-spinner .9s linear infinite;border-color:#158fd2 transparent transparent #158fd2;border-radius:100%;border-style:solid;border-width:2px;content:"";display:block;height:16px;left:50%;margin-left:-8px;margin-top:-8px;position:fixed;top:50%;width:16px;z-index:3}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-search .list__body-right__top .list-top-search .filter-search {border-bottom:0;border-top:0}
+
+/* css/chunks/dashboard.f9f3edb37b1f50bb.css */
+.dashboard-search .list__body-right__top .list-top-search .filter-search:after,.dashboard-search .list__body-right__top .list-top-search .filter-search:before {display:none}

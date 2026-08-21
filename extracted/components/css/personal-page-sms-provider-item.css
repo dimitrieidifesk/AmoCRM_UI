@@ -1,0 +1,8 @@
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.personal-page-sms-provider-item[data-is-error] .personal-page-sms-provider-item__content {max-width:calc(var(--personal-page-max-stretched-width) - var(--personal-page-title-content-width));width:calc(100% - var(--personal-page-title-content-width))}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.personal-page-sms-provider-item[data-is-loading] .personal-page-sms-provider-item__content {align-items:center;display:flex}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.personal-page-sms-provider-item[data-is-loading] .personal-page-sms-provider-item__title {align-self:center;margin-bottom:20px}

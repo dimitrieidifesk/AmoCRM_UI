@@ -1,0 +1,14 @@
+/* css/67501.css */
+.icon.icon-pencil {background-position:0 -260px;height:14px;width:14px}
+
+/* css/67501.css */
+.filter_items__edit__btn .icon-pencil {background:var(--icon-pencil);background-repeat:no-repeat}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__field__control .amoforms__field__action__edit .icon-pencil {opacity:.7;zoom:.85;background:var(--icon-pencil);background-repeat:no-repeat}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__left-top-line .icon-pencil {opacity:.6}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.keyactions-item__left-top-line .icon-pencil {opacity:.6}

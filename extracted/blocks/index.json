@@ -1,0 +1,422 @@
+[
+ {
+  "id": "left-menu",
+  "title": "Левое меню",
+  "page": "lead-detail",
+  "selector": ".left-menu",
+  "variants": 1,
+  "markupSize": 7455,
+  "cssSize": 305179,
+  "rules": 886
+ },
+ {
+  "id": "kanban-column",
+  "title": "Колонка воронки",
+  "page": "leads-pipeline",
+  "selector": ".pipeline_status",
+  "variants": 2,
+  "markupSize": 99163,
+  "cssSize": 203573,
+  "rules": 535
+ },
+ {
+  "id": "kanban-lead-card",
+  "title": "Карточка сделки на канбане",
+  "page": "leads-pipeline",
+  "selector": ".pipeline_leads__item",
+  "variants": 5,
+  "markupSize": 15302,
+  "cssSize": 191642,
+  "rules": 440
+ },
+ {
+  "id": "lead-card",
+  "title": "Карточка сделки целиком",
+  "page": "lead-detail",
+  "selector": ".card-holder",
+  "variants": 1,
+  "markupSize": 131238,
+  "cssSize": 659244,
+  "rules": 2838
+ },
+ {
+  "id": "lead-card-fields",
+  "title": "Панель полей карточки сделки",
+  "page": "lead-detail",
+  "selector": ".card-holder__fields",
+  "variants": 1,
+  "markupSize": 102833,
+  "cssSize": 443669,
+  "rules": 1797
+ },
+ {
+  "id": "lead-field",
+  "title": "Поле ввода в карточке",
+  "page": "lead-detail",
+  "selector": ".linked-form__field",
+  "variants": 14,
+  "markupSize": 47435,
+  "cssSize": 337302,
+  "rules": 1000
+ },
+ {
+  "id": "lead-feed",
+  "title": "Лента событий карточки",
+  "page": "lead-detail",
+  "selector": ".card-holder__feed",
+  "variants": 1,
+  "markupSize": 28406,
+  "cssSize": 464333,
+  "rules": 1731
+ },
+ {
+  "id": "card-widgets",
+  "title": "Правая колонка виджетов",
+  "page": "lead-detail",
+  "selector": ".card-widgets",
+  "variants": 1,
+  "markupSize": 1580,
+  "cssSize": 165365,
+  "rules": 242
+ },
+ {
+  "id": "feed-note",
+  "title": "Событие в ленте",
+  "page": "lead-detail",
+  "selector": ".feed-note-wrapper",
+  "variants": 8,
+  "markupSize": 10104,
+  "cssSize": 339248,
+  "rules": 916
+ },
+ {
+  "id": "feed-note-call",
+  "title": "Звонок в ленте",
+  "page": "contact-detail",
+  "selector": ".feed-note-wrapper-call_in_out",
+  "variants": 2,
+  "markupSize": 8251,
+  "cssSize": 359573,
+  "rules": 1068
+ },
+ {
+  "id": "feed-note-task",
+  "title": "Задача в ленте",
+  "page": "contact-detail",
+  "selector": ".feed-note-wrapper-task",
+  "variants": 1,
+  "markupSize": 1951,
+  "cssSize": 355095,
+  "rules": 1039
+ },
+ {
+  "id": "task-row",
+  "title": "Строка задачи",
+  "page": "tasks",
+  "selector": ".todo-line__item",
+  "variants": 6,
+  "markupSize": 17289,
+  "cssSize": 196181,
+  "rules": 468
+ },
+ {
+  "id": "list-row",
+  "title": "Строка таблицы сделок",
+  "page": "leads-list",
+  "selector": ".list-row",
+  "variants": 5,
+  "markupSize": 22463,
+  "cssSize": 240595,
+  "rules": 906
+ },
+ {
+  "id": "list-top",
+  "title": "Верхняя панель списка",
+  "page": "leads-list",
+  "selector": ".list__body-right__top",
+  "variants": 1,
+  "markupSize": 1039199,
+  "cssSize": 491438,
+  "rules": 2152
+ },
+ {
+  "id": "filter-panel",
+  "title": "Панель фильтров (открытая)",
+  "page": "leads-filter-open",
+  "selector": ".filter-search",
+  "variants": 1,
+  "markupSize": 1031029,
+  "cssSize": 458238,
+  "rules": 1896
+ },
+ {
+  "id": "filter-presets",
+  "title": "Пресеты фильтра",
+  "page": "leads-filter-open",
+  "selector": ".filter-search__left",
+  "variants": 1,
+  "markupSize": 7727,
+  "cssSize": 201622,
+  "rules": 606
+ },
+ {
+  "id": "filter-fields",
+  "title": "Поля фильтра и теги",
+  "page": "leads-filter-open",
+  "selector": ".filter-search__right",
+  "variants": 1,
+  "markupSize": 1022541,
+  "cssSize": 377970,
+  "rules": 1316
+ },
+ {
+  "id": "filter-actions",
+  "title": "Кнопки фильтра",
+  "page": "leads-filter-open",
+  "selector": ".filter__params_manage",
+  "variants": 1,
+  "markupSize": 1271,
+  "cssSize": 220375,
+  "rules": 518
+ },
+ {
+  "id": "filter-date",
+  "title": "Фильтр по периоду",
+  "page": "leads-filter-open",
+  "selector": ".date_filter",
+  "variants": 3,
+  "markupSize": 20146,
+  "cssSize": 192560,
+  "rules": 393
+ },
+ {
+  "id": "list-mass-actions",
+  "title": "Массовые действия над списком",
+  "page": "leads-list-selected",
+  "selector": ".list-multiple-actions",
+  "variants": 1,
+  "markupSize": 3750,
+  "cssSize": 215265,
+  "rules": 725
+ },
+ {
+  "id": "list-header",
+  "title": "Шапка таблицы",
+  "page": "leads-list-selected",
+  "selector": ".list-row-head",
+  "variants": 1,
+  "markupSize": 6218,
+  "cssSize": 228728,
+  "rules": 813
+ },
+ {
+  "id": "list-top-search",
+  "title": "Строка поиска над списком",
+  "page": "leads-list-selected",
+  "selector": ".list-top-search",
+  "variants": 1,
+  "markupSize": 1032817,
+  "cssSize": 474213,
+  "rules": 2029
+ },
+ {
+  "id": "pagination",
+  "title": "Постраничная навигация",
+  "page": "leads-list-selected",
+  "selector": ".pagination-buttons",
+  "variants": 1,
+  "markupSize": 1231,
+  "cssSize": 231693,
+  "rules": 732
+ },
+ {
+  "id": "dp-sources",
+  "title": "Источники сделок (digital pipeline)",
+  "page": "pipeline-setup",
+  "selector": ".dp-sources",
+  "variants": 1,
+  "markupSize": 2452,
+  "cssSize": 198051,
+  "rules": 420
+ },
+ {
+  "id": "switcher-dp",
+  "title": "Тумблер",
+  "page": "pipeline-setup",
+  "selector": ".switcher_wrapper",
+  "variants": 4,
+  "markupSize": 3333,
+  "cssSize": 200710,
+  "rules": 431
+ },
+ {
+  "id": "imbox-shell",
+  "title": "imBox: каркас экрана",
+  "page": "imbox",
+  "selector": ".inbox-messaging__wrapper",
+  "variants": 1,
+  "markupSize": 58554,
+  "cssSize": 376299,
+  "rules": 1634
+ },
+ {
+  "id": "imbox-aside",
+  "title": "imBox: список бесед",
+  "page": "imbox",
+  "selector": ".aside-inbox",
+  "variants": 1,
+  "markupSize": 8286,
+  "cssSize": 266066,
+  "rules": 956
+ },
+ {
+  "id": "imbox-filter",
+  "title": "imBox: строка фильтра",
+  "page": "imbox",
+  "selector": ".search-container-wrapper",
+  "variants": 1,
+  "markupSize": 5529,
+  "cssSize": 257828,
+  "rules": 891
+ },
+ {
+  "id": "lead-add-form",
+  "title": "Форма создания сделки",
+  "page": "lead-add",
+  "selector": ".card-holder",
+  "variants": 1,
+  "markupSize": 109650,
+  "cssSize": 633599,
+  "rules": 2707
+ },
+ {
+  "id": "contact-card",
+  "title": "Карточка контакта",
+  "page": "contact-detail",
+  "selector": ".card-holder",
+  "variants": 1,
+  "markupSize": 87204,
+  "cssSize": 680509,
+  "rules": 2935
+ },
+ {
+  "id": "notification-item",
+  "title": "Уведомление",
+  "page": "lead-detail",
+  "selector": ".notification__item",
+  "variants": 3,
+  "markupSize": 2374,
+  "cssSize": 188477,
+  "rules": 365
+ },
+ {
+  "id": "dashboard-tile",
+  "title": "Плитка рабочего стола",
+  "page": "dashboard",
+  "selector": ".dashboard-tile__item",
+  "variants": 6,
+  "markupSize": 22039,
+  "cssSize": 226824,
+  "rules": 686
+ },
+ {
+  "id": "pipeline-status-setup",
+  "title": "Редактор этапа воронки",
+  "page": "settings-pipeline",
+  "selector": ".pipeline_cell-head",
+  "variants": 3,
+  "markupSize": 3967,
+  "cssSize": 246290,
+  "rules": 465
+ },
+ {
+  "id": "dp-loss-reasons",
+  "title": "Причины отказа (digital pipeline)",
+  "page": "settings-pipeline",
+  "selector": ".dp-leads-loss-reasons",
+  "variants": 1,
+  "markupSize": 4402,
+  "cssSize": 246774,
+  "rules": 853
+ },
+ {
+  "id": "inbox-list",
+  "title": "Список диалогов",
+  "page": "imbox",
+  "selector": ".inbox-list",
+  "variants": 1,
+  "markupSize": 2837,
+  "cssSize": 183130,
+  "rules": 354
+ },
+ {
+  "id": "control-select",
+  "title": "Селект",
+  "page": "lead-detail",
+  "selector": ".control--select",
+  "variants": 6,
+  "markupSize": 18883,
+  "cssSize": 206646,
+  "rules": 411
+ },
+ {
+  "id": "switcher",
+  "title": "Переключатель",
+  "page": "settings",
+  "selector": ".switcher",
+  "variants": 4,
+  "markupSize": 1857,
+  "cssSize": 202276,
+  "rules": 460
+ },
+ {
+  "id": "tag",
+  "title": "Тег",
+  "page": "lead-detail",
+  "selector": ".tag",
+  "variants": 2,
+  "markupSize": 994,
+  "cssSize": 178129,
+  "rules": 262
+ },
+ {
+  "id": "card-fields-buttons",
+  "title": "Кнопки под полями карточки",
+  "page": "lead-detail",
+  "selector": ".card-fields__button-block",
+  "variants": 1,
+  "markupSize": 1187,
+  "cssSize": 302969,
+  "rules": 719
+ },
+ {
+  "id": "checkbox",
+  "title": "Чекбокс",
+  "page": "leads-list",
+  "selector": ".control-checkbox",
+  "variants": 4,
+  "markupSize": 4442,
+  "cssSize": 211243,
+  "rules": 464
+ },
+ {
+  "id": "text-input",
+  "title": "Текстовое поле",
+  "page": "leads-list",
+  "selector": ".text-input",
+  "variants": 6,
+  "markupSize": 3791,
+  "cssSize": 180000,
+  "rules": 305
+ },
+ {
+  "id": "button",
+  "title": "Кнопки",
+  "page": "leads-list",
+  "selector": ".button-input",
+  "variants": 8,
+  "markupSize": 6270,
+  "cssSize": 261000,
+  "rules": 812
+ }
+]

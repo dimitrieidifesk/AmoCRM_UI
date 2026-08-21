@@ -1,0 +1,498 @@
+/* css/67501.css */
+.operday__start__time-control.time-field input.text-input {height:24px;padding:8px 9px 7px 8px}
+
+/* css/67501.css */
+.operday__time-spent--grey.text-input {color:var(--palette-text-secondary-light)}
+
+/* css/67501.css */
+.operday__time-spent__input.text-input {height:27px;margin-top:5px;padding:8px 9px 6px;width:56px}
+
+/* css/67501.css */
+.operday__time-spent__input.text-input::-webkit-input-placeholder {color:#92989b}
+
+/* css/67501.css */
+.operday__time-spent__input.text-input input::-moz-placeholder,.operday__time-spent__input.text-input:-moz-placeholder {color:#92989b}
+
+/* css/67501.css */
+.operday__time-spent__input.text-input:-ms-input-placeholder {color:#92989b}
+
+/* css/67501.css */
+.operday__table-header__cell--grey,.operday__table-header__cell--grey .text-input {color:var(--palette-text-secondary-light)}
+
+/* css/67501.css */
+.operday__search__input.text-input {border:none;border-bottom:1px solid #4c8bf7;border-radius:0;height:25px;padding:0}
+
+/* css/67501.css */
+.operday__workspace--meridiems .operday__end-time__input.text-input {padding-left:9px;padding-right:8px;width:76px}
+
+/* css/67501.css */
+.date_field:disabled,.text-input:disabled {background:transparent;border-bottom-width:1px;border-color:#dfdfdf;color:var(--palette-text-primary)}
+
+/* css/67501.css */
+.card-holder__fields_free-user .text-input:disabled,.card-holder__fields_free-user input:disabled:not([type=checkbox]):not([type=radio]),.card-holder__fields_free-user textarea:disabled {opacity:1}
+
+/* css/67501.css */
+textarea.text-input {display:block;min-height:58px;resize:none}
+
+/* css/67501.css */
+.text-input::placeholder {color:var(--palette-placeholder-primary);font-weight:400}
+
+/* css/67501.css */
+.text-input:not(.text-input-visible-placeholder):focus::placeholder {color:transparent}
+
+/* css/67501.css */
+.text-input {background:var(--palette-background-primary);border:1px solid var(--palette-border-default);border-radius:var(--input-border-radius);box-sizing:border-box;color:var(--palette-text-primary);font-size:var(--base_font_size);height:var(--input-default-height);padding:var(--input-padding-top) var(--input-padding-right) var(--input-padding-bottom)}
+
+/* css/67501.css */
+.text-input--invalid {border-color:#f37575;color:#f37575}
+
+/* css/67501.css */
+.text-input:disabled {background:transparent;border-bottom-width:1px;border-color:var(--palette-border-primary);color:var(--palette-text-primary)}
+
+/* css/67501.css */
+.validate-has-error .control--suggest--input::-webkit-input-placeholder,.validate-has-error.text-input::-webkit-input-placeholder {color:#f37575!important}
+
+/* css/67501.css */
+.validate-has-error .control--suggest--input:-moz-placeholder,.validate-has-error .control--suggest--input::-moz-placeholder,.validate-has-error.text-input:-moz-placeholder,.validate-has-error.text-input::-moz-placeholder {color:#f37575!important}
+
+/* css/67501.css */
+.control-address.control-address__wrapper_focused .text-input {padding-left:8px}
+
+/* css/67501.css */
+.control-address.control-address__wrapper_focused .text-input::placeholder {color:hsla(217,8%,44%,.502)!important}
+
+/* css/67501.css */
+.control-address.control-address__wrapper_focused .text-input:focus::placeholder {color:transparent!important}
+
+/* css/67501.css */
+.control-address__field .text-input {border:none;height:26px;padding-bottom:0;padding-top:0}
+
+/* css/67501.css */
+.control-address__field .text-input:focus {background:transparent;border:none}
+
+/* css/67501.css */
+.text-input.list-top-search__input {padding:8px 28px 8px 32px}
+
+/* css/67501.css */
+.cell-edit-budget .text-input,.cell-edit-invoice_cell_discount .text-input,.cell-edit-invoice_cell_quantity .text-input,.cell-edit-invoice_cell_unit_price .text-input,.cell-edit-invoice_cell_vat .text-input,.cell-edit-monetary .text-input,.cell-edit-price .text-input {text-align:right}
+
+/* css/67501.css */
+.cell-edit-invoice_cell_discount .cell-edit__form.card-holder__fields .linked-form__field__value .text-input,.cell-edit-invoice_cell_quantity .cell-edit__form.card-holder__fields .linked-form__field__value .text-input,.cell-edit-invoice_cell_unit_price .cell-edit__form.card-holder__fields .linked-form__field__value .text-input,.cell-edit-invoice_cell_vat .cell-edit__form.card-holder__fields .linked-form__field__value .text-input {height:31px;line-height:31px}
+
+/* css/67501.css */
+.cell-edit-smart_address .control-address__field .text-input {border-bottom:1px solid transparent;border-top:1px solid transparent;line-height:20px!important}
+
+/* css/67501.css */
+.cell-edit-smart_address .control-address__field .text-input.linked-form__cf::placeholder {color:hsla(217,8%,44%,.502)!important}
+
+/* css/67501.css */
+.cell-edit-smart_address .control-address__field .text-input:focus {border-bottom-color:#4c8bf7}
+
+/* css/67501.css */
+.cell-edit .segments-page-item__fields .linked-form__field__value .text-input,.cell-edit__form.card-holder__fields .linked-form__field__value .text-input {border-bottom-color:#4c8bf7;height:26px;line-height:26px;max-width:none;padding:0}
+
+/* css/67501.css */
+.cell-edit-linked_unlink .cell-edit .segments-page-item__fields .linked-form__field__value .text-input,.cell-edit-linked_unlink .cell-edit__form.card-holder__fields .linked-form__field__value .text-input {padding-right:25px}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.qualify-form__field-wrapper.employees_count .text-input {width:68px}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.qualify-form__field-wrapper .text-input {width:100%}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.qualify-form__field-values .custom_variant.text-input {margin-top:12px}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-form-modal .welcome-form_field.text-input {color:var(--palette-text-primary)}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-form-modal .welcome-form_field.text-input::placeholder {color:rgba(49,57,66,.4)}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.welcome-form-modal .welcome-form_field.text-input:focus::placeholder {color:rgba(49,57,66,.2);opacity:1}
+
+/* css/chunks/11251.0fcda176dc649a87.css */
+.text-input.users-add-multiple-modal__inner__textarea {border:0;height:100%;padding-bottom:0;position:absolute;top:0;width:100%}
+
+/* css/chunks/12941.f99a295824334993.css */
+.message-constructor-attachments__waba-header__container .text-input {width:100%}
+
+/* css/chunks/34689.b2c452e2a96d82ed.css */
+.element_detail_wrapper .list__table__holder_invoice .list-row[data-id="0"]:not(.list-row-head) .list-row__cell-template-invoice_cell .text-input {height:30px;width:100%}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget_settings_block__input_field .text-input {width:278px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget_settings_block_users .text-input:first-of-type {float:left;margin-right:8px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget_settings_block_users .text-input {width:135px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget_settings_block_users-ext .text-input {width:273px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__modal_old .widget_settings_block__input_field .text-input {width:278px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__modal_old .widget_settings_block_users .text-input:first-of-type {float:left;margin-right:8px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__modal_old .widget_settings_block_users .text-input {width:135px}
+
+/* css/chunks/9116.86976643e37920c8.css */
+.widget-settings__modal_old .widget_settings_block_users-ext .text-input {width:273px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+#amoforms-input-setting-logo-value.text-input {border:1px solid #d7d7d7;font-size:24px;padding:4px 9px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms_dop_setting-custom_css textarea.text-input {max-width:100%;resize:both}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms_field-name_in-form.text-input.amoforms-error-input {border:1px solid red}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__container_editable .amoforms__field__control_birthday .text-input,.amoforms__fields__container_editable .amoforms__field__control_chained_list_input .text-input,.amoforms__fields__container_editable .amoforms__field__control_date .text-input,.amoforms__fields__container_editable .amoforms__field__control_date_time .text-input,.amoforms__fields__container_editable .amoforms__field__control_header .text-input,.amoforms__fields__container_editable .amoforms__field__control_multitext .text-input,.amoforms__fields__container_editable .amoforms__field__control_numeric .text-input,.amoforms__fields__container_editable .amoforms__field__control_smart_address_input .text-input,.amoforms__fields__container_editable .amoforms__field__control_text .text-input,.amoforms__fields__container_editable .amoforms__field__control_url .text-input {border-bottom:1px solid #4c8bf7}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__field__control_birthday .menu li,.amoforms__field__control_birthday .text-input,.amoforms__field__control_chained_list_input .menu li,.amoforms__field__control_chained_list_input .text-input,.amoforms__field__control_date .menu li,.amoforms__field__control_date .text-input,.amoforms__field__control_date_time .menu li,.amoforms__field__control_date_time .text-input,.amoforms__field__control_legal_entity_input .menu li,.amoforms__field__control_legal_entity_input .text-input,.amoforms__field__control_multitext .menu li,.amoforms__field__control_multitext .text-input,.amoforms__field__control_numeric .menu li,.amoforms__field__control_numeric .text-input,.amoforms__field__control_phone .menu li,.amoforms__field__control_phone .text-input,.amoforms__field__control_smart_address_input .menu li,.amoforms__field__control_smart_address_input .text-input,.amoforms__field__control_text .menu li,.amoforms__field__control_text .text-input,.amoforms__field__control_url .menu li,.amoforms__field__control_url .text-input {background-color:transparent;border:none;border-bottom:1px solid transparent;border-radius:0;font-size:18px;height:auto;padding:0;text-overflow:ellipsis;width:100%}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.modal-wp-amoforms .amoforms__fields__container .amoforms__field__control_multiselect .text-input,.modal-wp-amoforms .amoforms__fields__container .amoforms__field__control_select .text-input {background-color:transparent;border:none;font-size:18px;height:auto;padding:0;width:100%}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__container_terms .amoforms__field__settings .amoforms__field__settings__modal .amoforms__field__control_terms .text-input {background-color:transparent;border:none;border-radius:0;height:auto;padding:2px 1px 0;text-overflow:ellipsis;width:100%}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__container_editable .amoforms__field__control_file .text-input {border-bottom:1px solid #4c8bf7}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__field__control_file .text-input {background-color:transparent;border:none;border-bottom:1px solid transparent;border-radius:0;font-size:18px;height:auto;text-overflow:ellipsis;width:100%}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.modal-wp-amoforms .amoforms__field__control_widget .text-input {font-size:18px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__editor-sidebar-fields .amoforms__fields__container_editable .amoforms__field__control .text-input {color:var(--palette-text-primary)}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__container .amoforms__field__settings__phone-number-error .text-input,.amoforms__fields__container .amoforms__field__settings__required-error .text-input {font-size:medium;width:100%}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__container:not(.amoforms__fields__container_paragraph):not(.amoforms__fields__container_header) .text-input {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__container.amoforms__fields__container_editable .amoforms__fields__container__inner .amoforms__field__control_header .text-input,.amoforms__fields__container.amoforms__fields__container_editable .amoforms__fields__container__inner .amoforms__field__control_paragraph .text-input,.amoforms__fields__container:hover .amoforms__fields__container__inner .amoforms__field__control_header .text-input,.amoforms__fields__container:hover .amoforms__fields__container__inner .amoforms__field__control_paragraph .text-input {color:var(--palette-text-primary)}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__editor_preset-white .amoforms__fields__container .amoforms__field__control:not(.amoforms__field__control_header) .text-input,.amoforms__fields__editor_preset-white .amoforms__fields__container .amoforms__field__control_file .amoforms__field__file_helper_text,.amoforms__fields__editor_preset-white .amoforms__fields__container .amoforms__field__control_phone .menu li,.amoforms__fields__editor_preset-white .amoforms__fields__container .amoforms__field__control_radiobutton .amoforms__radio,.amoforms__fields__editor_preset-white .amoforms__fields__container .amoforms__field__name-input,.amoforms__fields__editor_preset-white .amoforms__fields__submit .amoforms__submit-button__wrapper .amoforms__submit-button {font-size:14px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__editor_preset-leaf .amoforms__fields__container .amoforms__field__control:not(.amoforms__field__control_header) .text-input,.amoforms__fields__editor_preset-leaf .amoforms__fields__container .amoforms__field__control_file .amoforms__field__file_helper_text,.amoforms__fields__editor_preset-leaf .amoforms__fields__container .amoforms__field__control_phone .menu li,.amoforms__fields__editor_preset-leaf .amoforms__fields__container .amoforms__field__control_radiobutton .amoforms__radio,.amoforms__fields__editor_preset-leaf .amoforms__fields__container .amoforms__field__name-input,.amoforms__fields__editor_preset-leaf .amoforms__fields__submit .amoforms__submit-button__wrapper .amoforms__submit-button {font-size:16px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__editor_preset-violet .amoforms__fields__container .amoforms__field__control:not(.amoforms__field__control_header) .text-input,.amoforms__fields__editor_preset-violet .amoforms__fields__container .amoforms__field__control_file .amoforms__field__file_helper_text,.amoforms__fields__editor_preset-violet .amoforms__fields__container .amoforms__field__control_phone .menu li,.amoforms__fields__editor_preset-violet .amoforms__fields__container .amoforms__field__control_radiobutton .amoforms__radio,.amoforms__fields__editor_preset-violet .amoforms__fields__container .amoforms__field__name-input,.amoforms__fields__editor_preset-violet .amoforms__fields__submit .amoforms__submit-button__wrapper .amoforms__submit-button {font-size:16px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__editor_preset-nature .amoforms__fields__container .amoforms__field__control:not(.amoforms__field__control_header) .text-input,.amoforms__fields__editor_preset-nature .amoforms__fields__container .amoforms__field__control_file .amoforms__field__file_helper_text,.amoforms__fields__editor_preset-nature .amoforms__fields__container .amoforms__field__control_phone .menu li,.amoforms__fields__editor_preset-nature .amoforms__fields__container .amoforms__field__control_radiobutton .amoforms__radio,.amoforms__fields__editor_preset-nature .amoforms__fields__container .amoforms__field__name-input,.amoforms__fields__editor_preset-nature .amoforms__fields__submit .amoforms__submit-button__wrapper .amoforms__submit-button {font-size:15px}
+
+/* css/chunks/amoforms.c2b6edd5cfc75565.css */
+.amoforms__fields__editor_preset-gray .amoforms__fields__container .amoforms__field__control:not(.amoforms__field__control_header) .text-input,.amoforms__fields__editor_preset-gray .amoforms__fields__container .amoforms__field__control_file .amoforms__field__file_helper_text,.amoforms__fields__editor_preset-gray .amoforms__fields__container .amoforms__field__control_phone .menu li,.amoforms__fields__editor_preset-gray .amoforms__fields__container .amoforms__field__control_radiobutton .amoforms__radio,.amoforms__fields__editor_preset-gray .amoforms__fields__container .amoforms__field__name-input,.amoforms__fields__editor_preset-gray .amoforms__fields__submit .amoforms__submit-button__wrapper .amoforms__submit-button {font-size:16px}
+
+/* css/chunks/amo_market.40ea7ba3039e7062.css */
+.ads-manager__balance-top-up-sum .text-input {margin-right:10px;min-width:150px}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.payment .calculatable_package_input.text-input {font-size:18px;text-align:center;width:86px}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.billing__form__licenses_purchase__calculator .addition_users_count.text-input {font-size:18px;height:36px;padding-top:7px;text-align:center;width:51px}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+.billing__form__licenses_purchase__calculator .addition_users_count.text-input:focus {border:1px solid var(--palette-border-primary)}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:portrait) {
+  .billing__form__licenses_purchase__calculator .addition_users_count.text-input {padding-top:5px;top:1px}
+}
+
+/* css/chunks/billing.c4bd8d2125e29649.css */
+@media only screen and (min-device-width:768px) and (max-device-width:1024px) and (orientation:landscape) {
+  .billing__form__licenses_purchase__calculator .addition_users_count.text-input {padding-top:5px;top:1px}
+}
+
+/* css/chunks/billing_global.2439c79d765a6590.css */
+.billing__form__licenses_purchase__calculator .addition_users_count.text-input {font-size:18px;margin-left:5px;margin-right:5px;padding-top:7px;position:relative;text-align:center;width:51px}
+
+/* css/chunks/billing_global.2439c79d765a6590.css */
+.billing_form-analyst-list__calculator .analyst_users_count.text-input {font-size:18px;margin-left:5px;margin-right:5px;padding-top:7px;position:relative;text-align:center;width:51px}
+
+/* css/chunks/billing_global.2439c79d765a6590.css */
+.billing_form-analyst-list__calculator .analyst_users_count.text-input:focus {border:1px solid var(--palette-border-primary)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-forms-holder .linked-form__field-company-title+.linked-form__field__value-name .text-input,.segments-page-item__fields .linked-forms-holder .linked-form__field-company-title+.linked-form__field__value-name .text-input {position:relative;top:-4px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-forms__item_is-add:not(.expanded) .linked-form__field-name .text-input::placeholder,.inbox-messaging-card-header .linked-forms__item_is-add:not(.expanded) .linked-form__field-name .text-input::placeholder,.segments-page-item__fields .linked-forms__item_is-add:not(.expanded) .linked-form__field-name .text-input::placeholder {color:#c1c1c1}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value_disabled .checkboxes_dropdown__title,.card-holder__fields .linked-form__field__value_disabled .control--select--button-inner,.card-holder__fields .linked-form__field__value_disabled .currency-symbol,.card-holder__fields .linked-form__field__value_disabled .text-input,.card-holder__fields .linked-form__field__value_disabled label,.inbox-messaging-card-header .linked-form__field__value_disabled .checkboxes_dropdown__title,.inbox-messaging-card-header .linked-form__field__value_disabled .control--select--button-inner,.inbox-messaging-card-header .linked-form__field__value_disabled .currency-symbol,.inbox-messaging-card-header .linked-form__field__value_disabled .text-input,.inbox-messaging-card-header .linked-form__field__value_disabled label,.segments-page-item__fields .linked-form__field__value_disabled .checkboxes_dropdown__title,.segments-page-item__fields .linked-form__field__value_disabled .control--select--button-inner,.segments-page-item__fields .linked-form__field__value_disabled .currency-symbol,.segments-page-item__fields .linked-form__field__value_disabled .text-input,.segments-page-item__fields .linked-form__field__value_disabled label {-webkit-text-fill-color:var(--palette-text-primary);opacity:.6}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value_computed .text-input:not(:focus),.inbox-messaging-card-header .linked-form__field__value_computed .text-input:not(:focus),.segments-page-item__fields .linked-form__field__value_computed .text-input:not(:focus) {color:#b4babc}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field__value-name.empty .text-input:not(.control-fullname__separated),.inbox-messaging-card-header .linked-form__field__value-name.empty .text-input:not(.control-fullname__separated),.segments-page-item__fields .linked-form__field__value-name.empty .text-input:not(.control-fullname__separated) {min-width:100%}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__fields-block .date_field.linked-form__cf::placeholder,.card-holder__fields .card-fields__fields-block .text-input.linked-form__cf::placeholder,.inbox-messaging-card-header .card-fields__fields-block .date_field.linked-form__cf::placeholder,.inbox-messaging-card-header .card-fields__fields-block .text-input.linked-form__cf::placeholder,.segments-page-item__fields .card-fields__fields-block .date_field.linked-form__cf::placeholder,.segments-page-item__fields .card-fields__fields-block .text-input.linked-form__cf::placeholder {color:var(--palette-text-secondary-light)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-budget__input .text-input,.segments-page-item__fields .card-budget__input .text-input {background:none;border:0;max-width:160px;padding:0;width:127px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-budget__input .text-input:focus,.segments-page-item__fields .card-budget__input .text-input:focus {border-bottom:1px solid var(--edit_border_color);border-radius:0;border-top:1px solid transparent}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field .text-input,.segments-page-item__fields .linked-form__field .text-input {border-radius:0;font-size:var(--fields_font_size);padding-bottom:0;padding-top:0;width:100%}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field .text-input:not(.checkboxes_dropdown__search-input),.segments-page-item__fields .linked-form__field .text-input:not(.checkboxes_dropdown__search-input) {height:32px}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field .text-input::placeholder,.segments-page-item__fields .linked-form__field .text-input::placeholder {color:var(--palette-placeholder-primary)}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field textarea.text-input,.segments-page-item__fields .linked-form__field textarea.text-input {border-radius:0;border-top:0;font-size:var(--fields_font_size);height:30px;line-height:20px;min-height:30px;overflow:hidden;padding:7px 0 0;width:100%}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field .text-input:disabled,.segments-page-item__fields .linked-form__field .text-input:disabled {border-color:transparent;-webkit-text-fill-color:var(--palette-text-primary);opacity:.6}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .linked-form__field .date_field.linked-form__cf::placeholder,.card-holder__fields .linked-form__field .text-input.linked-form__cf::placeholder,.segments-page-item__fields .linked-form__field .date_field.linked-form__cf::placeholder,.segments-page-item__fields .linked-form__field .text-input.linked-form__cf::placeholder {color:var(--palette-placeholder-primary);-webkit-text-decoration:none;text-decoration:none}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-merge__pane .card-merge__pane-field.selected>* .date_field,.card-merge__pane .card-merge__pane-field.selected>* .text-input,.card-merge__pane .card-merge__pane-field.selected>* div,.card-merge__pane .card-merge__pane-field.selected>* span {color:var(--palette-text-primary)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.deadline_select__input .text-input {display:block;padding-right:30px;width:62px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.deadline_select__input_communication .text-input {font-size:12px;padding-left:6px;padding-right:0;width:64px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.is_empty.deadline_select__input .text-input {border-color:var(--color-begonia)!important}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.minimized .deadline_select__input .text-input {width:58px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .date_field_wrapper,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item input.text-input {box-sizing:border-box;display:inline-flex;flex-grow:1}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__label,.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .control--select--list--item,.filter__custom_settings__item .control--suggest--list--item,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head,.filter__custom_settings__item input.text-input {border-bottom-width:1px;color:var(--palette-text-secondary-dark);font-size:13px;height:auto;line-height:15px;padding-bottom:6px;padding-top:7px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item input.text-input::placeholder {color:var(--palette-text-secondary-dark)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .checkboxes_dropdown__label,.filter__custom_settings__item .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item .date_filter__head,.filter__custom_settings__item input.text-input {background:var(--palette-background-primary)}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item .control--select--button,.filter__custom_settings__item .date_field_wrapper .date_field,.filter__custom_settings__item input.text-input {line-height:18px;padding-bottom:5px;padding-left:6px;padding-top:5px}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.filter__custom_settings__item.glow .checkboxes-search__title-wrapper,.filter__custom_settings__item.glow .checkboxes_dropdown__title_wrapper,.filter__custom_settings__item.glow .control--select--button,.filter__custom_settings__item.glow .date_field_wrapper:not(.date_filter__period_range__controls_field) .date_field,.filter__custom_settings__item.glow .date_filter__head,.filter__custom_settings__item.glow .pipeline-select-wrapper.folded .pipeline-select,.filter__custom_settings__item.glow .suggest-manager-filter-users_select,.filter__custom_settings__item.glow input.text-input:not(.checkboxes_dropdown__search-input),.filter__custom_settings__item.glow.filter__custom_settings__item_suggest-manager {border:1px solid #2798d5}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.make-purchase__field-value .text-input {height:40px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.transaction-comment-in-card .js-transaction-comment-update-field .text-input {padding-top:7px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__fields .control-checkbox:not(.checkboxes_dropdown__label) .control-checkbox__helper,.segments-page-item__fields .js-linked-has-actions .linked-form__cf,.segments-page-item__fields .linked-form__cf.text-input,.segments-page-item__fields .linked-form__field-date .date_field_wrapper,.segments-page-item__fields .linked-form__field-date_time .date_field_wrapper {height:25px}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__fields .linked-form__cf.text-input {line-height:25px;min-height:25px;padding:0!important}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.segments-page-item__fields textarea.text-input {height:28px;min-height:28px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipelines__edit-item-exec-time .text-input {height:29px;padding:7px 9px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__item_head-system input.text-input.digital-pipeline__edit-status-input {padding:0 5px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+input.text-input.digital-pipeline__edit-status-input {background:none;border:none;border-radius:0;box-sizing:border-box;color:var(--palette-text-primary);font-family:PT Sans Caption,Arial Black,sans-serif;font-size:12px;font-weight:700;height:30px;letter-spacing:1px;margin-left:-1px;padding:0;text-align:center;text-transform:uppercase;white-space:nowrap;width:calc(var(--cell_width) - 31px);z-index:1}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+input.text-input.digital-pipeline__edit-status-input.js-customers-days {max-width:40px!important;padding-right:3px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.jivosite_settings_block__input_field .text-input {width:278px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.modal-dp-scoring .text-input {height:32px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.scoring_settings__params_formula__input.text-input {text-transform:uppercase;width:100%}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.scoring_settings__variant_input_descr.text-input {margin-right:10px;width:290px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.scoring_settings__variant_input_val.text-input {display:inline-block;width:106px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.scoring_settings__params_scale__input.text-input {width:53px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+input.text-input.scoring_settings__params_formula__input::-webkit-input-placeholder {text-transform:none}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+input.text-input.scoring_settings__params_formula__input:-moz-placeholder,input.text-input.scoring_settings__params_formula__input::-moz-placeholder {text-transform:none}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+input.text-input.scoring_settings__params_formula__input:-ms-input-placeholder {text-transform:none}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.scoring_settings__variant_input_descr.lead_status.text-input {border-color:transparent}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.has_enums .scoring_settings__variant_input_descr.text-input[disabled=disabled],.scoring_settings__variant_input_descr.filled.text-input,.scoring_settings__variant_input_descr.lead_status.text-input[disabled=disabled],.scoring_settings__variant_item:not(.has_enums):last-of-type .scoring_settings__variant_input_descr.text-input[disabled=disabled] {color:var(--color-onyx);-webkit-text-fill-color:var(--color-onyx);-webkit-opacity:1}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.scoring_settings__variant_item:not(.has_enums):not(:last-of-type) .scoring_settings__variant_input_descr.text-input:not(.lead_status)[disabled=disabled] {color:var(--palette-text-secondary-light);-webkit-text-fill-color:var(--palette-text-secondary-light);-webkit-opacity:1}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-event-recurrent-time .text-input {height:29px;padding:7px 9px}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail-action__settings .text-input {border-color:var(--palette-border-primary)}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mailbox__modal .mailbox-input__second-step.text-input {border:1px solid transparent;border-bottom-color:#4c8bf7;border-left:0;border-radius:0;border-right:0;font-size:18px;margin-top:1px;overflow:hidden;padding:0 0 1px;width:353px;word-break:break-word}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mailbox__modal .text-input {padding:8px 9px}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.text-input_invalid {border:1px solid #f37575!important}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline_leads__quick_add_form.pipeline-item__quick-add .control-wrapper,.pipeline_leads__quick_add_form.pipeline-item__quick-add .text-input {width:100%}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline_leads__quick_add_form.pipeline-item__quick-add .linked-form__add-entity .text-input {background:none;border:none;height:29px;line-height:normal;padding:0 9px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field-1 .text-input,.pipeline-item__quick-add-field-3 .text-input {height:32px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .text-input::placeholder {color:hsla(217,8%,44%,.502);opacity:1}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field .control--select--button,.pipeline-item__quick-add-field button.control--select--button,.pipeline-item__quick-add-field input.text-input {background:none;border:none;box-sizing:border-box;font-size:15px;height:29px;line-height:29px;margin-left:-2px;padding-left:11px;text-transform:none}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field input.text-input {padding:4px 11px 7px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field-2 .control--select--button,.pipeline-item__quick-add-field-2 button.control--select--button,.pipeline-item__quick-add-field-2 input.text-input {height:28px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-checkbox .control--select,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-checkbox .control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-checkbox button.control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-checkbox input.text-input,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-radiobutton .control--select,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-radiobutton .control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-radiobutton button.control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-radiobutton input.text-input,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-select .control--select,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-select .control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-select button.control--select--button,.pipeline-item__quick-add-field-2 .pipeline-item__quick-add-item-select input.text-input {background:linear-gradient(0deg,#fff,#fff),linear-gradient(0deg,#fcfcfc,#fcfcfc),#fff;border-bottom-width:1px;font-family:PT Sans,sans-serif;font-size:15px;height:36px;text-transform:none}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field-2 input.text-input {padding:0 0 0 11px}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .card-fields__top-name-input.text-input.text-input-textarea {color:#000!important;opacity:1!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .text-input.text-input-textarea.card-fields__top-name-input.js-textarea-autosize {color:#000!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .card-fields__fields-block__users-select .multisuggest__list-item,.card-holder__feed,.card-holder__fields .linked-form__field .text-input:not(.text-input-textarea),.date_field_wrapper,.linked-form__select,.notes-wrapper__scroller,html {height:auto!important;max-height:none!important;min-height:auto!important}
+}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.b-user__info .text-input:disabled {opacity:.6}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.goals_settings__user_input.text-input {width:145px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.not_empty .goals_settings__user_input.text-input {padding-right:29px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.goals_settings__user_input.text-input[disabled=disabled]~.goals_settings__group__user__clear {display:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.triggers_settings__textarea.text-input {border-color:var(--palette-border-primary);margin-top:7px;max-width:500px;min-width:300px;width:93%}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.triggers_settings__textarea.text-input.is_empty {border-color:#f37575}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.sharing_variant input.text-input {width:100%}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.dev_api_hash.text-input[readonly=readonly] {background:transparent;border-bottom-width:1px;border-color:#dfdfdf}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.api__widget_key_input__wrapper input.text-input {display:block;width:100%}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.webhooks-edit-modal__hook-input-wrapper .text-input {padding-bottom:7px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.safety_white_list__textarea textarea.text-input {height:97px;max-width:341px;width:237px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.safety_settings__section_new .text-input {border-color:var(--palette-border-primary)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.communications__conversation .deadline_select__input .text-input {padding-right:20px;width:73px!important}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.communications__textarea.text-input {min-height:67px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.category_cf__field-value.category_cf__field-value-error .text-input {border-color:red!important}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .date_field:disabled,.content__support_card .text-input:disabled {background:transparent!important}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.content__support_card .text-input,.modal__support_card .text-input {margin-right:5px;width:200px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.chat-channels__container .date_field:disabled,.chat-channels__container .text-input:disabled {background:transparent!important}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.chat-channels__container .date_field,.chat-channels__container .file_input,.chat-channels__container .text-input {margin-right:5px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.chat-channels__container .chat-channels__info .date_field,.chat-channels__container .chat-channels__info .file_input,.chat-channels__container .chat-channels__info .text-input {margin-right:5px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.integration-banners__container .date_field:disabled,.integration-banners__container .text-input:disabled {background:transparent!important}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.integration-banners__container .date_field,.integration-banners__container .file_input,.integration-banners__container .text-input {margin-right:5px}
+
+/* css/chunks/support.5c4d48ba3fca7f10.css */
+.integration-banners__container .integration-banners__info .date_field,.integration-banners__container .integration-banners__info .file_input,.integration-banners__container .integration-banners__info .text-input {margin-right:5px}

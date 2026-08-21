@@ -1,0 +1,55 @@
+/* css/67501.css */
+@media (max-width:1100px) {
+  .card-tabs__dots .context-menu-pipeline:not(context-menu-pipeline__newbie),.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline:not(context-menu-pipeline__newbie) {left:auto;right:0}
+}
+
+/* css/67501.css */
+.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item:active {fill:#000}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item:active {fill:#000}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item:hover,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item:hover {fill:#000}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item .button-input__context-menu__item__text:first-child,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item .button-input__context-menu__item__text:first-child {margin-left:23px}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item .svg-icon__context,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item .svg-icon__context {height:24px;width:24px}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item_active .svg-icon__context,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_active .svg-icon__context {color:#4c8bf7}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item_active .button-input__context-menu__item__text,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_active .button-input__context-menu__item__text {color:#4c8bf7}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item[data-sort-type=asc] .svg-icon__context,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item[data-sort-type=asc] .svg-icon__context {margin:0 0 5px 4px;transform:rotate(180deg)}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item[data-sort-type=desc] .svg-icon__context,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item[data-sort-type=desc] .svg-icon__context {margin:5px 0 0 4px;transform:rotate(0)}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item_unread .button-input__context-menu__item__text,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_unread .button-input__context-menu__item__text {align-items:center;display:flex}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item_unread .button-input__context-menu__item__text .switcher_unread,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_unread .button-input__context-menu__item__text .switcher_unread {margin-left:10px}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item_header,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_header {border-top:1px solid var(--palette-border-primary)}
+
+/* css/67501.css */
+.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_header:active {background:var(--palette-background-primary);cursor:default}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item_header:active {background:var(--palette-background-primary);cursor:default}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item_header:hover,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_header:hover {background:var(--palette-background-primary);cursor:default}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item_header .button-input__context-menu__item__text,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_header .button-input__context-menu__item__text {color:#a3acae;margin-left:23px}
+
+/* css/67501.css */
+.card-tabs__dots .context-menu-pipeline .context-menu__item_divider,.list__top__actions:not(.list__top__actions_plain) .context-menu-pipeline .context-menu__item_divider {border-top:1px solid var(--palette-border-primary)}

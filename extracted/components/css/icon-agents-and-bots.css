@@ -1,0 +1,11 @@
+/* css/67501.css */
+.nav__menu__item__icon.icon-agents-and-bots:before {background-image:var(--icon-nav-menu-agents-and-bots);background-position:50%;background-repeat:no-repeat}
+
+/* css/67501.css */
+.nav__menu__item-selected .nav__menu__item__icon.icon-agents-and-bots:before {background-image:var(--icon-nav-menu-agents-and-bots-active)}
+
+/* css/67501.css */
+.nav__menu__item__icon.icon-agents-and-bots {height:32px;margin-bottom:6px;width:32px}
+
+/* css/67501.css */
+.nav__menu__item:not(.nav__menu__item-selected):hover .nav__menu__item__icon.icon-agents-and-bots:before {filter:brightness(0) invert(1)}

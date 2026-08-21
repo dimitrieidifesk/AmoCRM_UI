@@ -1,0 +1,15 @@
+{
+  "name": "amocrm_ui",
+  "version": "1.0.0",
+  "description": "Референс-материал по интерфейсу amoCRM для разработки собственной CRM.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-html-parser": "^9.0.1"
+  }
+}

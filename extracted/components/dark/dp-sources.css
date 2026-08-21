@@ -1,0 +1,8 @@
+.dp-sources {
+  background-color:var(--palette-background-default);
+  border-right:1px solid var(--palette-border-primary);
+}
+.list-mail .dp-sources {
+  background-color:transparent;
+  border:none;
+}

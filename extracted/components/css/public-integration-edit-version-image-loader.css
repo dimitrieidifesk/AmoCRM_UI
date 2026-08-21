@@ -1,0 +1,41 @@
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader {border-radius:5px;display:flex;flex:0 0 297px;height:154px;margin-right:8px;overflow:hidden;position:relative}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader.js-dnd-before:after {border:2px dashed #92989b;padding:20px;text-align:center}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader.js-dnd-after:after {border:2px dashed #313942;padding:20px;text-align:center}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader:first-child+.public-integration-edit-version-image-loader__plugs {display:flex}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader:last-child {margin-right:0}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader .svg-salesbot--trash-dims {height:25px;width:20px;fill:#fff}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader .svg-settings--widgets--img_icon-dims {height:22px;width:32px}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader_low-opacity {background:rgba(0,0,0,.3)}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader:hover:not(.public-integration-edit-version-image-loader_not-hover):not(.public-integration-edit-version-image-loader__plugs):not(.public-integration-edit-version-image-loader_only-replace) .public-integration-edit-version-image-loader__replace-delete {display:flex}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader:hover:not(.public-integration-edit-version-image-loader_not-hover):not(.public-integration-edit-version-image-loader__plugs):not(.public-integration-edit-version-image-loader_only-replace) .public-integration-edit-version-image-loader__upload {display:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader__plugs .public-integration-edit-version-image-loader {pointer-events:none}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader_only-replace:hover .public-integration-edit-version-image-loader__upload_hide+.public-integration-edit-version-image-loader__replace-delete {display:flex}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader_only-replace:hover .public-integration-edit-version-image-loader__upload_hide+.public-integration-edit-version-image-loader__replace-delete .public-integration-edit-version-image-loader__replace-block {justify-content:center;margin:0}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.public-integration-edit-version-image-loader_only-replace:hover .public-integration-edit-version-image-loader__upload_hide+.public-integration-edit-version-image-loader__replace-delete .public-integration-edit-version-image-loader__delete-block {display:none}

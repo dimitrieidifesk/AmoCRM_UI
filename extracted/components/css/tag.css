@@ -1,0 +1,59 @@
+/* css/67501.css */
+.multisuggest__list-item .tag {background-color:unset!important}
+
+/* css/67501.css */
+.fast-tags-suggest .multisuggest__suggest-item:not([data-id=new]) .tag {background:var(--palette-background-primary);border:1px solid var(--palette-border-primary);border-radius:var(--border-radius-default);margin-left:-3px;padding:3px 5px}
+
+/* css/67501.css */
+.fast-tags-list .multisuggest__list-item .tag,.fast-tags-pipeline .multisuggest__list-item .tag {display:inline-block;max-width:100%;overflow:hidden}
+
+/* css/67501.css */
+.fast-tags-suggest-list .multisuggest__suggest-item .tag,.fast-tags-suggest-pipeline .multisuggest__suggest-item .tag {display:inline-block;font-size:12px;line-height:16px;margin-left:0!important;padding:0 5px!important}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-header__name-and-tags .fast-tags-list--card-header .multisuggest__list-item .tag,.inbox-messaging-card-header__name-and-tags .segments-list--card-header .multisuggest__list-item .tag {overflow:unset}
+
+/* css/chunks/41109.b2d90746a225ca17.css */
+.inbox-messaging-card-header__name-and-tags .fast-tags-suggest-list--card-header .multisuggest__suggest-item:not(.multisuggest__suggest-item_add) .tag,.inbox-messaging-card-header__name-and-tags .segments-suggest-list--card-header .multisuggest__suggest-item:not(.multisuggest__suggest-item_add) .tag {font-size:15px!important;height:21px!important;line-height:21px!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-holder__fields .card-fields__tags-scoring-container .card-fields__top-name-add-tags-label .multisuggest__list-item .tag,.inbox-messaging-card-header .card-fields__tags-scoring-container .card-fields__top-name-add-tags-label .multisuggest__list-item .tag,.segments-page-item__fields .card-fields__tags-scoring-container .card-fields__top-name-add-tags-label .multisuggest__list-item .tag {background:unset!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-merge__pane .card-merge__pane-field_tag:not(.card-merge__pane .card-merge__pane-field_tag.selected) .tag {color:var(--palette-placeholder-default)!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-merge__pane .card-merge__pane-field .tag {font-size:12px;text-transform:uppercase}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-merge__pane .card-merge__pane-field .tag:before {content:"#"}
+
+/* css/chunks/common.098ba4c762cde533.css */
+.modal-tags__tags-wrapper .multisuggest__suggest-item:not([data-id=new]) .tag {background:none!important;border:none!important}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-action-entity_tags .multisuggest__list-item .tag,.digital-pipeline__edit-event-delay-list_tags .multisuggest__list-item .tag,.digital-pipeline__edit-multiple-action_tags .multisuggest__list-item .tag {position:relative}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-action-entity_tags .multisuggest.fast-tags-list .multisuggest__list-item:not(.multisuggest__list-item_input) .tag,.digital-pipeline__edit-event-delay-list_tags .multisuggest.fast-tags-list .multisuggest__list-item:not(.multisuggest__list-item_input) .tag,.digital-pipeline__edit-multiple-action_tags .multisuggest.fast-tags-list .multisuggest__list-item:not(.multisuggest__list-item_input) .tag {text-overflow:ellipsis}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.sheets-settings__tags .tag {display:flex;padding-top:1px}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail-action__settings-input .mail-suggest .multiple-suggest__list-item .tag {height:16px;line-height:17px;overflow:hidden;white-space:nowrap}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail-action__settings-input .mail-suggest .multiple-suggest__list-item .tag_close {height:10px;margin-left:2px;width:10px;fill:#f37575;stroke:#f37575;cursor:pointer;position:absolute;right:2px}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail-suggest .tag {height:100%;line-height:20px;overflow:hidden}
+
+/* css/chunks/mail.40b4ff50eaebadc2.css */
+.mail-suggest__list__item .tag {display:block;padding-right:14px;text-overflow:ellipsis}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.safety_settings__section_new .tag_close {height:10px;margin-left:2px;width:10px;fill:#f37575;stroke:#f37575;cursor:pointer}
+
+/* css/chunks/settings.ff2e91493c6977ed.css */
+.user-profile__table-input-wrapper .tag_close {height:10px;margin-left:4px;width:10px;fill:var(--color-begonia);stroke:var(--color-begonia);cursor:pointer}

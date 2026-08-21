@@ -1,0 +1,17 @@
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .timeline {height:6px;margin:3px 0;position:relative}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .unsorted_analytics_left .timeline_current {background:linear-gradient(90deg,#99b5cd,#bacdde);height:100%;position:absolute;width:0}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .unsorted_analytics_left .timeline_bg {background-color:#d7d7d7;height:100%;position:absolute;width:77%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics .unsorted_analytics_left .timeline_bg:after {border-top:1px dotted var(--palette-border-primary);content:"";left:100%;position:absolute;width:170%}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics_left .timeline_info {font-size:16px}
+
+/* css/chunks/analytics.c59a4985af1991ce.css */
+.unsorted_analytics_left .timeline_current,.unsorted_analytics_right .progress-bar-good-sorted {transition:width 1s ease-out .5s;width:10px}

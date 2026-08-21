@@ -1,0 +1,11 @@
+.pipeline-select-view.card-cf-lead-status-select .pipeline-select-wrapper_plain.folded .pipeline-select__pipeline-input:checked+.pipeline-select,.pipeline-select-view.card-cf-lead-status-select .pipeline-select-wrapper_plain.folded .pipeline-select__pipeline-input[checked]+.pipeline-select {
+  background:none;
+  border:0;
+}
+.pipeline-select-view.card-cf-lead-status-select .pipeline-select-wrapper_plain.folded .pipeline-select__pipeline-input:checked+.pipeline-select .pipeline-select__dropdown__item,.pipeline-select-view.card-cf-lead-status-select .pipeline-select-wrapper_plain.folded .pipeline-select__pipeline-input[checked]+.pipeline-select .pipeline-select__dropdown__item {
+  background-color:transparent!important;
+  color:#fff;
+}
+.pipeline-select-view .pipeline-select-view__loss-reason {
+  color:#fff;
+}

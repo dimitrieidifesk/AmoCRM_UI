@@ -1,0 +1,43 @@
+/* css/67501.css */
+.cell-edit-address .cell-edit__form.card-holder__fields .text-input-textarea:not(.linked-form__field-address .text-input-textarea),.cell-edit-textarea .cell-edit__form.card-holder__fields .text-input-textarea:not(.linked-form__field-address .text-input-textarea) {min-height:80px!important}
+
+/* css/67501.css */
+.cell-edit-address .linked-form__field-focused .text-input-textarea,.cell-edit-textarea .linked-form__field-focused .text-input-textarea {border-bottom-color:transparent!important}
+
+/* css/chunks/cards.5e0f80fad0274f51.css */
+.card-merge__pane .card-merge__pane-field_name.selected .text-input-textarea {color:var(--palette-text-primary)!important}
+
+/* css/chunks/customers.5b88fe18d1d1e15d.css */
+.make-purchase .text-input-textarea {height:64px;padding-top:10px;width:325px}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.digital-pipeline__edit-bubble .text-input-textarea {margin-top:5px;max-width:100%!important}
+
+/* css/chunks/digital_pipeline.e345728bcf60fd7e.css */
+.amobutton-preview__input--title.text-input-textarea {padding-top:7px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field textarea.text-input-textarea {background-color:transparent;border:none;height:29px;min-height:29px;padding-bottom:3px;padding-top:5px}
+
+/* css/chunks/pipeline.25226562e98f979a.css */
+.pipeline-item__quick-add-field-2 textarea.text-input-textarea {height:28px;min-height:28px!important}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .card-fields__top-name-input.text-input.text-input-textarea {color:#000!important;opacity:1!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .text-input-textarea {display:none!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .text-input.text-input-textarea.card-fields__top-name-input.js-textarea-autosize {color:#000!important}
+}
+
+/* css/chunks/print.9d3617044a1d7b54.css */
+@media print {
+  .card-fields__fields-block__users-select .multisuggest__list-item,.card-holder__feed,.card-holder__fields .linked-form__field .text-input:not(.text-input-textarea),.date_field_wrapper,.linked-form__select,.notes-wrapper__scroller,html {height:auto!important;max-height:none!important;min-height:auto!important}
+}

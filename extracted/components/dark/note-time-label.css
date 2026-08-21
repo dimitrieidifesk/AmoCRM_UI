@@ -1,0 +1,12 @@
+.note-time-label {
+  color:var(--palette-text-secondary-light);
+}
+.note-time-label:before {
+  background:var(--palette-background-primary);
+  border:1px solid var(--palette-border-default);
+}
+@media print {
+  .note-time-label:before {
+  border:1px solid var(--palette-border-default);
+  }
+}

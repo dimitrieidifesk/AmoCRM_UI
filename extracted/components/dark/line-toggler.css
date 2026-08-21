@@ -1,0 +1,13 @@
+.line-toggler {
+  border-bottom:1px solid var(--palette-border-default);
+}
+.public-integration-edit__versions .line-toggler {
+  border:none;
+}
+.public-integration-edit__versions .line-toggler input:checked+.line-toggler__item-inner {
+  border-bottom:2px solid #4c8bf7;
+  color:var(--palette-text-primary);
+}
+.public-integration-edit-preview__versions .line-toggler {
+  border-bottom:none;
+}

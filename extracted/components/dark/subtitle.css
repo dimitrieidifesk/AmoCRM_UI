@@ -1,0 +1,12 @@
+.analytics__pipeline .item__total .subtitle {
+  color:var(--palette-text-primary);
+}
+.analytics__pipeline .calculation__rows .list__row .item__row .item .subtitle {
+  color:var(--palette-text-primary);
+}
+.analytics__pipeline .calculation__rows .list__row .item__row .item .subtitle:after {
+  background:var(--palette-analytics-pipeline-right-fade-background);
+}
+.unsorted_analytics_right .subtitle {
+  color:var(--palette-text-primary);
+}

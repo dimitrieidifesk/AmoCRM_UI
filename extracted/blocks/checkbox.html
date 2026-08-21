@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru" data-color-scheme="light" class="ru windows desktop portrait js flexbox flexboxlegacy canvas canvastext webgl geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths h-widgets-closed chrome devicePixelRatio-1 no-touch scrollbar-width-15"><head><meta charset="utf-8">
+<title>Чекбокс — amoCRM</title>
+<link rel="stylesheet" href="checkbox.css">
+<link rel="stylesheet" href="../design-system/theme-light.css">
+<link rel="stylesheet" href="../design-system/theme-dark.css">
+<style>
+  .demo-bar { position:sticky; top:0; z-index:99999; display:flex; gap:12px; align-items:center;
+    padding:10px 14px; background:#111827; color:#fff; font:13px/1.4 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .demo-bar b { font-weight:600; }
+  .demo-bar button { background:#2b7fff; color:#fff; border:0; border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  .demo-bar a { color:#9ec5ff; }
+  .demo-wrap { height:auto !important; min-height:0 !important; max-height:none !important;
+    overflow:visible !important; flex:none !important; width:auto !important;
+    /* абсолютные обёртки схлопываются в ноль, если вырвать их из экрана */
+    position:static !important; inset:auto !important; transform:none !important; }
+  .demo-stage { position:relative; padding:20px; min-height:60vh; background:var(--palette-background-default,#fff); color:var(--palette-text-primary,#363b44); }
+</style></head>
+<body class="">
+<div class="demo-bar">
+  <b>Чекбокс</b>
+  <span>leads-list · .control-checkbox · вариантов: 4</span>
+  <button id="theme">тёмная тема</button>
+  <button id="reveal">показать скрытое</button>
+  <a href="index.html">← все блоки</a>
+</div>
+<div class="demo-stage">
+<!-- Чекбокс — вариант 1 (leads-list, .control-checkbox) -->
+<div class="pipeline-select-wrapper pipeline-select-wrapper_plain folded multiple js-control-pipeline-select_multiple-default filter-pipelines-multiselect demo-wrap"><div class="pipeline-select-wrapper__inner pipeline-select-wrapper__inner_plain filter-pipelines-multiselect__inner pipeline-select-wrapper__inner-multiple custom-scroll demo-wrap"><div class="pipeline-select-wrapper__inner__holder demo-wrap"><div class="pipeline-select-wrapper__inner__container demo-wrap"><div class="pipeline-select pipeline-select__button-create-new-field demo-wrap"><label class="pipeline-select__caption demo-wrap"><label class="control-checkbox  control-checkbox_small is-checked">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="" id="pipeline_8702138_728814577_checkbox" value="8702138" data-value="8702138">
+
+          <span class="control-checkbox__helper control-checkbox__helper_minus"></span>
+      </div>
+
+  </label></label></div></div></div></div></div>
+
+<!-- Чекбокс — вариант 2 (leads-list, .control-checkbox) -->
+<div class="pipeline-select-wrapper__inner pipeline-select-wrapper__inner_plain filter-pipelines-multiselect__inner pipeline-select-wrapper__inner-multiple custom-scroll demo-wrap"><div class="pipeline-select-wrapper__inner__holder demo-wrap"><div class="pipeline-select-wrapper__inner__container demo-wrap"><div class="pipeline-select pipeline-select__button-create-new-field demo-wrap"><ul class="pipeline-select__dropdown demo-wrap"><li class="pipeline-select__dropdown__item demo-wrap"><label class="control-checkbox pipeline-select__dropdown__item__label control-checkbox_small  is-checked">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="filter[pipe][8702138][]" id="pipeline_8702138_70493806_1529818289" value="70493806" data-value="70493806" data-pipeline-id="8702138" checked="checked">
+
+          <span class="control-checkbox__helper"></span>
+      </div>
+
+      <div class="control-checkbox__text element__text " title="Неразобранное">
+                        Неразобранное
+                  </div>
+  </label></li></ul></div></div></div></div>
+
+<!-- Чекбокс — вариант 3 (leads-list, .control-checkbox) -->
+<div class="pipeline-select-wrapper__inner pipeline-select-wrapper__inner_plain filter-pipelines-multiselect__inner pipeline-select-wrapper__inner-multiple custom-scroll demo-wrap"><div class="pipeline-select-wrapper__inner__holder demo-wrap"><div class="pipeline-select-wrapper__inner__container demo-wrap"><div class="pipeline-select pipeline-select__button-create-new-field demo-wrap"><ul class="pipeline-select__dropdown demo-wrap"><li class="pipeline-select__dropdown__item demo-wrap"><label class="control-checkbox pipeline-select__dropdown__item__label control-checkbox_small">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="" name="filter[pipe][8702138][]" id="pipeline_8702138_142_1953789729" value="142" data-value="142" data-pipeline-id="8702138">
+
+          <span class="control-checkbox__helper"></span>
+      </div>
+
+      <div class="control-checkbox__text element__text " title="Клиент оплатил">
+                        Клиент оплатил
+                  </div>
+  </label></li></ul></div></div></div></div>
+
+<!-- Чекбокс — вариант 4 (leads-list, .control-checkbox) -->
+<div class="filter__custom_settings__item filter__custom_settings__item_loss-reasons hidden demo-wrap"><div class="filter__custom_settings__item__value-wrapper demo-wrap"><div class="checkboxes_dropdown checkboxes_dropdown__statuses js-control-checkboxes_dropdown demo-wrap"><div class="checkboxes_dropdown__list demo-wrap"><div class="checkboxes_dropdown__list__wrapper__inner custom-scroll demo-wrap"><div class="checkboxes_dropdown__item demo-wrap"><label class="control-checkbox checkboxes_dropdown__label js-master-checkbox-wrapper control-checkbox_small">
+          <div class="control-checkbox__body">
+    <input type="checkbox" class="js-form-changes-skip js-master-checkbox" name="" id="cbx_drop_master_85" value="" data-value="">
+
+          <span class="control-checkbox__helper"></span>
+      </div>
+
+      <div class="control-checkbox__text element__text js-select-all-text checkboxes_dropdown__label_title checkboxes_dropdown__label_title-not_active" title="Выбрать всё">Выбрать всё</div>
+  </label></div></div></div></div></div></div>
+</div>
+<script>
+// Панели и выпадашки в amoCRM позиционированы абсолютно относительно своего
+// экрана. Вырванные из него, они уезжают за пределы видимости — поэтому
+// у корневых элементов блока смещение сбрасываем.
+for (const el of document.querySelectorAll('.demo-stage > *')) {
+  const cs = getComputedStyle(el);
+  if (cs.position === 'absolute' || cs.position === 'fixed') {
+    el.style.position = 'relative';
+    el.style.inset = 'auto';
+    el.style.margin = '0';
+  }
+}
+
+// Часть кусков интерфейса лежит в DOM спрятанной — панель уведомлений,
+// список бесед, кнопки под полями. Снимаем классы вида hidden, иначе на
+// странице будет пусто.
+function reveal() {
+  for (const el of document.querySelectorAll('.demo-stage *')) {
+    const cls = el.getAttribute('class');
+    if (cls && /(^|[s_-])hidden([s_-]|$)/.test(cls)) {
+      el.setAttribute('class', cls.replace(/[a-zA-Z0-9_-]*hidden[a-zA-Z0-9_-]*/g, '').trim());
+    }
+    if (el.style && el.style.display === 'none') el.style.display = '';
+  }
+}
+document.getElementById('reveal').addEventListener('click', reveal);
+
+// Если без этого блок вообще не виден — раскрываем сразу.
+const alive = () => [...document.querySelectorAll('.demo-stage *')]
+  .filter((n) => { const r = n.getBoundingClientRect(); return r.height > 8 && r.width > 8; }).length;
+if (alive() < 3) reveal();
+
+const btn = document.getElementById('theme');
+btn.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.colorScheme === 'dark';
+  document.documentElement.dataset.colorScheme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'тёмная тема' : 'светлая тема';
+});
+</script>
+</body></html>

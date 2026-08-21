@@ -1,0 +1,4 @@
+.spinner-icon-white {
+  border-left-color:var(--color-white);
+  border-top-color:var(--color-white);
+}

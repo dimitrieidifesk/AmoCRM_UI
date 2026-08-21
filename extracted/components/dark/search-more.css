@@ -1,0 +1,12 @@
+.search-more {
+  fill:#686e78;
+}
+.search-more .button-input-pressed {
+  background:inherit;
+}
+.search-more .button-input__context-menu {
+  color:var(--palette-text-primary);
+}
+.search-more .svg-controls--button-more-dims {
+  fill:#686e78;
+}

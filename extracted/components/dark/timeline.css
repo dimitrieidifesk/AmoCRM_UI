@@ -1,0 +1,9 @@
+.unsorted_analytics .unsorted_analytics_left .timeline_current {
+  background:linear-gradient(90deg,#99b5cd,#bacdde);
+}
+.unsorted_analytics .unsorted_analytics_left .timeline_bg {
+  background-color:#d7d7d7;
+}
+.unsorted_analytics .unsorted_analytics_left .timeline_bg:after {
+  border-top:1px dotted var(--palette-border-primary);
+}
